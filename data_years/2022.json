@@ -7887,6 +7887,14 @@
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2022/CVE-2022-4971.yaml"
     }
   ],
+  "CVE-2022-4972": [
+    {
+      "source": "nuclei",
+      "name": "Download Monitor <= 4.7.51 - Unauthenticated Information Disclosure",
+      "description": "The Download Monitor plugin for WordPress is vulnerable to unauthorized access of data due to a missing capability check on the reporting REST API routes (download-monitor/v1/user_reports, /download_reports and /user_data) in versions up to, and including, 4.7.51. The routes are registered with a permission callback of __return_true, allowing unauthenticated attackers to export download reports and user data such as download logs, user logins, emails and IP addresses.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2022/CVE-2022-4972.yaml"
+    }
+  ],
   "CVE-2022-51031": [
     {
       "source": "nuclei",

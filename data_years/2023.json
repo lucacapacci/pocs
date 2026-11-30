@@ -715,7 +715,7 @@
     {
       "source": "metasploit",
       "name": "Lexmark Device Embedded Web Server RCE",
-      "description": "A unauthenticated Remote Code Execution vulnerability exists in the embedded webserver in certain Lexmark devices through 2023-02-19.\n          The vulnerability is only exposed if, when setting up the printer or device, the user selects \"Set up Later\" when asked\n          if they would like to add an Admin user. If no Admin user is created the endpoint `/cgi-bin/fax_change_faxtrace_settings`\n          is accessible without authentication. The endpoint allows the user to configure a number of different fax settings.\n\n          A number of the configurable parameters on the page (ex. `FT_Custom_lbtrace`) fail to be sanitized properly before being\n          used in an bash eval statement: `eval \"$cmd\" > /dev/null`, allowing for an unauthenticated user to run arbitrary commands.",
+      "description": "A unauthenticated Remote Code Execution vulnerability exists in the embedded webserver in certain Lexmark devices through 2023-02-19.\n          The vulnerability is only exposed if, when setting up the printer or device, the user selects \"Set up Later\" when asked\n          if they would like to add an Admin user. If no Admin user is created the endpoint `/cgi-bin/fax_change_faxtrace_settings`\n          is accessible without authentication. The endpoint allows the user to configure a number of different fax settings.\n\n          A number of the configurable parameters on the page (ex. `FT_Custom_lbtrace`) fail to be sanitized properly before being\n          used in a bash eval statement: `eval \"$cmd\" > /dev/null`, allowing for an unauthenticated user to run arbitrary commands.",
       "file": "https://raw.githubusercontent.com/rapid7/metasploit-framework/refs/heads/master/modules/exploits/linux/http/lexmark_faxtrace_settings.rb"
     }
   ],
@@ -871,6 +871,12 @@
       "name": "Ray 2.6.3 - Unauthenticated Command Injection / Remote Code Execution (RCE)",
       "description": "Ray 2.6.3 - Unauthenticated Command Injection / Remote Code Execution (RCE)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/python/webapps/51978.py"
+    },
+    {
+      "source": "nuclei",
+      "name": "Ray <= 2.6.3 - Unauthenticated Command Injection",
+      "description": "Ray versions 2.6.3 and earlier are vulnerable to an unauthenticated OS command injection in the dashboard CPU profiling endpoint (/worker/cpu_profile). The format query parameter is concatenated into a shell command (py-spy record ... -f <format>) that is executed via create_subprocess_shell(shell=True) without any validation, allowing a remote unauthenticated attacker to run arbitrary operating system commands on the host running the Ray dashboard. The failed-command error path reflects the injected command output in the HTTP response.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2023/CVE-2023-6019.yaml"
     }
   ],
   "CVE-2023-23333": [
@@ -6675,6 +6681,14 @@
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2023/CVE-2023-34537.yaml"
     }
   ],
+  "CVE-2023-34545": [
+    {
+      "source": "nuclei",
+      "name": "CSZ CMS 1.3.0 - SQL Injection",
+      "description": "CSZ CMS 1.3.0 is vulnerable to an unauthenticated time-based blind SQL injection in the article plugin search. The `p` parameter of /plugin/article/search is passed through cleanOSCommand() (which removes OS-command characters but not SQL single quotes) and concatenated directly into a MySQL LIKE clause, allowing a remote unauthenticated attacker to execute arbitrary SQL statements via the search URL.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2023/CVE-2023-34545.yaml"
+    }
+  ],
   "CVE-2023-34598": [
     {
       "source": "nuclei",
@@ -8489,6 +8503,14 @@
       "name": "WordPress FastDup <= 2.1.9  Sensitive Information Exposure - Directory Listing",
       "description": "FastDup WordPress plugin < 2.2 contains a directory listing vulnerability caused by lack of access restrictions in sensitive directories, letting attackers view export files, exploit requires no authentication.\n",
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2023/CVE-2023-6592.yaml"
+    }
+  ],
+  "CVE-2023-6600": [
+    {
+      "source": "nuclei",
+      "name": "OMGF <= 5.7.6 - Missing Authorization to Unauthenticated Settings Update",
+      "description": "The OMGF plugin for WordPress is vulnerable to Missing Authorization (broken access control) on its update_settings() function, which is hooked to admin_init and reachable unauthenticated via /wp-admin/admin-post.php. Through version 5.7.6 the function performs no nonce or capability check, so an unauthenticated attacker can update the plugin's settings. This can be leveraged to store cross-site scripting payloads and, together with the related directory-deletion issue, is tracked as CVE-2023-6600. A nonce and capability check were added in 5.7.7, and the full fix (including the unauthenticated directory deletion) shipped in 5.7.10. This template safely detects the missing authorization by submitting the omgf-update action with no settings, which an unpatched instance acknowledges with a settings-updated redirect without changing any configuration.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2023/CVE-2023-6600.yaml"
     }
   ],
   "CVE-2023-6623": [

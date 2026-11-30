@@ -497,7 +497,7 @@
     {
       "source": "metasploit",
       "name": "Centreon authenticated command injection leading to RCE via broker engine \"reload\" parameter",
-      "description": "Centreon is a platform designed to monitor your cloud and on-premises infrastructure.\n          This module exploits an command injection vulnerability using the `broker engine reload` setting\n          on the poller configuration page of the Centreon web application. Injecting a malcious payload\n          at the `broker engine reload` parameter and restarting the poller triggers this vulnerability.\n          You need have admin access at the Centreon Web application in order to execute this RCE.\n          This issue affects all Centreon editions >= `19.10.0` and it is fixed in Centreon Web versions\n          `24.10.13`, `24.04.18` and `23.10.28`.",
+      "description": "Centreon is a platform designed to monitor your cloud and on-premises infrastructure.\n          This module exploits a command injection vulnerability using the `broker engine reload` setting\n          on the poller configuration page of the Centreon web application. Injecting a malcious payload\n          at the `broker engine reload` parameter and restarting the poller triggers this vulnerability.\n          You need have admin access at the Centreon Web application in order to execute this RCE.\n          This issue affects all Centreon editions >= `19.10.0` and it is fixed in Centreon Web versions\n          `24.10.13`, `24.04.18` and `23.10.28`.",
       "file": "https://raw.githubusercontent.com/rapid7/metasploit-framework/refs/heads/master/modules/exploits/linux/http/centreon_auth_rce_cve_2025_5946.rb"
     }
   ],
@@ -3945,6 +3945,14 @@
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2025/CVE-2025-11833.yaml"
     }
   ],
+  "CVE-2025-11924": [
+    {
+      "source": "nuclei",
+      "name": "Ninja Forms <= 3.13.2 - Unauthenticated Form Submissions Disclosure",
+      "description": "Ninja Forms plugin for WordPress is vulnerable to an Insecure Direct Object Reference (broken access control) in versions up to, and including, 3.13.2. The ninja-forms-views/token/refresh REST endpoint is publicly accessible and mints a bearer token scoped to arbitrary, attacker-supplied form IDs without verifying that the requester is authorized for those forms. Using the minted token in the X-NinjaFormsViews-Auth header, an unauthenticated attacker can read form definitions, fields and submissions (entries) of any form via the ninja-forms-views/forms/{id}/submissions endpoint.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2025/CVE-2025-11924.yaml"
+    }
+  ],
   "CVE-2025-11953": [
     {
       "source": "nuclei",
@@ -5415,6 +5423,14 @@
       "name": "Teleport - Authentication Bypass",
       "description": "Teleport versions prior to 17.5.2 are vulnerable to a remote authentication bypass vulnerability. This issue allows attackers to gain unauthorized access to affected systems.\n",
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2025/CVE-2025-49825.yaml"
+    }
+  ],
+  "CVE-2025-50201": [
+    {
+      "source": "nuclei",
+      "name": "WeGIA < 3.4.2 - Unauthenticated OS Command Injection",
+      "description": "WeGIA < 3.4.2 contains an unauthenticated OS command injection in the `branch` parameter of html/configuracao/debug_info.php. The session check issues a redirect header without terminating execution, and `branch` is then concatenated unsanitized into `exec(\"git -C \".ROOT.\" checkout $branch\")`.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2025/CVE-2025-50201.yaml"
     }
   ],
   "CVE-2025-50578": [

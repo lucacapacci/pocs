@@ -7753,6 +7753,14 @@
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2021/CVE-2021-23241.yaml"
     }
   ],
+  "CVE-2021-23263": [
+    {
+      "source": "nuclei",
+      "name": "CrafterCMS < 3.1.15 - Unauthenticated Arbitrary File Read",
+      "description": "CrafterCMS (Crafter Engine) 3.1.0 to 3.1.14 is vulnerable to an unauthenticated arbitrary file read. The page render controller uses the requested URL path as the FreeMarker view name, and the default templates folder is configured as the site repository root (\"/\"), so the FreeMarker template loader resolves the requested path against the repository root. An unauthenticated attacker can request internal, non-public files such as server-side Groovy scripts (/scripts/*), FreeMarker templates (/templates/*) and Git metadata (/.git/*), whose contents are returned rendered in the HTTP response.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2021/CVE-2021-23263.yaml"
+    }
+  ],
   "CVE-2021-23337": [
     {
       "source": "nuclei",

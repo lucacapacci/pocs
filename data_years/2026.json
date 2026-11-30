@@ -731,6 +731,20 @@
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-34197.yaml"
     }
   ],
+  "CVE-2026-90436": [
+    {
+      "source": "metasploit",
+      "name": "Atlassian Confluence Apache Axis Unauthenticated Remote Code Execution",
+      "description": "This module exploits CVE-2026-90436 in the Apache Axis 1 plugin\n          included with Atlassian Confluence Data Center. An unauthenticated\n          SOAP Fault can construct a Spring application context before\n          Confluence validates the SOAP token. The application context loads\n          XML from this module and starts a command through ProcessBuilder.\n\n          The Remote API (XML-RPC & SOAP) setting must be enabled, and the\n          target must be able to reach the module's Spring XML service.\n          Confluence Data Center 1.x through 9.x is affected. Version 9.2.28\n          fixes the 9.2 branch, while later 9.x branches remain affected.\n          Confluence 10 removed the affected remote API.",
+      "file": "https://raw.githubusercontent.com/rapid7/metasploit-framework/refs/heads/master/modules/exploits/multi/http/atlassian_confluence_rce_cve_2026_90436.rb"
+    },
+    {
+      "source": "nuclei",
+      "name": "Apache Axis 1.x <= 1.4 - SOAP Fault Remote Class Instantiation",
+      "description": "** UNSUPPORTED WHEN ASSIGNED ** Deserialization of an inbound SOAP fault in Apache Axis 1.x allows unauthenticated remote class instantiation. When a SOAP <Fault> carries a <detail><exceptionName> element, Axis loads the named class and, if a String <data> element is also present, instantiates it through its String constructor before checking that it is an AxisFault. Loading alone runs the class's static initializer. With a suitable class on the application's classpath this leads to remote code execution. The fault is parsed while the engine resolves the target service, before any per-service handler chain runs, so authentication handlers configured on a service do not protect against it. This affects all Apache Axis 1.x versions through 1.4. As Axis 1 has been EOL we recommend you migrate to a different SOAP engine, such as Apache Axis 2/Java.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-90436.yaml"
+    }
+  ],
   "CVE-2026-41940": [
     {
       "source": "metasploit",
@@ -2465,6 +2479,14 @@
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-100519.yaml"
     }
   ],
+  "CVE-2026-102359": [
+    {
+      "source": "nuclei",
+      "name": "Kroki TikZ Backend < 0.31.2 - Local File Read",
+      "description": "Kroki prior to 0.31.2, when the TikZ backend (tikz2svg) is deployed, contains a local file read vulnerability because the secure-mode guard only blocks the \\verbatiminput primitive, leaving \\input, \\include, \\openin+\\read and \\lstinputlisting unrestricted. TeX Live ships with openin_any=a (allow any path) by default and the Kroki Docker image never overrides this setting, so an unauthenticated attacker can POST a crafted LaTeX document to /tikz/svg and receive the contents of any file readable by the container user embedded in the SVG response.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-102359.yaml"
+    }
+  ],
   "CVE-2026-102657": [
     {
       "source": "nuclei",
@@ -2593,6 +2615,14 @@
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-10580.yaml"
     }
   ],
+  "CVE-2026-107328": [
+    {
+      "source": "nuclei",
+      "name": "IBM Langflow OSS - Remote Code Execution",
+      "description": "IBM Langflow OSS 1.0.0 through 1.12.4 contains a remote code execution caused by improper neutralization of code in eval/exec, letting remote authenticated attackers execute arbitrary code.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-107328.yaml"
+    }
+  ],
   "CVE-2026-10768": [
     {
       "source": "nuclei",
@@ -2641,6 +2671,14 @@
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-108578.yaml"
     }
   ],
+  "CVE-2026-109367": [
+    {
+      "source": "nuclei",
+      "name": "All in One SEO <= 5.0.3 - Unauthenticated Smart Tag Injection via Search Term",
+      "description": "All in One SEO (AIOSEO) through 5.0.3 substitutes the visitor-controlled search term into the search results title (#search_term) and parses it again for smart tags, so a query containing \"#custom_field-<key>\" can resolve non-public post metadata. Version 5.0.4 escapes the \"#\" denotation character. This template uses a random, non-existent field name to test whether the tag is consumed without reading stored data.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-109367.yaml"
+    }
+  ],
   "CVE-2026-109619": [
     {
       "source": "nuclei",
@@ -2687,6 +2725,14 @@
       "name": "Collabora Built-in CODE Server < 26.4.303 - OS Command Injection",
       "description": "Collabora Online Built-in CODE Server before 26.4.303 contains a command injection caused by improper handling in proxy.php when the CODE server is not running, letting remote attackers execute OS commands, exploit requires CODE server to be stopped.\n",
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-110447.yaml"
+    }
+  ],
+  "CVE-2026-110706": [
+    {
+      "source": "nuclei",
+      "name": "Postie <= 1.9.89 - Unauthenticated Debug Output Exposure",
+      "description": "The Postie plugin for WordPress up to and including 1.9.89 exposes its debug output to unauthenticated users through the 'postie' query parameter. When the 'Enable Debug Logging' option is on, requesting ?postie=get-mail runs a mail fetch and returns the debug log in the response, including the mail server configuration, the mailbox user name, absolute server paths and executed SQL queries.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-110706.yaml"
     }
   ],
   "CVE-2026-111057": [
@@ -2809,6 +2855,14 @@
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-116167.yaml"
     }
   ],
+  "CVE-2026-116192": [
+    {
+      "source": "nuclei",
+      "name": "rclone - Server-Side Request Forgery",
+      "description": "rclone versions before 1.75.2 contain a server-side request forgery vulnerability. When rclone rcd runs with --rc-serve and no RC authentication, a remote root beginning with //host/path is parsed as an ordinary root on an existing named remote. The http and netstorage backends pass this root through rest.URLJoin, and Go resolves it as an RFC 3986 network-path reference, replacing the configured URL authority. This lets unauthenticated attackers make the server issue same-scheme requests to an arbitrary host and port, with the response body returned to the requester and the remote's configured custom headers disclosed to that host.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-116192.yaml"
+    }
+  ],
   "CVE-2026-116205": [
     {
       "source": "nuclei",
@@ -2921,6 +2975,14 @@
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-118066.yaml"
     }
   ],
+  "CVE-2026-118168": [
+    {
+      "source": "nuclei",
+      "name": "MapPress < 2.97.15 - Unauthenticated User Email Disclosure",
+      "description": "The MapPress Maps for WordPress plugin before 2.97.15 does not restrict which user's data its front-end map embed handler renders. An unauthenticated visitor can request an existing map through ?mappress=embed with otype=user and the ID of any user, and the response contains that user's email address and display name.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-118168.yaml"
+    }
+  ],
   "CVE-2026-118267": [
     {
       "source": "nuclei",
@@ -2983,6 +3045,14 @@
       "name": "WordPress Better Search < 4.5.3 - Unauthenticated Arbitrary Post Type Content Disclosure",
       "description": "WebberZone Better Search <= 4.5.2 contains a broken access control caused by incorrectly configured access control security levels, letting attackers exploit unauthorized access, exploit requires no special privileges.\n",
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-119495.yaml"
+    }
+  ],
+  "CVE-2026-119757": [
+    {
+      "source": "nuclei",
+      "name": "BTCPay Server < 2.4.2 - Unauthenticated LND REST API Exposure",
+      "description": "BTCPay Server Docker deployments before 2.4.2 publicly proxy the Lightning Network Daemon (LND) REST API at /lnd-rest/btc/ through the bundled nginx reverse proxy, exposing the LND node control API to unauthenticated remote callers. This is the vector behind CVE-2026-119757 (LND macaroon credential disclosure), which was actively exploited in the wild to steal funds. BTCPay Server 2.4.2 removed the public /lnd-rest/btc/ proxy (\"Do not expose LND anymore\") and force-regenerated all macaroons. This template detects the exposed proxy by eliciting LND's unauthenticated \"expected 1 macaroon, got 0\" error from /lnd-rest/btc/v1/getinfo.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-119757.yaml"
     }
   ],
   "CVE-2026-120201": [
@@ -3209,6 +3279,14 @@
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-125799.yaml"
     }
   ],
+  "CVE-2026-125812": [
+    {
+      "source": "nuclei",
+      "name": "WP Media WP Rocket - Path Traversal",
+      "description": "WP Media WP Rocket < 3.24.2 contains a path traversal caused by improper limitation of pathname to restricted directory, letting attackers write arbitrary files via crafted beacon font URLs when Host Fonts Locally or LazyLoad CSS is enabled, exploit requires no special privileges.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-125812.yaml"
+    }
+  ],
   "CVE-2026-12583": [
     {
       "source": "nuclei",
@@ -3295,6 +3373,14 @@
       "name": "Apache Roller - XML-RPC Pre-Auth Deserialization RCE",
       "description": "Deserialization of Untrusted Data in Apache Roller versions 4.0.0 through 6.1.4 allows an unauthenticated remote attacker to execute arbitrary code. The XML-RPC endpoint accepts vendor extension types and deserializes them before authenticating the requester. This is the same vulnerability as CVE-2026-82384, which listed only Apache Roller 6.1.5 as affected. This issue is being actively exploited. Users are recommended to upgrade to Apache Roller 6.1.6 or later, which disables the extension types and rejects XML-RPC requests when the XML-RPC feature is disabled. Users who cannot upgrade right away should set \"enabledForExtensions\" to \"false\" in WEB-INF/web.xml, or remove the \"/roller-services/xmlrpc\" servlet mapping, and restart Roller. Disabling XML-RPC in the administration UI is not enough, because older versions deserialize the request before checking that setting.\n",
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-129448.yaml"
+    }
+  ],
+  "CVE-2026-129484": [
+    {
+      "source": "nuclei",
+      "name": "Kroki < 0.36.0 - Cross-Site Scripting",
+      "description": "Kroki < 0.36.0 contains a reflected XSS caused by unsanitised and unescaped parameter reflected in response, letting unauthenticated attackers execute scripts via user interaction.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-129484.yaml"
     }
   ],
   "CVE-2026-1296": [
@@ -3831,6 +3917,14 @@
       "name": "Fortinet FortiClientEMS 7.4.4 - SQL Injection",
       "description": "Fortinet FortiClientEMS version 7.4.4 and earlier contains an unauthenticated SQL injection vulnerability in the /api/v1/init_consts endpoint. The 'Site' HTTP header value is passed directly into the PostgreSQL search_path without sanitization, allowing remote unauthenticated attackers to inject arbitrary SQL commands. This can lead to information disclosure, database manipulation, or OS command execution when chained with PostgreSQL functions.\n",
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-21643.yaml"
+    }
+  ],
+  "CVE-2026-21726": [
+    {
+      "source": "nuclei",
+      "name": "Grafana Loki < 3.6.4 - Path Traversal",
+      "description": "Loki contains a path traversal caused by insufficient validation of the namespace parameter after single URL decode in /loki/api/v1/rules/{namespace}, letting attackers read arbitrary files, exploit requires crafted double-encoded request.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-21726.yaml"
     }
   ],
   "CVE-2026-21858": [
@@ -5025,6 +5119,14 @@
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-3584.yaml"
     }
   ],
+  "CVE-2026-37004": [
+    {
+      "source": "nuclei",
+      "name": "LiteLLM <= 1.82.4 - Server-Side Template Injection to RCE",
+      "description": "LiteLLM proxy through 1.82.4 renders the user-supplied dotprompt_content of the POST /prompts/test endpoint with an unsandboxed jinja2 Environment. On a proxy started without a master key the endpoint is reachable unauthenticated, so a remote attacker can inject a jinja2 template that reaches os.popen through the template globals and execute arbitrary OS commands as the proxy user. Rendering happens before the downstream LLM call, so execution does not depend on a working model.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-37004.yaml"
+    }
+  ],
   "CVE-2026-38360": [
     {
       "source": "nuclei",
@@ -5487,6 +5589,14 @@
       "name": "WGDashboard < 4.3.2 - Unauthenticated File Read",
       "description": "WGDashboard < 4.3.2 contains a path traversal vulnerability caused by improper access control, letting unauthorized attackers access the host file system without authentication.\n",
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-44343.yaml"
+    }
+  ],
+  "CVE-2026-44373": [
+    {
+      "source": "nuclei",
+      "name": "Nitro < 2.13.4 / < 3.0.260429-beta - routeRules Proxy Scope Bypass",
+      "description": "Nitro (nitropack < 2.13.4, nitro < 3.0.260429-beta) contains a proxy scope bypass in routeRules (CWE-22). When a route is configured with a proxy and a /** wildcard suffix (e.g. routeRules: { \"/api/orders/**\": { proxy: { to: \"http://upstream/orders/**\" } } }), Nitro matches the rule against the raw percent-encoded path, so a request containing an encoded traversal sequence (..%2f) escapes the intended scope and the still-encoded path is forwarded to the upstream. If the upstream decodes %2F to / and resolves .., the attacker reaches resources outside the configured proxy scope, including arbitrary internal files such as /etc/passwd.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-44373.yaml"
     }
   ],
   "CVE-2026-44381": [
@@ -6007,6 +6117,14 @@
       "name": "OpenChamber <1.13.0 - Unauthenticated Arbitrary File Read",
       "description": "OpenChamber 1.11.7 contains a path traversal vulnerability in the file-serving endpoints /api/fs/read, /api/fs/stat, and /api/fs/raw that allows unauthenticated remote attackers to read arbitrary files by supplying the allowOutsideWorkspace=true query parameter alongside an absolute path, bypassing the workspace boundary check in resolveReadPathFromContext. Attackers can exploit the vacuous isPathWithinRoot guard to read sensitive files such as the JWT signing secret, SSH private keys, API credentials, and environment variables, enabling full authentication bypass by forging session cookies on password-protected deployments.\n",
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-53976.yaml"
+    }
+  ],
+  "CVE-2026-53998": [
+    {
+      "source": "nuclei",
+      "name": "Arize Phoenix 13.0.0 - 15.6.x - Format String Injection",
+      "description": "Arize Phoenix 13.0.0 before 15.7.0 contains a format string injection caused by the unauthenticated applyChatTemplate GraphQL query passing user templates to Python str.format, letting attackers read environment variables and internal module state.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-53998.yaml"
     }
   ],
   "CVE-2026-54066": [
@@ -6913,6 +7031,14 @@
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-77318.yaml"
     }
   ],
+  "CVE-2026-77367": [
+    {
+      "source": "nuclei",
+      "name": "Daptin <= 0.12.29 - SQL Injection",
+      "description": "Daptin 0.12.29 and earlier contains an unauthenticated SQL injection in the sort query parameter of the generic entity list endpoint (GET /api/<entity>). PaginatedFindAllWithoutFilters passes each sort value to goqu.I() without checking that the column exists, and the backtick quote character is not escaped, so a backtick in sort closes the identifier and the rest of the value is parsed as SQL.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-77367.yaml"
+    }
+  ],
   "CVE-2026-77606": [
     {
       "source": "nuclei",
@@ -7535,6 +7661,14 @@
       "name": "Zimbra Collaboration Suite < 10.1.20 - OS Command Injection",
       "description": "Zimbra Collaboration Suite (ZCS) before version 10.1.20 is vulnerable to OS command injection in the SNMP notification processing due to improper input sanitization. According to the NVD, when SNMP notifications are enabled and the zimbra-snmp package is installed, an unauthenticated attacker can inject arbitrary commands using crafted SMTP requests that result in malicious log entries. The swatchdog service monitors the log, and upon matching a pattern, passes the log content to zmsnmptrapd, which unsafely uses the Perl backtick operator to execute commands. This can ultimately allow remote attackers to execute arbitrary operating system commands as the zimbra user. Active exploitation of this vulnerability has been observed in the wild, as confirmed by CERT Polska and CISA.\n",
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/network/cves/2026/CVE-2026-73570.yaml"
+    }
+  ],
+  "CVE-2026-99362": [
+    {
+      "source": "nuclei",
+      "name": "Linux nfsd - NFSv4.1 SEQUENCE Reply Cache Out-of-Bounds Write and Read",
+      "description": "Linux nfsd can copy a client-chosen NFSv4.1 SEQUENCE reply into a zero-length slot cache after the client negotiates a minimal cached response size, causing an out-of-bounds kernel write; replay may disclose adjacent memory. This template sends the triggering COMPOUND and checks for its marker in the replayed response.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/network/cves/2026/CVE-2026-99362.yaml"
     }
   ],
   "CVE-2026-0257": [

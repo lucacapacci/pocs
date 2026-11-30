@@ -829,7 +829,7 @@
     {
       "source": "metasploit",
       "name": "Pandora FMS authenticated command injection leading to RCE via LDAP using default DB password",
-      "description": "Pandora FMS is a monitoring solution that provides full observability for your organization's\n          technology. This module exploits an command injection vulnerability in the LDAP authentication\n          mechanism of Pandora FMS.\n          You need have admin access at the Pandora FMS Web application in order to execute this RCE.\n          This access can be achieved leveraging a default password vulnerability in Pandora FMS that\n          allows an attacker to access the Pandora FMS MySQL database, create a new admin user and gain\n          administrative access to the Pandora FMS Web application. This attack can be remotely executed\n          over the WAN as long as the MySQL services are exposed to the outside world.\n          This issue affects Community, Free and Enterprise editions: from v7.0NG.718 through <= v7.0NG.777.4",
+      "description": "Pandora FMS is a monitoring solution that provides full observability for your organization's\n          technology. This module exploits a command injection vulnerability in the LDAP authentication\n          mechanism of Pandora FMS.\n          You need have admin access at the Pandora FMS Web application in order to execute this RCE.\n          This access can be achieved leveraging a default password vulnerability in Pandora FMS that\n          allows an attacker to access the Pandora FMS MySQL database, create a new admin user and gain\n          administrative access to the Pandora FMS Web application. This attack can be remotely executed\n          over the WAN as long as the MySQL services are exposed to the outside world.\n          This issue affects Community, Free and Enterprise editions: from v7.0NG.718 through <= v7.0NG.777.4",
       "file": "https://raw.githubusercontent.com/rapid7/metasploit-framework/refs/heads/master/modules/exploits/linux/http/pandora_fms_auth_rce_cve_2024_11320.rb"
     },
     {
@@ -843,7 +843,7 @@
     {
       "source": "metasploit",
       "name": "Pandora FMS authenticated command injection leading to RCE via chromium_path or phantomjs_bin",
-      "description": "Pandora FMS is a monitoring solution that provides full observability for your organization's\n          technology. This module exploits an command injection vulnerability in the `chromium-path` or\n          `phantomjs-bin` directory setting at the application settings page of Pandora FMS.\n          You need have admin access at the Pandora FMS Web application in order to execute this RCE.\n          This access can be achieved by knowing the admin credentials to access the web application or\n          leveraging a default password vulnerability in Pandora FMS that allows an attacker to access\n          the Pandora FMS MySQL database, create a new admin user and gain administrative access to the\n          Pandora FMS Web application. This attack can be remotely executed over the WAN as long as the\n          MySQL services are exposed to the outside world.\n          This issue affects Community, Free and Enterprise editions:\n          - chromium-path: from v7.0NG.768 through <= v7.0NG.780\n          - phantomjs-bin: from v7.0NG.724 through <= v7.0NG.767\n\n          Note: use target setting 2 \"Tiny Reverse Netcat Command\" for versions <= v7.0NG.738",
+      "description": "Pandora FMS is a monitoring solution that provides full observability for your organization's\n          technology. This module exploits a command injection vulnerability in the `chromium-path` or\n          `phantomjs-bin` directory setting at the application settings page of Pandora FMS.\n          You need have admin access at the Pandora FMS Web application in order to execute this RCE.\n          This access can be achieved by knowing the admin credentials to access the web application or\n          leveraging a default password vulnerability in Pandora FMS that allows an attacker to access\n          the Pandora FMS MySQL database, create a new admin user and gain administrative access to the\n          Pandora FMS Web application. This attack can be remotely executed over the WAN as long as the\n          MySQL services are exposed to the outside world.\n          This issue affects Community, Free and Enterprise editions:\n          - chromium-path: from v7.0NG.768 through <= v7.0NG.780\n          - phantomjs-bin: from v7.0NG.724 through <= v7.0NG.767\n\n          Note: use target setting 2 \"Tiny Reverse Netcat Command\" for versions <= v7.0NG.738",
       "file": "https://raw.githubusercontent.com/rapid7/metasploit-framework/refs/heads/master/modules/exploits/linux/http/pandora_fms_auth_rce_cve_2024_12971.rb"
     }
   ],
@@ -2482,7 +2482,7 @@
       "source": "exploitdb",
       "name": "Pimcore 11.4.2 - Stored Cross-Site Scripting (XSS)",
       "description": "Pimcore 11.4.2 - Stored Cross-Site Scripting (XSS)",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/webapps/52194.py"
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/webapps/52194.md"
     }
   ],
   "CVE-2024-11956": [
@@ -3795,6 +3795,14 @@
       "name": "WordPress Campress Theme <= 1.35 - Unauthenticated Local File Inclusion",
       "description": "Campress theme for WordPress up to 1.35 contains a local file inclusion caused by 'campress_woocommerce_get_ajax_products' function, letting unauthenticated attackers include and execute arbitrary PHP files, exploit requires no authentication.\n",
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2024/CVE-2024-10763.yaml"
+    }
+  ],
+  "CVE-2024-10781": [
+    {
+      "source": "nuclei",
+      "name": "Anti-Spam by CleanTalk <= 6.44 - Unauthenticated Arbitrary Plugin Installation",
+      "description": "The Spam protection, Anti-Spam, FireWall by CleanTalk plugin for WordPress is vulnerable to authorization bypass in versions up to, and including, 6.44 due to a missing empty value check on the api_key when validating the remote-call token. When the plugin is installed but not configured with an API key, the remote-call token is compared against md5('') (d41d8cd98f00b204e9800998ecf8427e), so an unauthenticated attacker can pass the authorization check and invoke the install_plugin remote-call action to install (and activate) arbitrary plugins from the WordPress.org repository, which can be leveraged for remote code execution.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2024/CVE-2024-10781.yaml"
     }
   ],
   "CVE-2024-10783": [
