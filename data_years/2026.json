@@ -1845,6 +1845,12 @@
       "name": "Krayin CRM 2.2.4 - Insecure Direct Object Reference (IDOR)",
       "description": "Krayin CRM 2.2.4 - Insecure Direct Object Reference (IDOR)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/webapps/52687.txt"
+    },
+    {
+      "source": "nuclei",
+      "name": "Krayin laravel-crm - Authorization installer Bypass",
+      "description": "Krayin laravel-crm versions up to and including 2.2.4 have an authorization bypass. It is triggered by manipulating the admin-config-setup API endpoint in the CanInstall middleware. Remote attackers need no special privileges.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-100885.yaml"
     }
   ],
   "CVE-2026-38526": [
@@ -3789,6 +3795,14 @@
       "name": "GitLab CE/EE - GraphQL @gl_introduced Arbitrary Method Invocation",
       "description": "GitLab has remediated an issue in GitLab CE/EE affecting all versions from 18.2 before 18.11.11, 19.0 before 19.0.8, 19.1 before 19.1.6, and 19.2 before 19.2.4 that under certain conditions could allow an unauthenticated user to remotely modify or delete public projects and user data via a GraphQL directive.\n",
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-19478.yaml"
+    }
+  ],
+  "CVE-2026-19490": [
+    {
+      "source": "nuclei",
+      "name": "Citrix NetScaler ADC & Gateway - SAML nFactor Context Authentication Bypass",
+      "description": "Vulnerability in NetScaler ADC and NetScaler Gateway.\\n\\nThis issue affects ADC: from 14.1 through 73.32 and from 13.1 through 63.21; Gateway: from 14.1 through 73.32 and from 13.1 through 63.21.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-19490.yaml"
     }
   ],
   "CVE-2026-19598": [

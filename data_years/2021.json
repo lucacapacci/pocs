@@ -1,4 +1,18 @@
 {
+  "CVE-2021-29441": [
+    {
+      "source": "metasploit",
+      "name": "Nacos Authentication Bypass User Management",
+      "description": "This module exploits an authentication bypass vulnerability in Alibaba Nacos\n          versions prior to 1.4.1. By using the special User-Agent header 'Nacos-Server',\n          an attacker can bypass authentication and perform administrative actions such\n          as listing, creating, deleting, and updating user passwords.",
+      "file": "https://raw.githubusercontent.com/rapid7/metasploit-framework/refs/heads/master/modules/auxiliary/admin/http/nacos_auth_bypass.rb"
+    },
+    {
+      "source": "nuclei",
+      "name": "Nacos <1.4.1 - Authentication Bypass",
+      "description": "This template only works on Nuclei engine prior to version 2.3.3 and version >= 2.3.5.\n\nIn Nacos before version 1.4.1, when configured to use authentication (-Dnacos.core.auth.enabled=true)\nNacos uses the AuthFilter servlet filter to enforce authentication. This filter has a backdoor that\nenables Nacos servers to bypass this filter and therefore skip authentication checks.\nThis mechanism relies on the user-agent HTTP header so it can be easily spoofed.\nThis issue may allow any user to carry out any administrative tasks on the Nacos server.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2021/CVE-2021-29441.yaml"
+    }
+  ],
   "CVE-2021-45511": [
     {
       "source": "metasploit",
@@ -8967,14 +8981,6 @@
       "name": "HPE Edgeline Infrastructure Manager <1.22 - Authentication Bypass",
       "description": "HPE Edgeline Infrastructure Manager, also known as HPE Edgeline Infrastructure Management Software, prior to version 1.22 contains an authentication bypass vulnerability which could be remotely exploited to bypass remote authentication and possibly lead to execution of arbitrary commands, gaining privileged access, causing denial of service, and changing the configuration.",
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2021/CVE-2021-29203.yaml"
-    }
-  ],
-  "CVE-2021-29441": [
-    {
-      "source": "nuclei",
-      "name": "Nacos <1.4.1 - Authentication Bypass",
-      "description": "This template only works on Nuclei engine prior to version 2.3.3 and version >= 2.3.5.\n\nIn Nacos before version 1.4.1, when configured to use authentication (-Dnacos.core.auth.enabled=true)\nNacos uses the AuthFilter servlet filter to enforce authentication. This filter has a backdoor that\nenables Nacos servers to bypass this filter and therefore skip authentication checks.\nThis mechanism relies on the user-agent HTTP header so it can be easily spoofed.\nThis issue may allow any user to carry out any administrative tasks on the Nacos server.\n",
-      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2021/CVE-2021-29441.yaml"
     }
   ],
   "CVE-2021-29442": [
