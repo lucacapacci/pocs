@@ -1968,16 +1968,16 @@
   "CVE-2023-32749": [
     {
       "source": "exploitdb",
-      "name": "Pydio Cells 4.1.2 - Unauthorised Role Assignments",
-      "description": "Pydio Cells 4.1.2 - Unauthorised Role Assignments",
+      "name": "Pydio Cells 4.1.2 - Unauthorized Role Assignments",
+      "description": "Pydio Cells 4.1.2 - Unauthorized Role Assignments",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/go/webapps/51496.txt"
     }
   ],
   "CVE-2023-36355": [
     {
       "source": "exploitdb",
-      "name": "TP-Link TL-WR940N V4 - Buffer OverFlow",
-      "description": "TP-Link TL-WR940N V4 - Buffer OverFlow",
+      "name": "TP-Link TL-WR940N V4 - Buffer Overflow",
+      "description": "TP-Link TL-WR940N V4 - Buffer Overflow",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/hardware/dos/51561.py"
     }
   ],
@@ -2342,8 +2342,8 @@
   "CVE-2023-46344": [
     {
       "source": "exploitdb",
-      "name": "Solar-Log 200 PM+ 3.6.0 Build 99 - 15.10.2019 - Stored Cross-Site Scripting (XSS)",
-      "description": "Solar-Log 200 PM+ 3.6.0 Build 99 - 15.10.2019 - Stored Cross-Site Scripting (XSS)",
+      "name": "Solar-Log 200 PM+ 3.6.0 Build 99 (15.10.2019) - Stored Cross-Site Scripting (XSS)",
+      "description": "Solar-Log 200 PM+ 3.6.0 Build 99 (15.10.2019) - Stored Cross-Site Scripting (XSS)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/hardware/webapps/51857.txt"
     }
   ],
@@ -2922,8 +2922,8 @@
   "CVE-2023-0916": [
     {
       "source": "exploitdb",
-      "name": "Auto Dealer Management System 1.0 - Broken Access Control Exploit",
-      "description": "Auto Dealer Management System 1.0 - Broken Access Control Exploit",
+      "name": "Auto Dealer Management System 1.0 - Broken Access Control",
+      "description": "Auto Dealer Management System 1.0 - Broken Access Control",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/51281.md"
     }
   ],
@@ -4044,8 +4044,8 @@
   "CVE-2023-53980": [
     {
       "source": "exploitdb",
-      "name": "ProjectSend r1605 - Remote Code Exectution Remote Code Execution (RCE)",
-      "description": "ProjectSend r1605 - Remote Code Exectution Remote Code Execution (RCE)",
+      "name": "ProjectSend r1605 - Remote Code Execution (RCE)",
+      "description": "ProjectSend r1605 - Remote Code Execution (RCE)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/51238.txt"
     }
   ],
@@ -4830,8 +4830,8 @@
   "CVE-2023-36166": [
     {
       "source": "exploitdb",
-      "name": "Game Jackal Server v5 - Unquoted Service Path _GJServiceV5_",
-      "description": "Game Jackal Server v5 - Unquoted Service Path _GJServiceV5_",
+      "name": "Game Jackal Server v5 - 'GJServiceV5' Unquoted Service Path",
+      "description": "Game Jackal Server v5 - 'GJServiceV5' Unquoted Service Path",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/local/51584.txt"
     }
   ],
@@ -4958,8 +4958,8 @@
   "CVE-2023-53962": [
     {
       "source": "exploitdb",
-      "name": "SOUND4 IMPACT/FIRST/PULSE/Eco 2.x - Directory Traversal File Write Exploit",
-      "description": "SOUND4 IMPACT/FIRST/PULSE/Eco 2.x - Directory Traversal File Write Exploit",
+      "name": "SOUND4 IMPACT/FIRST/PULSE/Eco 2.x - Directory Traversal File Write",
+      "description": "SOUND4 IMPACT/FIRST/PULSE/Eco 2.x - Directory Traversal File Write",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/local/51172.txt"
     }
   ],
@@ -7551,6 +7551,14 @@
       "name": "Ruijie RG-EW1200G Router - Password Reset",
       "description": "A vulnerability was found in Ruijie RG-EW1200G 1.0(1)B1P5. It has been declared as critical. Affected by this vulnerability is an unknown functionality of the file /api/sys/set_passwd of the component Administrator Password Handler. The manipulation leads to improper access controls. The attack can be launched remotely.\n",
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2023/CVE-2023-4169.yaml"
+    }
+  ],
+  "CVE-2023-41735": [
+    {
+      "source": "nuclei",
+      "name": "Email Posts to Subscribers <= 6.2 - Unauthenticated Sensitive Data Exposure",
+      "description": "The Email posts to subscribers plugin for WordPress through 6.2 is vulnerable to unauthenticated sensitive data exposure. The CSV export routine is reachable through the unauthenticated ?elp=export request route and is gated only by a check on the HTTP Referer header, which is trivially spoofable, with no capability or nonce verification. An unauthenticated attacker can POST to /?elp=export with the option parameter set to registered_user, view_subscriber or commentposed_user to download a CSV containing all WordPress registered users' email addresses, all newsletter subscribers, or all comment authors' email addresses respectively.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2023/CVE-2023-41735.yaml"
     }
   ],
   "CVE-2023-41763": [

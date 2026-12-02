@@ -2629,6 +2629,14 @@
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-107328.yaml"
     }
   ],
+  "CVE-2026-107654": [
+    {
+      "source": "nuclei",
+      "name": "WPGuppy One to one user Chat - SQL Injection",
+      "description": "WPGuppy One to one user Chat plugin for WordPress <= 1.1.6 contains a SQL injection caused by insufficient escaping of the 'userId' parameter and flawed JWT validation, letting unauthenticated attackers extract sensitive database information, exploit requires attacker to supply crafted JWT and cookie.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-107654.yaml"
+    }
+  ],
   "CVE-2026-10768": [
     {
       "source": "nuclei",
@@ -2885,6 +2893,14 @@
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-116207.yaml"
     }
   ],
+  "CVE-2026-116214": [
+    {
+      "source": "nuclei",
+      "name": "MacCMS v10 < 2026.1000.4054 - Account Takeover",
+      "description": "MacCMS v10 before 2026.1000.4054 verifies a password-recovery code without binding it to the account being reset. `check_msg()` matches only the anonymous user id, timestamp, code, and message type; the `msg_to` recipient column is ignored. `findpass_reset()` then resolves the victim from the request's `user_email`/`user_phone` and overwrites the password. An unauthenticated attacker can request a code for their own mailbox, read it, and submit it with a victim's email/phone to take over the account.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-116214.yaml"
+    }
+  ],
   "CVE-2026-116366": [
     {
       "source": "nuclei",
@@ -3061,6 +3077,14 @@
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-119757.yaml"
     }
   ],
+  "CVE-2026-119977": [
+    {
+      "source": "nuclei",
+      "name": "WordPress Core < 7.1.4 - Remote Code Execution",
+      "description": "WordPress Core is vulnerable to Remote Code Execution in versions 4.7 through 7.1.3. This is due to predictable, web-accessible staging paths used during full-package core upgrades. This makes it possible for unauthenticated attackers to execute code on the server during the upgrade window. This template reads the core version from the RSS2 feed generator tag and only flags the 7.1, 7.0 and 6.9 branches, whose fixed releases (7.1.4, 7.0.8, 6.9.11) are confirmed upstream.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-119977.yaml"
+    }
+  ],
   "CVE-2026-120201": [
     {
       "source": "nuclei",
@@ -3195,6 +3219,14 @@
       "name": "Security For WooCommerce <= 1.0.16 - Unauthenticated Settings Disclosure",
       "description": "Security For WooCommerce through 1.0.16 registers its options REST route without an authorization check, allowing unauthenticated clients to retrieve the plugin's stored settings, including configured secret keys and the hidden login URL.\n",
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-123698.yaml"
+    }
+  ],
+  "CVE-2026-123704": [
+    {
+      "source": "nuclei",
+      "name": "Security For WooCommerce <= 1.0.16 - Administrator Email Disclosure",
+      "description": "Security For WooCommerce <= 1.0.16 contains an information disclosure caused by the get-admin-emails REST route using a __return_true permission callback, letting unauthenticated attackers retrieve the email address of every administrator.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-123704.yaml"
     }
   ],
   "CVE-2026-123751": [
@@ -3357,6 +3389,14 @@
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-129014.yaml"
     }
   ],
+  "CVE-2026-129020": [
+    {
+      "source": "nuclei",
+      "name": "LearnPress <= 4.4.13 - In-App Purchase Receipt Verification",
+      "description": "LearnPress <= 4.4.13 contains a access-control caused by the in-app purchase receipt verification REST route using a __return_true permission callback, letting unauthenticated attackers invoke the receipt verification flow.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-129020.yaml"
+    }
+  ],
   "CVE-2026-129131": [
     {
       "source": "nuclei",
@@ -3371,6 +3411,14 @@
       "name": "GeoServer Service Security Bypass via Prefixed Service Name (x/WFS)",
       "description": "A mismatch exists between service dispatch and service-security rule matching in GeoServer. When a request uses a specially prefixed service name (such as x/WFS), the dispatcher strips the prefix (x/) and routes the operation, while service security continues matching rules against the unstripped x/WFS string. This allows an attacker to invoke restricted operations while evading service-level security rules intended for the standard service name. Under default rules, anonymous users can reach WFS stored-query creation and deletion operations, though layer and data-security rules remain enforced.\n",
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-129243.yaml"
+    }
+  ],
+  "CVE-2026-129244": [
+    {
+      "source": "nuclei",
+      "name": "GeoServer WFS Stored-Query - Data Directory Path Disclosure",
+      "description": "GeoServer's WFS stored-query id is mapped directly to a file name in the data directory. An id longer than the operating system's file-name limit makes the lookup fail with a file-system error, and the WFS exception report returned to an anonymous caller includes that error message verbatim -- disclosing the server's absolute data directory path. This is not harmful on its own, but it is the first step of an unauthenticated remote-code-execution chain (see GHSA-hgm3-wq4h-8vvq / CVE-2026-129245) because later steps need the path to build file:// references to files in the data directory.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-129244.yaml"
     }
   ],
   "CVE-2026-129448": [
@@ -3421,6 +3469,14 @@
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-130352.yaml"
     }
   ],
+  "CVE-2026-130353": [
+    {
+      "source": "nuclei",
+      "name": "phpMyFAQ <= 4.1.11 - Email Disclosure",
+      "description": "phpMyFAQ < 4.1.12 and 4.2.0-alpha before 4.2.0-RC.2 contain an information disclosure caused by the public FAQ list API returning raw records, letting unauthenticated attackers harvest FAQ author email addresses regardless of the author visibility setting.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-130353.yaml"
+    }
+  ],
   "CVE-2026-1306": [
     {
       "source": "nuclei",
@@ -3435,6 +3491,14 @@
       "name": "Obot <= 0.26.3 - Open Redirect via Tab Character in Sign-out Redirect",
       "description": "Obot through 0.26.3 accepts a tab in the rd parameter of its sign-out redirect when built-in local authentication is used or authentication is disabled; browsers remove the tab from /<tab>/evil.example.com and interpret the resulting //evil.example.com as an external URL.\n",
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-130765.yaml"
+    }
+  ],
+  "CVE-2026-130841": [
+    {
+      "source": "nuclei",
+      "name": "ioBroker.lovelace < 7.0.0 - Path Traversal",
+      "description": "ioBroker.lovelace < 7.0.0 contains a path traversal caused by the card and icon static-file\nhandler not sanitizing dot-dot segments, letting unauthenticated attackers read arbitrary files\nreadable by the adapter process.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-130841.yaml"
     }
   ],
   "CVE-2026-1314": [
@@ -4131,6 +4195,14 @@
       "name": "Dragonfly Manager < 2.4.1 - Missing Authentication on Jobs API",
       "description": "Dragonfly Manager before 2.4.1 registers the /api/v1/jobs REST route group without the JWT middleware and RBAC checks that protect the other manager API groups. Unauthenticated users can list, read, create, update and delete preheat and other jobs.\n",
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-24124.yaml"
+    }
+  ],
+  "CVE-2026-24127": [
+    {
+      "source": "nuclei",
+      "name": "Typemill < 2.19.2 - Cross-Site Scripting",
+      "description": "Typemill < 2.19.2 contains a reflected XSS in its login page caused by improper contextual encoding of username parameter reflected in response, letting unauthenticated attackers execute scripts via user interaction.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-24127.yaml"
     }
   ],
   "CVE-2026-24128": [
@@ -4845,6 +4917,14 @@
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-3326.yaml"
     }
   ],
+  "CVE-2026-33309": [
+    {
+      "source": "nuclei",
+      "name": "Langflow - Arbitrary File Write & Remote Code Execution",
+      "description": "Langflow 1.2.0 through 1.8.1 contains an arbitrary file write vulnerability caused by bypass of filename validation in LocalStorageService, letting authenticated attackers write files anywhere on the host, leading to remote code execution.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-33309.yaml"
+    }
+  ],
   "CVE-2026-33340": [
     {
       "source": "nuclei",
@@ -5053,6 +5133,14 @@
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-34908.yaml"
     }
   ],
+  "CVE-2026-34909": [
+    {
+      "source": "nuclei",
+      "name": "UniFi OS - Path Traversal",
+      "description": "UniFi OS versions before 4.1.13 have an improper input validation vulnerability. Attackers with network access can read and manipulate files, potentially gaining unauthorized account access.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-34909.yaml"
+    }
+  ],
   "CVE-2026-34910": [
     {
       "source": "nuclei",
@@ -5213,6 +5301,14 @@
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-39732.yaml"
     }
   ],
+  "CVE-2026-39743": [
+    {
+      "source": "nuclei",
+      "name": "WordPress WCFM Membership < 2.12.1 - Membership Selection Bypass",
+      "description": "The WCFM Membership WordPress plugin before 2.12.1 skips nonce verification for by_url membership selection requests and does not validate that the requested membership plan exists or is selectable, letting unauthenticated visitors assign any membership plan identifier to their session and continue the registration or payment flow for plans the site does not offer.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-39743.yaml"
+    }
+  ],
   "CVE-2026-39808": [
     {
       "source": "nuclei",
@@ -5317,6 +5413,14 @@
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-40466.yaml"
     }
   ],
+  "CVE-2026-40498": [
+    {
+      "source": "nuclei",
+      "name": "FreeScout < 1.8.213 - Broken Access Control",
+      "description": "FreeScout before 1.8.213 exposes the web-cron endpoint (/system/cron/{hash}) to unauthenticated users. The endpoint is gated only by a static hash derived from the application key (md5(APP_KEY . 'web_cron_hash')) which is transmitted in GET requests and therefore recoverable from server logs, browser history and proxy logs. When the valid hash is supplied, the endpoint returns the raw output of Laravel's schedule:run, disclosing sensitive server information such as absolute file paths, mailbox fetch identifiers and scheduled command arguments (Full Path Disclosure / information exposure). Fixed in 1.8.213, which sanitizes the output to a command count and strengthens the hash to HMAC-SHA512.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-40498.yaml"
+    }
+  ],
   "CVE-2026-4060": [
     {
       "source": "nuclei",
@@ -5411,6 +5515,14 @@
       "name": "Krayin CRM < 2.2.1 - Installer Authentication Bypass",
       "description": "Krayin CRM 2.2.4 contains a missing authentication vulnerability in the installer middleware caused by bypassing the CanInstall middleware redirect check via crafted HTTP POST requests, letting unauthenticated remote attackers overwrite the primary administrator account and gain full administrative access, exploit requires crafted HTTP POST with specific header.\n",
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-41452.yaml"
+    }
+  ],
+  "CVE-2026-41473": [
+    {
+      "source": "nuclei",
+      "name": "CyberPanel - Authentication Bypass",
+      "description": "CyberPanel before 2.4.4 has an authentication bypass. Missing authentication checks in AI Scanner worker API endpoints let unauthenticated remote attackers write arbitrary data to the database.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-41473.yaml"
     }
   ],
   "CVE-2026-41492": [
@@ -5579,6 +5691,14 @@
       "name": "podinfo <= 6.11.2 - Cross-Site Scripting",
       "description": "podinfo through 6.11.2 contains a reflected XSS in the /echo and /api/echo endpoints. The echo handler writes the request body back with status 202 and sets no Content-Type or X-Content-Type-Options header, so Go's content sniffing serves a body that starts with HTML or script markup as text/html.\n",
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-43644.yaml"
+    }
+  ],
+  "CVE-2026-44025": [
+    {
+      "source": "nuclei",
+      "name": "Fluentd < 1.19.3 - Monitor Agent Information Disclosure",
+      "description": "Fluentd before 1.19.3 allows HTTP clients of its monitor_agent API to request plugin configuration and internal instance variables through query parameters, which may reveal credentials held by plugins. This template verifies the Fluentd version before checking that the unauthenticated debug request exposes those fields.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-44025.yaml"
     }
   ],
   "CVE-2026-44177": [
@@ -7085,6 +7205,14 @@
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-77616.yaml"
     }
   ],
+  "CVE-2026-77770": [
+    {
+      "source": "nuclei",
+      "name": "miniOrange 2FA WordPress plugin - Broken Access Control",
+      "description": "miniOrange 2FA WordPress plugin < 6.3.1 and < 19.3 contains a broken access control vulnerability caused by lack of validation on transaction before deleting site options from unauthenticated input, letting unauthenticated visitors delete arbitrary options, exploit requires no authentication.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-77770.yaml"
+    }
+  ],
   "CVE-2026-77806": [
     {
       "source": "nuclei",
@@ -7379,6 +7507,14 @@
       "name": "CyberPanel 2.4.3-2.4.5 - AI Scanner Debug Disclosure",
       "description": "CyberPanel versions 2.4.3 through 2.4.5 expose unauthenticated AI Scanner debugging endpoints that disclose administrator usernames, API-key prefixes, scan identifiers, target domains, and account metadata. Unauthenticated attackers can enumerate panel administrators and recent scanner activity to inventory multi-tenant installations and facilitate follow-on attacks.\n",
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-87820.yaml"
+    }
+  ],
+  "CVE-2026-87842": [
+    {
+      "source": "nuclei",
+      "name": "Zonify <= 1.0.4 - Stored API Key Disclosure",
+      "description": "Zonify <= 1.0.4 contains a sensitive information disclosure caused by the zonify_installation AJAX action being registered for unauthenticated users, letting unauthenticated attackers retrieve the stored Zonify API key.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-87842.yaml"
     }
   ],
   "CVE-2026-87916": [

@@ -1099,6 +1099,14 @@
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2024/CVE-2024-38856.yaml"
     }
   ],
+  "CVE-2024-53677": [
+    {
+      "source": "metasploit",
+      "name": "Apache Struts 2 FileUploadInterceptor Path Traversal RCE (S2-067)",
+      "description": "This module exploits a path traversal in the legacy FileUploadInterceptor of\n          Apache Struts 2 (S2-067 / CVE-2024-53677), an incomplete-fix bypass of S2-066\n          (CVE-2023-50164).\n\n          When an action uses the legacy FileUploadInterceptor, a multipart file field\n          named X exposes the action properties X, XFileName and XContentType, which the\n          parameters interceptor binds via OGNL. By prefixing the file-name override key\n          with the OGNL `top.` expression (e.g. `top.<field>FileName`), an unauthenticated\n          attacker re-sets the destination file name to a traversal path after the\n          accepted-parameter-name filter has run, so the uploaded temporary file is moved\n          outside the intended upload directory into a web-reachable location, yielding JSP\n          code execution.\n\n          Affects Struts 2.0.0-2.3.37, 2.5.0-2.5.33 and 6.0.0-6.3.0.2 when an action uses\n          the legacy FileUploadInterceptor. Note that upgrading to 6.4.0 alone is NOT\n          sufficient: the action must be migrated to the new Action File Upload mechanism\n          (the legacy interceptor is only removed in 7.0.0).\n\n          The upload endpoint (TARGETURI) and the action file-upload field name\n          (UPLOAD_FIELD) are target-specific and are normally recovered from the target's\n          upload form. The default TRAVERSAL of `../` and web retrieval path land the file\n          in the web root, which matches the vulhub struts2:s2-067 reference application\n          (Struts 2.5.33); deeper deployments may require tuning TRAVERSAL and WEB_PATH.",
+      "file": "https://raw.githubusercontent.com/rapid7/metasploit-framework/refs/heads/master/modules/exploits/multi/http/apache_struts2_fileupload_traversal_cve_2024_53677.rb"
+    }
+  ],
   "CVE-2024-21683": [
     {
       "source": "metasploit",
@@ -1814,14 +1822,14 @@
   "CVE-2024-44762": [
     {
       "source": "exploitdb",
-      "name": "Webmin Usermin 2.100 - 'password_change.cgi' Username Enumeration",
-      "description": "Webmin Usermin 2.100 - 'password_change.cgi' Username Enumeration",
+      "name": "Webmin Usermin 2.100 - 'password_change.cgi' Username Enumeration (1)",
+      "description": "Webmin Usermin 2.100 - 'password_change.cgi' Username Enumeration (1)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/cgi/webapps/52114.py"
     },
     {
       "source": "exploitdb",
-      "name": "Webmin Usermin 2.100 - 'password_change.cgi' Username Enumeration",
-      "description": "Webmin Usermin 2.100 - 'password_change.cgi' Username Enumeration",
+      "name": "Webmin Usermin 2.100 - 'password_change.cgi' Username Enumeration (2)",
+      "description": "Webmin Usermin 2.100 - 'password_change.cgi' Username Enumeration (2)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/cgi/webapps/52254.py"
     },
     {
@@ -1850,8 +1858,8 @@
   "CVE-2024-27686": [
     {
       "source": "exploitdb",
-      "name": "MikroTik RouterOS 6.40.5 - 6.44 and 6.48.1 - 6.49.10 - Denial of Service (DoS)",
-      "description": "MikroTik RouterOS 6.40.5 - 6.44 and 6.48.1 - 6.49.10 - Denial of Service (DoS)",
+      "name": "MikroTik RouterOS 6.40.5 <= 6.44 / 6.48.1 <= 6.49.10 - Denial of Service (DoS)",
+      "description": "MikroTik RouterOS 6.40.5 <= 6.44 / 6.48.1 <= 6.49.10 - Denial of Service (DoS)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/hardware/dos/51931.py"
     }
   ],
