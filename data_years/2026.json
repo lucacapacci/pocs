@@ -393,6 +393,14 @@
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-20079.yaml"
     }
   ],
+  "CVE-2026-76504": [
+    {
+      "source": "metasploit",
+      "name": "Cisco Catalyst SD-WAN Manager Authentication Bypass to RCE",
+      "description": "This module exploits an authentication bypass in Cisco Catalyst SD-WAN Manager.\n          An unauthenticated request containing an encoded character in the login path creates\n          an administrative session for the reserved cloud operations account.\n\n          For code execution, the module uses that session to create a temporary netadmin user.\n          It logs in through SSH, requests an interactive terminal, and runs vshell to reach the\n          underlying Linux shell. The default target executes a command or fetch payload. The\n          payload handler must be reachable using the selected payload transport. The second\n          target carries an interactive shell over the established SSH connection. The\n          API_SESSION action returns the administrative web session without creating a user.",
+      "file": "https://raw.githubusercontent.com/rapid7/metasploit-framework/refs/heads/master/modules/exploits/linux/http/cisco_sdwan_manager_auth_bypass_rce.rb"
+    }
+  ],
   "CVE-2026-45087": [
     {
       "source": "metasploit",
@@ -1383,14 +1391,6 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/dos/52637.py"
     }
   ],
-  "CVE-2026-55781": [
-    {
-      "source": "exploitdb",
-      "name": "M2Team NanaZip 6.5 - Denial of Service (DoS) (2)",
-      "description": "M2Team NanaZip 6.5 - Denial of Service (DoS) (2)",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/dos/52656.txt"
-    }
-  ],
   "CVE-2026-58058": [
     {
       "source": "exploitdb",
@@ -1922,8 +1922,8 @@
   "CVE-2026-15013": [
     {
       "source": "exploitdb",
-      "name": "miniOrange 5.4.3 - Unauthenticated Auth Bypass",
-      "description": "miniOrange 5.4.3 - Unauthenticated Auth Bypass",
+      "name": "miniOrange 5.4.3 - Unauthenticated Authentication Bypass",
+      "description": "miniOrange 5.4.3 - Unauthenticated Authentication Bypass",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/webapps/52668.py"
     }
   ],
@@ -2317,11 +2317,19 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/python/webapps/52543.py"
     }
   ],
+  "CVE-2026-55781": [
+    {
+      "source": "exploitdb",
+      "name": "M2Team NanaZip 6.5 - 'fs_bsize' Denial of Service (DoS)",
+      "description": "M2Team NanaZip 6.5 - 'fs_bsize' Denial of Service (DoS)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/dos/52656.txt"
+    }
+  ],
   "CVE-2026-55780": [
     {
       "source": "exploitdb",
-      "name": "M2Team NanaZip 6.5 - Denial of Service (DoS) (1)",
-      "description": "M2Team NanaZip 6.5 - Denial of Service (DoS) (1)",
+      "name": "M2Team NanaZip < 6.5.1749.0 - 'DotNetSingleFile' Denial of Service (DoS)",
+      "description": "M2Team NanaZip < 6.5.1749.0 - 'DotNetSingleFile' Denial of Service (DoS)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/dos/52652.txt"
     }
   ],
@@ -2344,16 +2352,16 @@
   "CVE-2026-21248": [
     {
       "source": "exploitdb",
-      "name": "Microsoft Windows 11 25H2 - Heap Overflow",
-      "description": "Microsoft Windows 11 25H2 - Heap Overflow",
+      "name": "Microsoft Windows 11 25H2 - Heap Buffer Overflow",
+      "description": "Microsoft Windows 11 25H2 - Heap Buffer Overflow",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/local/52537.py"
     }
   ],
   "CVE-2026-21244": [
     {
       "source": "exploitdb",
-      "name": "Microsoft Windows 11 25H2 - Heap Overflow",
-      "description": "Microsoft Windows 11 25H2 - Heap Overflow",
+      "name": "Microsoft Windows 11 25H2 - Heap Buffer Overflow",
+      "description": "Microsoft Windows 11 25H2 - Heap Buffer Overflow",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/local/52537.py"
     }
   ],
@@ -2475,6 +2483,14 @@
       "name": "Frontend File Manager Plugin <= 23.5 - Unauthenticated Arbitrary Email Sending",
       "description": "Frontend File Manager Plugin WordPress plugin through 23.5 contains an open relay and unauthorized file access vulnerability caused by lack of authentication and security checks, letting unauthenticated attackers send emails and access files, exploit requires no authentication.\n",
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-0829.yaml"
+    }
+  ],
+  "CVE-2026-100397": [
+    {
+      "source": "nuclei",
+      "name": "Rucio - Authentication Bypass via SSH Challenge Token",
+      "description": "Rucio versions prior to 35.9.1, 38.6.1, 40.4.2, and 41.1.1 store SSH challenge tokens in the authentication tokens table and accept them in validate_auth_token. Because GET /auth/ssh_challenge_token issues a short-lived challenge token for any existing account supplied in the X-Rucio-Account header without authentication, remote unauthenticated attackers can request a challenge token for an administrative account such as root and present it in X-Rucio-Auth-Token to impersonate that account.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-100397.yaml"
     }
   ],
   "CVE-2026-100519": [
@@ -2765,6 +2781,14 @@
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-1115.yaml"
     }
   ],
+  "CVE-2026-112244": [
+    {
+      "source": "nuclei",
+      "name": "Duplicator < 5.1.0 - Full Path Disclosure",
+      "description": "The Duplicator WordPress plugin before 5.1.0 (and Duplicator Pro before 5.1.0) does not prevent direct access to its bundled installer entry points, installer/dup-installer/main.installer.php and installer/dup-installer/api/router.php. When these files are requested directly outside an extracted package context, they initialise without their expected dependencies and throw an uncaught exception (\"Not init CSFR CLASS\" from src/Utils/SecureCsrf.php) whose stack trace is printed to the response, disclosing the server's absolute filesystem paths to unauthenticated users. Version 5.1.0 added an early exit unless a dup_descriptors_* package directory is present, so the same requests return an empty body.",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-112244.yaml"
+    }
+  ],
   "CVE-2026-112866": [
     {
       "source": "nuclei",
@@ -2851,6 +2875,14 @@
       "name": "Paisa < 0.7.8 - Unauthenticated Path Traversal",
       "description": "Paisa < 0.7.8 contains a path traversal vulnerability caused by improper sanitization of file names in GetFile, GetSheet, DeleteBackups, and DeleteSheetBackups handlers, letting unauthenticated attackers read arbitrary files and delete backups via ../ sequences.\n",
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-116067.yaml"
+    }
+  ],
+  "CVE-2026-116069": [
+    {
+      "source": "nuclei",
+      "name": "NiubiGEO - Server-Side Request Forgery",
+      "description": "NiubiGEO before 0.3.2 contains an unauthenticated server-side request forgery vulnerability. A remote attacker can submit a crafted domain value to POST /audit-plan, causing the server to fetch arbitrary hosts including IP literals, localhost, and private or link-local siteEvidence JSON. The fix in 0.3.2 validates the domain with validatePublicWebUrl and rejects private destinations with HTTP 400 (\"domain must be a public HTTP(S) website\"), so pointing domain at the server's own loopback address separates vulnerable from patched instances.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-116069.yaml"
     }
   ],
   "CVE-2026-116070": [
@@ -3037,6 +3069,14 @@
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-118539.yaml"
     }
   ],
+  "CVE-2026-118754": [
+    {
+      "source": "nuclei",
+      "name": "Dolibarr ERP/CRM < 24.0.2 - Unauthenticated Draft Job Position Disclosure",
+      "description": "Dolibarr ERP/CRM before 24.0.2 contains a missing authorization vulnerability in htdocs/public/recruitment/view.php that allows unauthenticated attackers to view unpublished draft job positions. Attackers can enumerate sequential provisional references via the ref parameter to read titles, descriptions, salary budgets, and recruiter names and emails. The public view also accepted applications on draft, filled, canceled, and nonexistent job positions before the fix.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-118754.yaml"
+    }
+  ],
   "CVE-2026-119199": [
     {
       "source": "nuclei",
@@ -3179,6 +3219,14 @@
       "name": "WP Recipe Maker < 10.9.2 - Unauthenticated Password-Protected Recipe Disclosure",
       "description": "WP Recipe Maker WordPress plugin < 10.9.2 contains an information disclosure caused by missing password protection check in REST API and structured data output, letting unauthenticated users read full recipe content in password-protected posts, exploit requires no authentication.\n",
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-122060.yaml"
+    }
+  ],
+  "CVE-2026-122062": [
+    {
+      "source": "nuclei",
+      "name": "Pronamic Pay < 11.1.0 - Unauthenticated Form Submission Disclosure",
+      "description": "Pronamic Pay WordPress plugin before 11.1.0 stores form submissions as posts with the `publish` status on a `pronamic_submission` post type registered with `show_in_rest: true` and the default REST posts controller, letting unauthenticated users read the messages visitors submitted through the bundled forms via the WordPress REST API. Version 11.1.0 stores submissions with the `private` status and introduces a dedicated REST controller that requires `edit_posts` for every read.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-122062.yaml"
     }
   ],
   "CVE-2026-12227": [
@@ -3349,6 +3397,14 @@
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-12609.yaml"
     }
   ],
+  "CVE-2026-126997": [
+    {
+      "source": "nuclei",
+      "name": "JeecgBoot - Server Side Request Forgery",
+      "description": "JeecgBoot 3.9.6 and earlier has a server-side request forgery in the RestTemplate.exchange call on the flow-run endpoint. Remote attackers can make arbitrary requests, and exploitation requires network access.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-126997.yaml"
+    }
+  ],
   "CVE-2026-12741": [
     {
       "source": "nuclei",
@@ -3403,6 +3459,14 @@
       "name": "Gameyfin < 2.6.2 - Missing Authorization in Synchronous Hilla Endpoints",
       "description": "Gameyfin before 2.6.2 allows unauthenticated attackers to bypass login-required mode by calling synchronous methods of Hilla endpoints annotated with @AnonymousAllowed. The LiveSubscriptionSecurity aspect only guarded methods returning a Flux, so synchronous methods such as PlatformEndpoint.getStats returned catalog data (platforms, libraries, plugin and game request metadata) without authentication.\n",
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-129131.yaml"
+    }
+  ],
+  "CVE-2026-129171": [
+    {
+      "source": "nuclei",
+      "name": "NginxPulse 1.5.0 < 1.6.26 - Unauthenticated SQL Injection",
+      "description": "NginxPulse 1.5.0 before 1.6.26 builds the table name of its statistics queries from the id parameter of the unauthenticated /api/stats/:type endpoint with fmt.Sprintf. An attacker can close the quoted table identifier and append SQL, and PostgreSQL errors are returned in the response, which allows error-based extraction of database contents.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-129171.yaml"
     }
   ],
   "CVE-2026-129243": [
@@ -3643,6 +3707,14 @@
       "name": "MountDev AI MCP Connector <= 1.6.1 - Unauthenticated Admin OAuth Token Exposure",
       "description": "MountDev AI MCP Connector for WordPress (mountdev-ai-mcp-connector) <= 1.6.1 is vulnerable to unauthenticated authorization bypass (CWE-862) via its OAuth 2.0 implementation. The plugin exposes a publicly accessible Dynamic Client Registration endpoint (/mcp-register) at WordPress init-level that allows any unauthenticated caller to register arbitrary OAuth clients. The subsequent authorization endpoint (/wp-json/mountdev-ai-mcp-connector/v1/oauth/authorize) then auto-approves the OAuth flow using the first WordPress administrator account found via get_users({role: administrator, number: 1}), issuing an admin-bound authorization code without checking who is making the request. Exchanging this code at /mcp-token yields a full Bearer token granting administrator-equivalent access to the MCP tool surface and all exposed WordPress content, users, options, and settings.\n",
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-15015.yaml"
+    }
+  ],
+  "CVE-2026-15090": [
+    {
+      "source": "nuclei",
+      "name": "WordPress Link Library <= 7.9.2 - Unauthenticated SQL Injection",
+      "description": "The Link Library plugin for WordPress is vulnerable to time-based SQL Injection via the 'link_url' parameter in all versions up to, and including, 7.9.2 due to insufficient escaping on the user supplied parameter and lack of sufficient preparation on the existing SQL query. This makes it possible for unauthenticated attackers to append additional SQL queries into already existing queries that can be used to extract sensitive information from the database.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-15090.yaml"
     }
   ],
   "CVE-2026-15094": [
@@ -4461,6 +4533,14 @@
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-27542.yaml"
     }
   ],
+  "CVE-2026-27584": [
+    {
+      "source": "nuclei",
+      "name": "Actual Budget < 26.2.1 - Missing Authentication",
+      "description": "Actual Budget server before 26.2.1 contains a missing authentication caused by the SimpleFIN and Pluggy.ai bank-sync routers not using the session validation middleware, letting unauthenticated attackers query the bank-sync endpoints.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-27584.yaml"
+    }
+  ],
   "CVE-2026-27604": [
     {
       "source": "nuclei",
@@ -4787,6 +4867,14 @@
       "name": "Tautulli <= 2.16.1 - Path Traversal",
       "description": "Tautulli is a monitoring and tracking tool for Plex Media Server. Prior to version 2.17.0, the `/newsletter/image/images` endpoint joins user-controlled path segments onto the newsletter image directory without containment validation. Authentication is not required for this endpoint, allowing unauthenticated attackers to perform directory traversal and read arbitrary files accessible to the server process. Reading `config/config.ini` discloses the API key, the hashed admin password, the JWT token secret, and the Plex Media Server token. Version 2.17.0 fixes this issue.\n",
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-31831.yaml"
+    }
+  ],
+  "CVE-2026-31882": [
+    {
+      "source": "nuclei",
+      "name": "Dagu < 2.2.4 - Authentication Bypass",
+      "description": "Dagu before 2.2.4 contains an authentication bypass caused by the Server-Sent Events API not enforcing Basic authentication, letting unauthenticated attackers subscribe to the /api/v1/events streams.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-31882.yaml"
     }
   ],
   "CVE-2026-32201": [
@@ -6193,7 +6281,7 @@
     {
       "source": "nuclei",
       "name": "Kestra <= 1.3.20 - Remote Code Execution",
-      "description": "Kestra <= 1.3.20 contains an authentication bypass caused by misclassification of /configs endpoint in REST API filter, letting unauthenticated attackers create and execute root-level tasks, exploit requires unauthenticated access to /configs endpoint.\n",
+      "description": "Kestra <= 1.3.20 contains an authentication bypass caused by misclassification of /configs endpoint in REST API filter, letting unauthenticated attackers create and execute root-level tasks, exploit requires unauthenticated access to /configs endpoint.\nNOTE: this vulnerability is also tracked as CVE-2026-49869 (GHSA-5vc5-wxxq-3fjx), which is listed in the CISA KEV catalog.\n",
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-53576.yaml"
     }
   ],
@@ -6371,6 +6459,14 @@
       "name": "Divi Form Builder <=5.1.8 - Unauthenticated Arbitrary File Upload RCE",
       "description": "The Divi Form Builder plugin for WordPress versions 5.1.8 and prior contains an unauthenticated arbitrary file upload vulnerability in the do_image_upload() AJAX handler. The user-controlled acceptFileTypes POST parameter is injected unsanitized into a PHP regex for file extension validation. By supplying acceptFileTypes=phtml the constructed regex accepts .phtml files while the plugin's .htaccess only blocks .php, so Apache executes .phtml files as PHP. The required nonce (fb_nonce) is publicly embedded in any page containing a Divi form via the de_fb_obj JavaScript object. Uploaded shells land in /wp-content/uploads/de_fb_uploads/. Fixed in 5.1.9.\n",
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-5524.yaml"
+    }
+  ],
+  "CVE-2026-55255": [
+    {
+      "source": "nuclei",
+      "name": "Langflow < 1.9.1 - Insecure Direct Object Reference",
+      "description": "Langflow prior to 1.9.1 contains an insecure direct object reference (IDOR) vulnerability in the /api/v1/responses endpoint. The get_flow_by_id_or_endpoint_name helper looks up flows by UUID without verifying ownership, allowing an authenticated attacker to execute any flow belonging to another user by specifying the victim's flow ID in the request.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-55255.yaml"
     }
   ],
   "CVE-2026-55450": [
@@ -6661,6 +6757,14 @@
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-59801.yaml"
     }
   ],
+  "CVE-2026-59822": [
+    {
+      "source": "nuclei",
+      "name": "LiteLLM < 1.84.0 - MCP Authentication Bypass",
+      "description": "LiteLLM before 1.84.0 exposes the Model Context Protocol (MCP) Streamable HTTP endpoint at /mcp/ behind an authentication handler that falls back to an anonymous session. In MCPRequestHandler.process_mcp_request(), when a request carries an Authorization header but no x-litellm-api-key header, a failed LiteLLM key validation that surfaces as a 401 or 403 is swallowed and replaced with an empty UserAPIKeyAuth() object. A remote unauthenticated attacker can therefore present any fabricated bearer token and establish an authenticated MCP session.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-59822.yaml"
+    }
+  ],
   "CVE-2026-60004": [
     {
       "source": "nuclei",
@@ -6691,6 +6795,14 @@
       "name": "PraisonAI AgentOS < 1.7.3 - Missing Authentication",
       "description": "The AgentOS server in the PraisonAI TypeScript package (npm praisonai) before 1.7.3 binds to 0.0.0.0 with an empty API key by default, and the API key middleware is only registered when a key is configured. A server started with the documented quickstart exposes GET /api/agents, which discloses agent names, roles and instructions (system prompts), and POST /api/chat, which invokes agents, to any unauthenticated network client.\n",
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-61426.yaml"
+    }
+  ],
+  "CVE-2026-61500": [
+    {
+      "source": "nuclei",
+      "name": "Rejetto HFS 3.0.0 - 3.2.0 - Session Forgery via Predictable Signing Key",
+      "description": "Rejetto HFS (HTTP File Server) 3.0.0 through 3.2.0 derives its session-cookie signing key from the non-cryptographic Math.random() generator and discloses outputs of the same generator to unauthenticated clients during login. A remote attacker can collect a small number of login responses, reconstruct the generator's state, recover the signing key, and forge a valid administrator session cookie.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-61500.yaml"
     }
   ],
   "CVE-2026-61511": [
@@ -7067,6 +7179,14 @@
       "name": "Kestra < 2.0.0 - Unauthenticated Management Endpoint Exposure",
       "description": "Kestra before 2.0.0 serves the Micronaut management endpoints on port 8081 with all endpoints enabled and marked as non-sensitive. The basic-auth filter only protects the main API on port 8080, so an unauthenticated attacker who can reach the management port can read the resolved application configuration through /env and change runtime log levels through /loggers.\n",
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-73245.yaml"
+    }
+  ],
+  "CVE-2026-73665": [
+    {
+      "source": "nuclei",
+      "name": "FreePBX - Command Injection",
+      "description": "FreePBX versions before 17.0.9 have a command injection flaw caused by inconsistent authentication middleware on UCP Node server Socket.IO namespaces. The checkAuth middleware is applied only to the default namespace, so an unauthenticated client can connect to the conferences namespace and inject arbitrary Asterisk Manager Interface actions via CRLF in event parameters, achieving remote code execution as the asterisk service user.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-73665.yaml"
     }
   ],
   "CVE-2026-73969": [
@@ -7675,6 +7795,14 @@
       "name": "Click n Chat < 1.1.3 - Unauthenticated SQL Injection",
       "description": "The Click n Chat (Chat Widget Integration) WordPress plugin before 1.1.3 does not sanitise sort parameters before using them in a SQL ORDER BY clause, allowing unauthenticated attackers to perform SQL injection attacks.\n",
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-92998.yaml"
+    }
+  ],
+  "CVE-2026-93389": [
+    {
+      "source": "nuclei",
+      "name": "LiteSpeed Cache <= 7.9.1 - WooCommerce Store API Cart Cache Exposure",
+      "description": "LiteSpeed Cache through 7.9.1 can publicly cache WooCommerce Store API cart and checkout responses without varying on the Cart-Token or WooCommerce session, allowing a different client to receive a shopper's cart data and live Cart-Token.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-93389.yaml"
     }
   ],
   "CVE-2026-93485": [

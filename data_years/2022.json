@@ -124,8 +124,8 @@
     },
     {
       "source": "exploitdb",
-      "name": "Icinga Web 2.10 - Arbitrary File Disclosure",
-      "description": "Icinga Web 2.10 - Arbitrary File Disclosure",
+      "name": "Icinga Web 2.10 - 'icinga-php-thirdparty' Arbitrary File Read",
+      "description": "Icinga Web 2.10 - 'icinga-php-thirdparty' Arbitrary File Read",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/51329.py"
     },
     {
@@ -1474,8 +1474,8 @@
   "CVE-2022-30076": [
     {
       "source": "exploitdb",
-      "name": "ENTAB ERP 1.0 - Username PII Leak",
-      "description": "ENTAB ERP 1.0 - Username PII Leak",
+      "name": "ENTAB ERP 1.0 - 'UserId' Information Disclosure",
+      "description": "ENTAB ERP 1.0 - 'UserId' Information Disclosure",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/asp/webapps/51335.txt"
     }
   ],
@@ -1860,8 +1860,8 @@
   "CVE-2022-34047": [
     {
       "source": "exploitdb",
-      "name": "Wavlink WN530HG4 - Password Disclosure",
-      "description": "Wavlink WN530HG4 - Password Disclosure",
+      "name": "Wavlink WN530HG4 - Credential Disclosure",
+      "description": "Wavlink WN530HG4 - Credential Disclosure",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/hardware/webapps/50991.txt"
     },
     {
@@ -1869,6 +1869,20 @@
       "name": "WAVLINK WN530HG4 - Improper Access Control",
       "description": "WAVLINK WN530HG4 M30HG4.V5030.191116 is susceptible to improper access control. An attacker can obtain usernames and passwords via view-source:http://IP_ADDRESS/set_safety.shtml?r=52300 and searching for [var syspasswd] and thereby possibly obtain sensitive information, modify data, and/or execute unauthorized operations.\n",
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2022/CVE-2022-34047.yaml"
+    }
+  ],
+  "CVE-2022-34046": [
+    {
+      "source": "exploitdb",
+      "name": "Wavlink WN533A8 - Credential Disclosure",
+      "description": "Wavlink WN533A8 - Credential Disclosure",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/hardware/webapps/50990.txt"
+    },
+    {
+      "source": "nuclei",
+      "name": "WAVLINK WN533A8 - Improper Access Control",
+      "description": "WAVLINK WN533A8 M33A8.V5030.190716 is susceptible to improper access control. An attacker can obtain usernames and passwords via view-source:http://IP_ADDRESS/sysinit.shtml?r=52300 and searching for [logincheck(user);] and thereby possibly obtain sensitive information, modify data, and/or execute unauthorized operations.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2022/CVE-2022-34046.yaml"
     }
   ],
   "CVE-2022-34048": [
@@ -1883,20 +1897,6 @@
       "name": "Wavlink WN-533A8 - Cross-Site Scripting",
       "description": "Wavlink WN-533A8 M33A8.V5030.190716 contains a reflected cross-site scripting vulnerability via the login_page parameter.\n",
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2022/CVE-2022-34048.yaml"
-    }
-  ],
-  "CVE-2022-34046": [
-    {
-      "source": "exploitdb",
-      "name": "Wavlink WN533A8 - Password Disclosure",
-      "description": "Wavlink WN533A8 - Password Disclosure",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/hardware/webapps/50990.txt"
-    },
-    {
-      "source": "nuclei",
-      "name": "WAVLINK WN533A8 - Improper Access Control",
-      "description": "WAVLINK WN533A8 M33A8.V5030.190716 is susceptible to improper access control. An attacker can obtain usernames and passwords via view-source:http://IP_ADDRESS/sysinit.shtml?r=52300 and searching for [logincheck(user);] and thereby possibly obtain sensitive information, modify data, and/or execute unauthorized operations.\n",
-      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2022/CVE-2022-34046.yaml"
     }
   ],
   "CVE-2022-50890": [
@@ -2028,8 +2028,8 @@
   "CVE-2022-2025": [
     {
       "source": "exploitdb",
-      "name": "Grandstream GSD3710 1.0.11.13 - Stack Overflow",
-      "description": "Grandstream GSD3710 1.0.11.13 - Stack Overflow",
+      "name": "Grandstream GSD3710 1.0.11.13 - Stack Buffer Overflow",
+      "description": "Grandstream GSD3710 1.0.11.13 - Stack Buffer Overflow",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/remote/52313.py"
     }
   ],
@@ -2201,20 +2201,6 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/webapps/51186.txt"
     }
   ],
-  "CVE-2022-3766": [
-    {
-      "source": "exploitdb",
-      "name": "phpMyFAQ 3.1.7 - Reflected Cross-Site Scripting (XSS) (2)",
-      "description": "phpMyFAQ 3.1.7 - Reflected Cross-Site Scripting (XSS) (2)",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/webapps/52445.txt"
-    },
-    {
-      "source": "nuclei",
-      "name": "phpMyFAQ < 3.1.8 - Cross-Site Scripting",
-      "description": "phpMyFAQ versions prior to 3.1.8 contain a reflected cross-site scripting vulnerability in the search functionality. The application fails to properly sanitize user input in the search parameter, allowing attackers to inject and execute malicious JavaScript code in the context of other users' browsers.\n",
-      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2022/CVE-2022-3766.yaml"
-    }
-  ],
   "CVE-2022-47870": [
     {
       "source": "exploitdb",
@@ -2332,8 +2318,8 @@
   "CVE-2022-23513": [
     {
       "source": "exploitdb",
-      "name": "AdminLTE PiHole 5.18 - Broken Access Control",
-      "description": "AdminLTE PiHole 5.18 - Broken Access Control",
+      "name": "AdminLTE PiHole 5.18 - Missing Authorization",
+      "description": "AdminLTE PiHole 5.18 - Missing Authorization",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/51705.txt"
     }
   ],
@@ -2490,8 +2476,8 @@
   "CVE-2022-1588": [
     {
       "source": "exploitdb",
-      "name": "Contao 4.13.2 - Cross-Site Scripting (XSS)",
-      "description": "Contao 4.13.2 - Cross-Site Scripting (XSS)",
+      "name": "Contao 4.13.2 - Reflected Cross-Site Scripting (XSS)",
+      "description": "Contao 4.13.2 - Reflected Cross-Site Scripting (XSS)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/50945.txt"
     }
   ],
@@ -3050,9 +3036,23 @@
   "CVE-2022-4407": [
     {
       "source": "exploitdb",
-      "name": "phpMyFAQ 3.1.7 - Reflected Cross-Site Scripting (XSS) (1)",
-      "description": "phpMyFAQ 3.1.7 - Reflected Cross-Site Scripting (XSS) (1)",
+      "name": "phpMyFAQ 3.1.7 - 'action' Reflected Cross-Site Scripting (XSS)",
+      "description": "phpMyFAQ 3.1.7 - 'action' Reflected Cross-Site Scripting (XSS)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/52226.txt"
+    }
+  ],
+  "CVE-2022-3766": [
+    {
+      "source": "exploitdb",
+      "name": "phpMyFAQ 3.1.7 - 'search' Reflected Cross-Site Scripting (XSS)",
+      "description": "phpMyFAQ 3.1.7 - 'search' Reflected Cross-Site Scripting (XSS)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/52445.txt"
+    },
+    {
+      "source": "nuclei",
+      "name": "phpMyFAQ < 3.1.8 - Cross-Site Scripting",
+      "description": "phpMyFAQ versions prior to 3.1.8 contain a reflected cross-site scripting vulnerability in the search functionality. The application fails to properly sanitize user input in the search parameter, allowing attackers to inject and execute malicious JavaScript code in the context of other users' browsers.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2022/CVE-2022-3766.yaml"
     }
   ],
   "CVE-2022-27308": [
@@ -3272,8 +3272,8 @@
   "CVE-2022-50953": [
     {
       "source": "exploitdb",
-      "name": "WordPress Plugin admin-word-count-column 2.2 - Local File Read",
-      "description": "WordPress Plugin admin-word-count-column 2.2 - Local File Read",
+      "name": "WordPress Plugin admin-word-count-column 2.2 - 'path' Directory Traversal",
+      "description": "WordPress Plugin admin-word-count-column 2.2 - 'path' Directory Traversal",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/50845.txt"
     }
   ],
@@ -3304,8 +3304,8 @@
   "CVE-2022-50959": [
     {
       "source": "exploitdb",
-      "name": "WordPress Plugin Contact Form Builder 1.6.1 - Cross-Site Scripting (XSS)",
-      "description": "WordPress Plugin Contact Form Builder 1.6.1 - Cross-Site Scripting (XSS)",
+      "name": "WordPress Plugin Contact Form Builder 1.6.1 - 'form_id' Reflected Cross-Site Scripting (XSS)",
+      "description": "WordPress Plugin Contact Form Builder 1.6.1 - 'form_id' Reflected Cross-Site Scripting (XSS)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/50734.txt"
     }
   ],
@@ -3396,8 +3396,8 @@
   "CVE-2022-50958": [
     {
       "source": "exploitdb",
-      "name": "WordPress Plugin Jetpack 9.1 - Cross-Site Scripting (XSS)",
-      "description": "WordPress Plugin Jetpack 9.1 - Cross-Site Scripting (XSS)",
+      "name": "WordPress Plugin Jetpack 9.1 - 'post_id' Reflected Cross-Site Scripting (XSS)",
+      "description": "WordPress Plugin Jetpack 9.1 - 'post_id' Reflected Cross-Site Scripting (XSS)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/50735.txt"
     }
   ],
@@ -3878,8 +3878,8 @@
   "CVE-2022-25090": [
     {
       "source": "exploitdb",
-      "name": "Printix Client 1.3.1106.0 - Privilege Escalation",
-      "description": "Printix Client 1.3.1106.0 - Privilege Escalation",
+      "name": "Printix Client 1.3.1106.0 - Local Privilege Escalation (LPE)",
+      "description": "Printix Client 1.3.1106.0 - Local Privilege Escalation (LPE)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/local/50812.cs"
     }
   ],
@@ -3894,8 +3894,8 @@
   "CVE-2022-47529": [
     {
       "source": "exploitdb",
-      "name": "RSA NetWitness Platform 12.2 - Incorrect Access Control / Code Execution",
-      "description": "RSA NetWitness Platform 12.2 - Incorrect Access Control / Code Execution",
+      "name": "RSA NetWitness Platform 12.2 - Missing Authorization / Code Execution",
+      "description": "RSA NetWitness Platform 12.2 - Missing Authorization / Code Execution",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/local/51336.txt"
     }
   ],
