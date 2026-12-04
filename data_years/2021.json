@@ -794,7 +794,7 @@
       "source": "exploitdb",
       "name": "Ivanti Endpoint Manager 4.6 - Remote Code Execution (RCE)",
       "description": "Ivanti Endpoint Manager 4.6 - Remote Code Execution (RCE)",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/remote/50833.txt"
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/remote/50833.txt"
     },
     {
       "source": "nuclei",
@@ -1292,15 +1292,15 @@
     },
     {
       "source": "exploitdb",
-      "name": "VMware vCenter Server 7.0 - Unauthenticated File Upload",
-      "description": "VMware vCenter Server 7.0 - Unauthenticated File Upload",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/webapps/49602.py"
+      "name": "VMware vCenter Server 7.0 - Unauthenticated Remote Code Execution (RCE)",
+      "description": "VMware vCenter Server 7.0 - Unauthenticated Remote Code Execution (RCE)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/jsp/webapps/50056.py"
     },
     {
       "source": "exploitdb",
-      "name": "VMware vCenter Server 7.0 - Unauthenticated Remote Code Execution (RCE)",
-      "description": "VMware vCenter Server 7.0 - Unauthenticated Remote Code Execution (RCE)",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/webapps/50056.py"
+      "name": "VMware vCenter Server 7.0 - Unauthenticated File Upload",
+      "description": "VMware vCenter Server 7.0 - Unauthenticated File Upload",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/webapps/49602.py"
     },
     {
       "source": "nuclei",
@@ -1743,20 +1743,20 @@
       "file": "https://raw.githubusercontent.com/rapid7/metasploit-framework/refs/heads/master/modules/post/windows/gather/credentials/windows_sam_hivenightmare.rb"
     }
   ],
-  "CVE-2021-47752": [
-    {
-      "source": "exploitdb",
-      "name": "AWebServer GhostBuilding 18 - Denial of Service (DoS)",
-      "description": "AWebServer GhostBuilding 18 - Denial of Service (DoS)",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/android/remote/50629.py"
-    }
-  ],
   "CVE-2021-45783": [
     {
       "source": "exploitdb",
       "name": "Bookeen Notea - Directory Traversal",
       "description": "Bookeen Notea - Directory Traversal",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/android/remote/50897.txt"
+    }
+  ],
+  "CVE-2021-47752": [
+    {
+      "source": "exploitdb",
+      "name": "Sylkat AWebServer GhostBuilding 18 - Denial of Service (DoS)",
+      "description": "Sylkat AWebServer GhostBuilding 18 - Denial of Service (DoS)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/android/remote/50629.py"
     }
   ],
   "CVE-2021-47708": [
@@ -1773,6 +1773,14 @@
       "name": "COMMAX Smart Home Ruvie CCTV Bridge DVR Service - RTSP Credentials Disclosure",
       "description": "COMMAX Smart Home Ruvie CCTV Bridge DVR Service - RTSP Credentials Disclosure",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/asp/webapps/50208.txt"
+    }
+  ],
+  "CVE-2021-27828": [
+    {
+      "source": "exploitdb",
+      "name": "In4Suit ERP 3.2.74.1370 - 'txtLoginId' SQL Injection (SQLi)",
+      "description": "In4Suit ERP 3.2.74.1370 - 'txtLoginId' SQL Injection (SQLi)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/asp/webapps/49884.txt"
     }
   ],
   "CVE-2021-47777": [
@@ -1919,6 +1927,34 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/hardware/remote/50133.py"
     }
   ],
+  "CVE-2021-46381": [
+    {
+      "source": "exploitdb",
+      "name": "D-Link DAP-1620 A1 1.01 - Directory Traversal",
+      "description": "D-Link DAP-1620 A1 1.01 - Directory Traversal",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/cgi/remote/50919.txt"
+    },
+    {
+      "source": "nuclei",
+      "name": "D-Link DAP-1620 - Local File Inclusion",
+      "description": "D-Link DAP-1620 is susceptible to local file Inclusion due to path traversal that can  lead to unauthorized internal files reading [/etc/passwd] and [/etc/shadow].",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2021/CVE-2021-46381.yaml"
+    }
+  ],
+  "CVE-2021-46417": [
+    {
+      "source": "exploitdb",
+      "name": "Franklin Fueling Systems Colibri Controller Module 1.8.19.8580 - Local File Inclusion (LFI)",
+      "description": "Franklin Fueling Systems Colibri Controller Module 1.8.19.8580 - Local File Inclusion (LFI)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/cgi/remote/50861.txt"
+    },
+    {
+      "source": "nuclei",
+      "name": "Franklin Fueling Systems Colibri Controller Module 1.8.19.8580 - Local File Inclusion",
+      "description": "Franklin Fueling Systems Colibri Controller Module 1.8.19.8580 is susceptible to local file inclusion because of insecure handling of a download function that leads to disclosure of internal files due to path traversal with root privileges.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2021/CVE-2021-46417.yaml"
+    }
+  ],
   "CVE-2021-43164": [
     {
       "source": "exploitdb",
@@ -2053,6 +2089,14 @@
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2021/CVE-2021-20837.yaml"
     }
   ],
+  "CVE-2021-41487": [
+    {
+      "source": "exploitdb",
+      "name": "NOKIA VitalSuite SPM 2020 - 'UserName' SQL Injection (SQLi)",
+      "description": "NOKIA VitalSuite SPM 2020 - 'UserName' SQL Injection (SQLi)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/cgi/webapps/48528.txt"
+    }
+  ],
   "CVE-2021-47726": [
     {
       "source": "exploitdb",
@@ -2095,6 +2139,20 @@
       "name": "Telesquare TLR-2855KS6 - Arbitrary File Deletion",
       "description": "An unauthorized file deletion vulnerability in Telesquare TLR-2855KS6 via DELETE method can allow deletion of system files and scripts.\n",
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2021/CVE-2021-46419.yaml"
+    }
+  ],
+  "CVE-2021-42071": [
+    {
+      "source": "exploitdb",
+      "name": "Visual Tools DVR VX16 4.2.28.0 - Unauthenticated OS Command Injection",
+      "description": "Visual Tools DVR VX16 4.2.28.0 - Unauthenticated OS Command Injection",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/cgi/webapps/50098.sh"
+    },
+    {
+      "source": "nuclei",
+      "name": "Visual Tools DVR VX16 4.2.28.0 - Unauthenticated OS Command Injection",
+      "description": "Visual Tools DVR VX16 4.2.28.0 could allow an unauthenticated, remote attacker to perform command injection attacks against an affected device.",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2021/CVE-2021-42071.yaml"
     }
   ],
   "CVE-2021-47722": [
@@ -2143,20 +2201,20 @@
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2021/CVE-2021-40856.yaml"
     }
   ],
+  "CVE-2021-40858": [
+    {
+      "source": "exploitdb",
+      "name": "Auerswald COMpact 8.0B - 'fileName' Authenticated Directory Traversal",
+      "description": "Auerswald COMpact 8.0B - 'fileName' Authenticated Directory Traversal",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/hardware/remote/50568.txt"
+    }
+  ],
   "CVE-2021-40857": [
     {
       "source": "exploitdb",
       "name": "Auerswald COMpact 8.0B - 'passwd' Privilege Escalation",
       "description": "Auerswald COMpact 8.0B - 'passwd' Privilege Escalation",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/hardware/remote/50567.txt"
-    }
-  ],
-  "CVE-2021-40858": [
-    {
-      "source": "exploitdb",
-      "name": "Auerswald COMpact 8.0B - Arbitrary File Disclosure",
-      "description": "Auerswald COMpact 8.0B - Arbitrary File Disclosure",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/hardware/remote/50568.txt"
     }
   ],
   "CVE-2021-40859": [
@@ -2195,20 +2253,6 @@
       "name": "Cypress Solutions CTM-200/CTM-ONE - Hard-coded Credentials Remote Root (Telnet/SSH)",
       "description": "Cypress Solutions CTM-200/CTM-ONE - Hard-coded Credentials Remote Root (Telnet/SSH)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/hardware/remote/50407.py"
-    }
-  ],
-  "CVE-2021-46381": [
-    {
-      "source": "exploitdb",
-      "name": "D-Link DAP-1620 A1 1.01 - Directory Traversal",
-      "description": "D-Link DAP-1620 A1 1.01 - Directory Traversal",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/hardware/remote/50919.txt"
-    },
-    {
-      "source": "nuclei",
-      "name": "D-Link DAP-1620 - Local File Inclusion",
-      "description": "D-Link DAP-1620 is susceptible to local file Inclusion due to path traversal that can  lead to unauthorized internal files reading [/etc/passwd] and [/etc/shadow].",
-      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2021/CVE-2021-46381.yaml"
     }
   ],
   "CVE-2021-46378": [
@@ -2650,8 +2694,8 @@
   "CVE-2021-30048": [
     {
       "source": "exploitdb",
-      "name": "Novel Boutique House-plus 3.5.1 - Arbitrary File Download",
-      "description": "Novel Boutique House-plus 3.5.1 - Arbitrary File Download",
+      "name": "Novel Boutique House-plus 3.5.1 - 'filePath' Authenticated Directory Traversal",
+      "description": "Novel Boutique House-plus 3.5.1 - 'filePath' Authenticated Directory Traversal",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/java/webapps/49724.txt"
     }
   ],
@@ -2687,6 +2731,56 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/java/webapps/50027.py"
     }
   ],
+  "CVE-2021-34369": [
+    {
+      "source": "exploitdb",
+      "name": "Accela Civic Platform 21.1 - 'contactSeqNumber' Insecure Direct Object Reference (IDOR)",
+      "description": "Accela Civic Platform 21.1 - 'contactSeqNumber' Insecure Direct Object Reference (IDOR)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/jsp/webapps/49991.txt"
+    }
+  ],
+  "CVE-2021-33904": [
+    {
+      "source": "exploitdb",
+      "name": "Accela Civic Platform 21.1 - 'servProvCode' Cross-Site Scripting (XSS)",
+      "description": "Accela Civic Platform 21.1 - 'servProvCode' Cross-Site Scripting (XSS)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/jsp/webapps/49980.txt"
+    },
+    {
+      "source": "nuclei",
+      "name": "Accela Civic Platform <=21.1 - Cross-Site Scripting",
+      "description": "Accela Civic Platform through 21.1 contains a cross-site scripting vulnerability via the security/hostSignon.do parameter servProvCode.",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2021/CVE-2021-33904.yaml"
+    }
+  ],
+  "CVE-2021-34370": [
+    {
+      "source": "exploitdb",
+      "name": "Accela Civic Platform 21.1 - 'successURL' Cross-Site Scripting (XSS)",
+      "description": "Accela Civic Platform 21.1 - 'successURL' Cross-Site Scripting (XSS)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/jsp/webapps/49990.txt"
+    },
+    {
+      "source": "nuclei",
+      "name": "Accela Civic Platform <=21.1 - Cross-Site Scripting",
+      "description": "Accela Civic Platform through 21.1 contains a cross-site scripting vulnerability via  ssoAdapter/logoutAction.do successURL.",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2021/CVE-2021-34370.yaml"
+    }
+  ],
+  "CVE-2021-31682": [
+    {
+      "source": "exploitdb",
+      "name": "Automated Logic WebCTRL OEM <= 6.5 - 'locale' Reflected Cross-Site Scripting (XSS)",
+      "description": "Automated Logic WebCTRL OEM <= 6.5 - 'locale' Reflected Cross-Site Scripting (XSS)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/jsp/webapps/50463.txt"
+    },
+    {
+      "source": "nuclei",
+      "name": "WebCTRL OEM <= 6.5 - Cross-Site Scripting",
+      "description": "WebCTRL OEM 6.5 and prior is susceptible to a cross-site scripting vulnerability because the login portal does not sanitize the operatorlocale GET parameter.",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2021/CVE-2021-31682.yaml"
+    }
+  ],
   "CVE-2021-29995": [
     {
       "source": "exploitdb",
@@ -2719,20 +2813,6 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/linux/local/49765.txt"
     }
   ],
-  "CVE-2021-46417": [
-    {
-      "source": "exploitdb",
-      "name": "Franklin Fueling Systems Colibri Controller Module 1.8.19.8580 - Local File Inclusion (LFI)",
-      "description": "Franklin Fueling Systems Colibri Controller Module 1.8.19.8580 - Local File Inclusion (LFI)",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/linux/remote/50861.txt"
-    },
-    {
-      "source": "nuclei",
-      "name": "Franklin Fueling Systems Colibri Controller Module 1.8.19.8580 - Local File Inclusion",
-      "description": "Franklin Fueling Systems Colibri Controller Module 1.8.19.8580 is susceptible to local file inclusion because of insecure handling of a download function that leads to disclosure of internal files due to path traversal with root privileges.\n",
-      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2021/CVE-2021-46417.yaml"
-    }
-  ],
   "CVE-2021-45043": [
     {
       "source": "exploitdb",
@@ -2750,8 +2830,8 @@
   "CVE-2021-38759": [
     {
       "source": "exploitdb",
-      "name": "Raspberry Pi 5.10 - Default Credentials",
-      "description": "Raspberry Pi 5.10 - Default Credentials",
+      "name": "Raspberry Pi OS 5.10 - Default Credentials",
+      "description": "Raspberry Pi OS 5.10 - Default Credentials",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/linux/remote/50576.py"
     }
   ],
@@ -2863,14 +2943,6 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/remote/50973.py"
     }
   ],
-  "CVE-2021-43009": [
-    {
-      "source": "exploitdb",
-      "name": "OpServices Opmon 9.11 - Cross-Site Scripting (XSS)",
-      "description": "OpServices Opmon 9.11 - Cross-Site Scripting (XSS)",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/remote/50857.txt"
-    }
-  ],
   "CVE-2021-47952": [
     {
       "source": "exploitdb",
@@ -2891,42 +2963,6 @@
       "name": "vsftpd < 3.0.3 - DoS",
       "description": "vsftpd before 3.0.3 allows remote attackers to cause a denial of service by sending a crafted FTP command.\n",
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/network/cves/2021/CVE-2021-30047.yaml"
-    }
-  ],
-  "CVE-2021-34369": [
-    {
-      "source": "exploitdb",
-      "name": "Accela Civic Platform 21.1 - 'contactSeqNumber' Insecure Direct Object Reference (IDOR)",
-      "description": "Accela Civic Platform 21.1 - 'contactSeqNumber' Insecure Direct Object Reference (IDOR)",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/webapps/49991.txt"
-    }
-  ],
-  "CVE-2021-33904": [
-    {
-      "source": "exploitdb",
-      "name": "Accela Civic Platform 21.1 - 'servProvCode' Cross-Site Scripting (XSS)",
-      "description": "Accela Civic Platform 21.1 - 'servProvCode' Cross-Site Scripting (XSS)",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/webapps/49980.txt"
-    },
-    {
-      "source": "nuclei",
-      "name": "Accela Civic Platform <=21.1 - Cross-Site Scripting",
-      "description": "Accela Civic Platform through 21.1 contains a cross-site scripting vulnerability via the security/hostSignon.do parameter servProvCode.",
-      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2021/CVE-2021-33904.yaml"
-    }
-  ],
-  "CVE-2021-34370": [
-    {
-      "source": "exploitdb",
-      "name": "Accela Civic Platform 21.1 - 'successURL' Cross-Site Scripting (XSS)",
-      "description": "Accela Civic Platform 21.1 - 'successURL' Cross-Site Scripting (XSS)",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/webapps/49990.txt"
-    },
-    {
-      "source": "nuclei",
-      "name": "Accela Civic Platform <=21.1 - Cross-Site Scripting",
-      "description": "Accela Civic Platform through 21.1 contains a cross-site scripting vulnerability via  ssoAdapter/logoutAction.do successURL.",
-      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2021/CVE-2021-34370.yaml"
     }
   ],
   "CVE-2021-37425": [
@@ -2975,36 +3011,6 @@
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2021/CVE-2021-26086.yaml"
     }
   ],
-  "CVE-2021-31682": [
-    {
-      "source": "exploitdb",
-      "name": "Automated Logic WebCTRL OEM <= 6.5 - 'locale' Reflected Cross-Site Scripting (XSS)",
-      "description": "Automated Logic WebCTRL OEM <= 6.5 - 'locale' Reflected Cross-Site Scripting (XSS)",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/webapps/50463.txt"
-    },
-    {
-      "source": "nuclei",
-      "name": "WebCTRL OEM <= 6.5 - Cross-Site Scripting",
-      "description": "WebCTRL OEM 6.5 and prior is susceptible to a cross-site scripting vulnerability because the login portal does not sanitize the operatorlocale GET parameter.",
-      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2021/CVE-2021-31682.yaml"
-    }
-  ],
-  "CVE-2021-44617": [
-    {
-      "source": "exploitdb",
-      "name": "Baixar GLPI Project 9.4.6 - SQL Injection (SQLi)",
-      "description": "Baixar GLPI Project 9.4.6 - SQL Injection (SQLi)",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/webapps/50823.txt"
-    }
-  ],
-  "CVE-2021-47769": [
-    {
-      "source": "exploitdb",
-      "name": "Bdtask Isshue Shopping Cart 3.5 - 'Title' Cross-Site Scripting (XSS)",
-      "description": "Bdtask Isshue Shopping Cart 3.5 - 'Title' Cross-Site Scripting (XSS)",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/webapps/50490.txt"
-    }
-  ],
   "CVE-2021-31721": [
     {
       "source": "exploitdb",
@@ -3049,6 +3055,14 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/webapps/50527.txt"
     }
   ],
+  "CVE-2021-46354": [
+    {
+      "source": "exploitdb",
+      "name": "Cybele Software Thinfinity VirtualUI 2.5.26.2 - 'destAddr' Server-Side Request Forgery (SSRF)",
+      "description": "Cybele Software Thinfinity VirtualUI 2.5.26.2 - 'destAddr' Server-Side Request Forgery (SSRF)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/webapps/50771.txt"
+    }
+  ],
   "CVE-2021-47949": [
     {
       "source": "exploitdb",
@@ -3079,14 +3093,6 @@
       "name": "DMA Radius Manager 4.4.0 - Cross-Site Request Forgery (CSRF)",
       "description": "DMA Radius Manager 4.4.0 - Cross-Site Request Forgery (CSRF)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/webapps/49752.html"
-    }
-  ],
-  "CVE-2021-3318": [
-    {
-      "source": "exploitdb",
-      "name": "DzzOffice 2.02.1 - Multiple Cross-Site Scripting (XSS)",
-      "description": "DzzOffice 2.02.1 - Multiple Cross-Site Scripting (XSS)",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/webapps/49799.txt"
     }
   ],
   "CVE-2021-22146": [
@@ -3173,20 +3179,6 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/webapps/49985.txt"
     }
   ],
-  "CVE-2021-40875": [
-    {
-      "source": "exploitdb",
-      "name": "Gurock Testrail 7.2.0.3014 - 'files.md5' Missing Authorization",
-      "description": "Gurock Testrail 7.2.0.3014 - 'files.md5' Missing Authorization",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/webapps/50320.txt"
-    },
-    {
-      "source": "nuclei",
-      "name": "Gurock TestRail Application files.md5 Exposure",
-      "description": "Improper access control in Gurock TestRail versions < 7.2.0.3014 resulted in sensitive information exposure. A threat actor can access the /files.md5 file on the client side of a Gurock TestRail application, disclosing a full list of application files and the corresponding file paths which can then be tested, and in some cases result in the disclosure of hardcoded credentials, API keys, or other sensitive data.",
-      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2021/CVE-2021-40875.yaml"
-    }
-  ],
   "CVE-2021-47714": [
     {
       "source": "exploitdb",
@@ -3233,14 +3225,6 @@
       "name": "ImportExportTools NG 10.0.4 - HTML Injection",
       "description": "ImportExportTools NG 10.0.4 - HTML Injection",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/webapps/50496.txt"
-    }
-  ],
-  "CVE-2021-27828": [
-    {
-      "source": "exploitdb",
-      "name": "In4Suit ERP 3.2.74.1370 - 'txtLoginId' SQL Injection (SQLi)",
-      "description": "In4Suit ERP 3.2.74.1370 - 'txtLoginId' SQL Injection (SQLi)",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/webapps/49884.txt"
     }
   ],
   "CVE-2021-26723": [
@@ -3343,14 +3327,6 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/webapps/49813.py"
     }
   ],
-  "CVE-2021-41487": [
-    {
-      "source": "exploitdb",
-      "name": "NOKIA VitalSuite SPM 2020 - 'UserName' SQL Injection (SQLi)",
-      "description": "NOKIA VitalSuite SPM 2020 - 'UserName' SQL Injection (SQLi)",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/webapps/48528.txt"
-    }
-  ],
   "CVE-2021-36711": [
     {
       "source": "exploitdb",
@@ -3365,22 +3341,6 @@
       "name": "Odine Solutions GateKeeper 1.0 - 'trafficCycle' Authenticated SQL Injection (SQLi)",
       "description": "Odine Solutions GateKeeper 1.0 - 'trafficCycle' Authenticated SQL Injection (SQLi)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/webapps/50381.txt"
-    }
-  ],
-  "CVE-2021-37157": [
-    {
-      "source": "exploitdb",
-      "name": "Open Game Panel - Authenticated Remote Code Execution (RCE)",
-      "description": "Open Game Panel - Authenticated Remote Code Execution (RCE)",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/webapps/50373.py"
-    }
-  ],
-  "CVE-2021-47855": [
-    {
-      "source": "exploitdb",
-      "name": "Openlitespeed 1.7.9 - 'Notes' Stored Cross-Site Scripting (XSS)",
-      "description": "Openlitespeed 1.7.9 - 'Notes' Stored Cross-Site Scripting (XSS)",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/webapps/49727.txt"
     }
   ],
   "CVE-2021-26758": [
@@ -3407,28 +3367,12 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/webapps/49578.txt"
     }
   ],
-  "CVE-2021-47716": [
-    {
-      "source": "exploitdb",
-      "name": "Orangescrum 1.8.0 - Authenticated Multiple Cross-Site Scripting (XSS)",
-      "description": "Orangescrum 1.8.0 - Authenticated Multiple Cross-Site Scripting (XSS)",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/webapps/50554.txt"
-    }
-  ],
   "CVE-2021-47720": [
     {
       "source": "exploitdb",
       "name": "Orangescrum 1.8.0 - Authenticated Multiple SQL Injections (SQLi)",
       "description": "Orangescrum 1.8.0 - Authenticated Multiple SQL Injections (SQLi)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/webapps/50553.txt"
-    }
-  ],
-  "CVE-2021-47721": [
-    {
-      "source": "exploitdb",
-      "name": "Orangescrum 1.8.0 - Privilege Escalation",
-      "description": "Orangescrum 1.8.0 - Privilege Escalation",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/webapps/50551.txt"
     }
   ],
   "CVE-2021-41381": [
@@ -3533,6 +3477,14 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/webapps/49829.txt"
     }
   ],
+  "CVE-2021-43650": [
+    {
+      "source": "exploitdb",
+      "name": "Softwell Webrun 3.6.0.42 - 'P_0' SQL Injection (SQLi)",
+      "description": "Softwell Webrun 3.6.0.42 - 'P_0' SQL Injection (SQLi)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/webapps/50542.txt"
+    }
+  ],
   "CVE-2021-34544": [
     {
       "source": "exploitdb",
@@ -3587,14 +3539,6 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/webapps/49194.txt"
     }
   ],
-  "CVE-2021-46354": [
-    {
-      "source": "exploitdb",
-      "name": "Thinfinity VirtualUI 2.5.26.2 - Information Disclosure",
-      "description": "Thinfinity VirtualUI 2.5.26.2 - Information Disclosure",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/webapps/50771.txt"
-    }
-  ],
   "CVE-2021-45092": [
     {
       "source": "exploitdb",
@@ -3639,28 +3583,6 @@
       "name": "Vianeos OctoPUS 5 - 'login_user' Unauthenticated SQL Injection (SQLi)",
       "description": "Vianeos OctoPUS 5 - 'login_user' Unauthenticated SQL Injection (SQLi)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/webapps/50078.txt"
-    }
-  ],
-  "CVE-2021-42071": [
-    {
-      "source": "exploitdb",
-      "name": "Visual Tools DVR VX16 4.2.28.0 - Unauthenticated OS Command Injection",
-      "description": "Visual Tools DVR VX16 4.2.28.0 - Unauthenticated OS Command Injection",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/webapps/50098.sh"
-    },
-    {
-      "source": "nuclei",
-      "name": "Visual Tools DVR VX16 4.2.28.0 - Unauthenticated OS Command Injection",
-      "description": "Visual Tools DVR VX16 4.2.28.0 could allow an unauthenticated, remote attacker to perform command injection attacks against an affected device.",
-      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2021/CVE-2021-42071.yaml"
-    }
-  ],
-  "CVE-2021-43650": [
-    {
-      "source": "exploitdb",
-      "name": "Webrun 3.6.0.42 - 'P_0' SQL Injection (SQLi)",
-      "description": "Webrun 3.6.0.42 - 'P_0' SQL Injection (SQLi)",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/webapps/50542.txt"
     }
   ],
   "CVE-2021-41318": [
@@ -3733,6 +3655,28 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/dos/49807.py"
     }
   ],
+  "CVE-2021-43009": [
+    {
+      "source": "exploitdb",
+      "name": "OpServices Opmon 9.11 - Cross-Site Scripting (XSS)",
+      "description": "OpServices Opmon 9.11 - Cross-Site Scripting (XSS)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/remote/50857.txt"
+    }
+  ],
+  "CVE-2021-47904": [
+    {
+      "source": "exploitdb",
+      "name": "Phreesoft PhreeBooks ERP 5.2.3 - Remote Command Execution",
+      "description": "Phreesoft PhreeBooks ERP 5.2.3 - Remote Command Execution",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/remote/46645.py"
+    },
+    {
+      "source": "exploitdb",
+      "name": "Phreesoft PhreeBooks 5.2.3 ERP - Remote Code Execution (RCE)",
+      "description": "Phreesoft PhreeBooks 5.2.3 ERP - Remote Code Execution (RCE)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/49524.py"
+    }
+  ],
   "CVE-2021-37589": [
     {
       "source": "exploitdb",
@@ -3803,20 +3747,20 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/50608.html"
     }
   ],
+  "CVE-2021-44088": [
+    {
+      "source": "exploitdb",
+      "name": "Attendance and Payroll System 1.0 - 'username' SQL Injection (SQLi) / Authentication Bypass",
+      "description": "Attendance and Payroll System 1.0 - 'username' SQL Injection (SQLi) / Authentication Bypass",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/50802.py"
+    }
+  ],
   "CVE-2021-44087": [
     {
       "source": "exploitdb",
       "name": "Attendance and Payroll System 1.0 - Remote Code Execution (RCE)",
       "description": "Attendance and Payroll System 1.0 - Remote Code Execution (RCE)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/50801.py"
-    }
-  ],
-  "CVE-2021-44088": [
-    {
-      "source": "exploitdb",
-      "name": "Attendance and Payroll System 1.0 - SQL Injection (SQLi) Authentication Bypass",
-      "description": "Attendance and Payroll System 1.0 - SQL Injection (SQLi) Authentication Bypass",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/50802.py"
     }
   ],
   "CVE-2021-28242": [
@@ -3838,9 +3782,17 @@
   "CVE-2021-45268": [
     {
       "source": "exploitdb",
-      "name": "Backdrop CMS 1.20.0 - Multiple Cross-Site Request Forgery (CSRF)",
-      "description": "Backdrop CMS 1.20.0 - Multiple Cross-Site Request Forgery (CSRF)",
+      "name": "Backdrop CMS 1.20.0 - Multiple Cross-Site Request Forgery (CSRF) / Remote Code Execution (RCE)",
+      "description": "Backdrop CMS 1.20.0 - Multiple Cross-Site Request Forgery (CSRF) / Remote Code Execution (RCE)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/50323.txt"
+    }
+  ],
+  "CVE-2021-44617": [
+    {
+      "source": "exploitdb",
+      "name": "Baixar GLPI Project 9.4.6 - SQL Injection (SQLi)",
+      "description": "Baixar GLPI Project 9.4.6 - SQL Injection (SQLi)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/50823.txt"
     }
   ],
   "CVE-2021-47930": [
@@ -3859,11 +3811,19 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/49741.txt"
     }
   ],
+  "CVE-2021-47769": [
+    {
+      "source": "exploitdb",
+      "name": "Bdtask Isshue Shopping Cart 3.5 - 'Title' Cross-Site Scripting (XSS)",
+      "description": "Bdtask Isshue Shopping Cart 3.5 - 'Title' Cross-Site Scripting (XSS)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/50490.txt"
+    }
+  ],
   "CVE-2021-27237": [
     {
       "source": "exploitdb",
-      "name": "BlackCat CMS 1.3.6 - 'Display name' Cross-Site Scripting (XSS)",
-      "description": "BlackCat CMS 1.3.6 - 'Display name' Cross-Site Scripting (XSS)",
+      "name": "BlackCat CMS 1.3.6 - 'Display name' Authenticated Stored Cross-Site Scripting (XSS)",
+      "description": "BlackCat CMS 1.3.6 - 'Display name' Authenticated Stored Cross-Site Scripting (XSS)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/49565.txt"
     }
   ],
@@ -4012,8 +3972,8 @@
   "CVE-2021-28935": [
     {
       "source": "exploitdb",
-      "name": "CMS Made Simple 2.2.15 - 'title' Cross-Site Scripting (XSS)",
-      "description": "CMS Made Simple 2.2.15 - 'title' Cross-Site Scripting (XSS)",
+      "name": "CMS Made Simple 2.2.15 - 'title' Authenticated Reflected Cross-Site Scripting (XSS)",
+      "description": "CMS Made Simple 2.2.15 - 'title' Authenticated Reflected Cross-Site Scripting (XSS)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/49793.txt"
     }
   ],
@@ -4137,14 +4097,6 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/49675.txt"
     }
   ],
-  "CVE-2021-33469": [
-    {
-      "source": "exploitdb",
-      "name": "COVID19 Testing Management System 1.0 - 'Admin name' Cross-Site Scripting (XSS)",
-      "description": "COVID19 Testing Management System 1.0 - 'Admin name' Cross-Site Scripting (XSS)",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/49887.txt"
-    }
-  ],
   "CVE-2021-33470": [
     {
       "source": "exploitdb",
@@ -4207,6 +4159,14 @@
       "name": "Dolibarr ERP-CRM 14.0.2 - 'message' Authenticated Stored Cross-Site Scripting (XSS) / Privilege Escalation",
       "description": "Dolibarr ERP-CRM 14.0.2 - 'message' Authenticated Stored Cross-Site Scripting (XSS) / Privilege Escalation",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/50432.js"
+    }
+  ],
+  "CVE-2021-3318": [
+    {
+      "source": "exploitdb",
+      "name": "DzzOffice 2.02.1 - Multiple Cross-Site Scripting (XSS)",
+      "description": "DzzOffice 2.02.1 - Multiple Cross-Site Scripting (XSS)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/49799.txt"
     }
   ],
   "CVE-2021-3239": [
@@ -4449,6 +4409,20 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/49961.py"
     }
   ],
+  "CVE-2021-40875": [
+    {
+      "source": "exploitdb",
+      "name": "Gurock Testrail 7.2.0.3014 - 'files.md5' Missing Authorization",
+      "description": "Gurock Testrail 7.2.0.3014 - 'files.md5' Missing Authorization",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/50320.txt"
+    },
+    {
+      "source": "nuclei",
+      "name": "Gurock TestRail Application files.md5 Exposure",
+      "description": "Improper access control in Gurock TestRail versions < 7.2.0.3014 resulted in sensitive information exposure. A threat actor can access the /files.md5 file on the client side of a Gurock TestRail application, disclosing a full list of application files and the corresponding file paths which can then be tested, and in some cases result in the disclosure of hardcoded credentials, API keys, or other sensitive data.",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2021/CVE-2021-40875.yaml"
+    }
+  ],
   "CVE-2021-47871": [
     {
       "source": "exploitdb",
@@ -4542,8 +4516,8 @@
   "CVE-2021-29460": [
     {
       "source": "exploitdb",
-      "name": "Kirby CMS 3.5.3.1 - 'file' Cross-Site Scripting (XSS)",
-      "description": "Kirby CMS 3.5.3.1 - 'file' Cross-Site Scripting (XSS)",
+      "name": "Kirby CMS 3.5.3.1 - 'file' Authenticated Stored Cross-Site Scripting (XSS)",
+      "description": "Kirby CMS 3.5.3.1 - 'file' Authenticated Stored Cross-Site Scripting (XSS)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/49808.txt"
     }
   ],
@@ -4684,24 +4658,24 @@
   "CVE-2021-27890": [
     {
       "source": "exploitdb",
-      "name": "MyBB 1.8.25 - Chained Remote Command Execution",
-      "description": "MyBB 1.8.25 - Chained Remote Command Execution",
+      "name": "MyBB 1.8.25 - Stored Cross-Site Scripting (XSS) / 'templateset' SQL Injection (SQLi) / Remote Code Execution (RCE)",
+      "description": "MyBB 1.8.25 - Stored Cross-Site Scripting (XSS) / 'templateset' SQL Injection (SQLi) / Remote Code Execution (RCE)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/49696.txt"
     }
   ],
   "CVE-2021-27889": [
     {
       "source": "exploitdb",
-      "name": "MyBB 1.8.25 - Chained Remote Command Execution",
-      "description": "MyBB 1.8.25 - Chained Remote Command Execution",
+      "name": "MyBB 1.8.25 - Stored Cross-Site Scripting (XSS) / 'templateset' SQL Injection (SQLi) / Remote Code Execution (RCE)",
+      "description": "MyBB 1.8.25 - Stored Cross-Site Scripting (XSS) / 'templateset' SQL Injection (SQLi) / Remote Code Execution (RCE)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/49696.txt"
     }
   ],
   "CVE-2021-47905": [
     {
       "source": "exploitdb",
-      "name": "MyBB Delete Account Plugin 1.4 - Cross-Site Scripting (XSS)",
-      "description": "MyBB Delete Account Plugin 1.4 - Cross-Site Scripting (XSS)",
+      "name": "MyBB Delete Account Plugin 1.4 - Authenticated Stored Cross-Site Scripting (XSS)",
+      "description": "MyBB Delete Account Plugin 1.4 - Authenticated Stored Cross-Site Scripting (XSS)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/49500.txt"
     }
   ],
@@ -4895,6 +4869,14 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/50597.txt"
     }
   ],
+  "CVE-2021-37157": [
+    {
+      "source": "exploitdb",
+      "name": "Open Game Panel - Authenticated Remote Code Execution (RCE)",
+      "description": "Open Game Panel - Authenticated Remote Code Execution (RCE)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/50373.py"
+    }
+  ],
   "CVE-2021-47701": [
     {
       "source": "exploitdb",
@@ -4991,6 +4973,14 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/50260.txt"
     }
   ],
+  "CVE-2021-47855": [
+    {
+      "source": "exploitdb",
+      "name": "Openlitespeed 1.7.9 - 'Notes' Stored Cross-Site Scripting (XSS)",
+      "description": "Openlitespeed 1.7.9 - 'Notes' Stored Cross-Site Scripting (XSS)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/49727.txt"
+    }
+  ],
   "CVE-2021-47981": [
     {
       "source": "exploitdb",
@@ -5005,6 +4995,22 @@
       "name": "Opmantek Open-AudIT Community 4.2.0 - Authenticated Cross-Site Scripting (XSS)",
       "description": "Opmantek Open-AudIT Community 4.2.0 - Authenticated Cross-Site Scripting (XSS)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/50651.txt"
+    }
+  ],
+  "CVE-2021-47716": [
+    {
+      "source": "exploitdb",
+      "name": "Orangescrum 1.8.0 - Authenticated Multiple Cross-Site Scripting (XSS)",
+      "description": "Orangescrum 1.8.0 - Authenticated Multiple Cross-Site Scripting (XSS)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/50554.txt"
+    }
+  ],
+  "CVE-2021-47721": [
+    {
+      "source": "exploitdb",
+      "name": "Orangescrum 1.8.0 - Privilege Escalation",
+      "description": "Orangescrum 1.8.0 - Privilege Escalation",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/50551.txt"
     }
   ],
   "CVE-2021-40651": [
@@ -5133,6 +5139,14 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/49520.txt"
     }
   ],
+  "CVE-2021-33469": [
+    {
+      "source": "exploitdb",
+      "name": "PHPGurukul COVID19 Testing Management System 1.0 - 'Admin name' Authenticated Stored Cross-Site Scripting (XSS)",
+      "description": "PHPGurukul COVID19 Testing Management System 1.0 - 'Admin name' Authenticated Stored Cross-Site Scripting (XSS)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/49887.txt"
+    }
+  ],
   "CVE-2021-43451": [
     {
       "source": "exploitdb",
@@ -5205,25 +5219,11 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/50363.txt"
     }
   ],
-  "CVE-2021-47904": [
-    {
-      "source": "exploitdb",
-      "name": "Phreesoft PhreeBooks 5.2.3 ERP - Remote Code Execution (RCE)",
-      "description": "Phreesoft PhreeBooks 5.2.3 ERP - Remote Code Execution (RCE)",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/49524.py"
-    },
-    {
-      "source": "exploitdb",
-      "name": "Phreesoft PhreeBooks ERP 5.2.3 - Remote Command Execution",
-      "description": "Phreesoft PhreeBooks ERP 5.2.3 - Remote Command Execution",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/python/remote/46645.py"
-    }
-  ],
   "CVE-2021-27973": [
     {
       "source": "exploitdb",
-      "name": "Piwigo 11.3.0 - 'language' SQL",
-      "description": "Piwigo 11.3.0 - 'language' SQL",
+      "name": "Piwigo 11.3.0 - 'language' Authenticated SQL Injection (SQLi)",
+      "description": "Piwigo 11.3.0 - 'language' Authenticated SQL Injection (SQLi)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/49818.txt"
     }
   ],
@@ -5238,8 +5238,8 @@
   "CVE-2021-21276": [
     {
       "source": "exploitdb",
-      "name": "POLR URL 2.3.0 - Shortener Admin Takeover",
-      "description": "POLR URL 2.3.0 - Shortener Admin Takeover",
+      "name": "Polr URL Shortener 2.3.0 - Unauthenticated Admin Takeover",
+      "description": "Polr URL Shortener 2.3.0 - Unauthenticated Admin Takeover",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/51277.py"
     }
   ],
@@ -5350,8 +5350,8 @@
   "CVE-2021-47907": [
     {
       "source": "exploitdb",
-      "name": "Rocket LMS 1.1 - Stored Cross-Site Scripting (XSS)",
-      "description": "Rocket LMS 1.1 - Stored Cross-Site Scripting (XSS)",
+      "name": "Rocketsoft Rocket LMS 1.1 - 'title' Authenticated Stored Cross-Site Scripting (XSS)",
+      "description": "Rocketsoft Rocket LMS 1.1 - 'title' Authenticated Stored Cross-Site Scripting (XSS)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/50677.txt"
     }
   ],
@@ -5524,8 +5524,8 @@
   "CVE-2021-38840": [
     {
       "source": "exploitdb",
-      "name": "Simple Water Refilling Station Management System 1.0 - Authentication Bypass",
-      "description": "Simple Water Refilling Station Management System 1.0 - Authentication Bypass",
+      "name": "Simple Water Refilling Station Management System 1.0 - 'username' Unauthenticated SQL Injection (SQLi) / Authentication Bypass",
+      "description": "Simple Water Refilling Station Management System 1.0 - 'username' Unauthenticated SQL Injection (SQLi) / Authentication Bypass",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/50204.txt"
     },
     {
@@ -5668,8 +5668,8 @@
   "CVE-2021-3817": [
     {
       "source": "exploitdb",
-      "name": "WBCE CMS 1.5.1 - Admin Password Reset",
-      "description": "WBCE CMS 1.5.1 - Admin Password Reset",
+      "name": "WBCE CMS 1.5.1 - 'email' SQL Injection (SQLi) / Admin Password Reset",
+      "description": "WBCE CMS 1.5.1 - 'email' SQL Injection (SQLi) / Admin Password Reset",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/50609.py"
     }
   ],
@@ -5792,8 +5792,8 @@
   "CVE-2021-24276": [
     {
       "source": "exploitdb",
-      "name": "WordPress Plugin Contact Form 1.7.14 - Reflected Cross-Site Scripting (XSS)",
-      "description": "WordPress Plugin Contact Form 1.7.14 - Reflected Cross-Site Scripting (XSS)",
+      "name": "WordPress Plugin Contact Form by Supsystic 1.7.14 - 'tab' Reflected Cross-Site Scripting (XSS)",
+      "description": "WordPress Plugin Contact Form by Supsystic 1.7.14 - 'tab' Reflected Cross-Site Scripting (XSS)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/50344.txt"
     },
     {
@@ -5998,8 +5998,8 @@
   "CVE-2021-24275": [
     {
       "source": "exploitdb",
-      "name": "WordPress Plugin Popup 1.10.4 - Reflected Cross-Site Scripting (XSS)",
-      "description": "WordPress Plugin Popup 1.10.4 - Reflected Cross-Site Scripting (XSS)",
+      "name": "WordPress Plugin Popup by Supsystic 1.10.4 - 'tab' Reflected Cross-Site Scripting (XSS)",
+      "description": "WordPress Plugin Popup by Supsystic 1.10.4 - 'tab' Reflected Cross-Site Scripting (XSS)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/50346.txt"
     },
     {
@@ -6182,8 +6182,8 @@
   "CVE-2021-24274": [
     {
       "source": "exploitdb",
-      "name": "WordPress Plugin Ultimate Maps 1.2.4 - Reflected Cross-Site Scripting (XSS)",
-      "description": "WordPress Plugin Ultimate Maps 1.2.4 - Reflected Cross-Site Scripting (XSS)",
+      "name": "WordPress Plugin Ultimate Maps by Supsystic 1.2.4 - 'tab' Reflected Cross-Site Scripting (XSS)",
+      "description": "WordPress Plugin Ultimate Maps by Supsystic 1.2.4 - 'tab' Reflected Cross-Site Scripting (XSS)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/50345.txt"
     },
     {
@@ -6627,6 +6627,14 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/local/50472.py"
     }
   ],
+  "CVE-2021-47826": [
+    {
+      "source": "exploitdb",
+      "name": "Acer Backup Manager Module 3.0.0.99 - 'IScheduleSvc.exe' Unquoted Service Path",
+      "description": "Acer Backup Manager Module 3.0.0.99 - 'IScheduleSvc.exe' Unquoted Service Path",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/local/49889.txt"
+    }
+  ],
   "CVE-2021-47823": [
     {
       "source": "exploitdb",
@@ -6665,14 +6673,6 @@
       "name": "Automox Agent 32 - Local Privilege Escalation (LPE)",
       "description": "Automox Agent 32 - Local Privilege Escalation (LPE)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/local/50642.ps1"
-    }
-  ],
-  "CVE-2021-47826": [
-    {
-      "source": "exploitdb",
-      "name": "Backup Manager Module 3.0.0.99 - 'IScheduleSvc.exe' Unquoted Service Path",
-      "description": "Backup Manager Module 3.0.0.99 - 'IScheduleSvc.exe' Unquoted Service Path",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/local/49889.txt"
     }
   ],
   "CVE-2021-47869": [
@@ -6963,6 +6963,14 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/local/50431.txt"
     }
   ],
+  "CVE-2021-47874": [
+    {
+      "source": "exploitdb",
+      "name": "Microsoft VFS for Git 1.0.21014.1 - 'GVFS.Service' Unquoted Service Path",
+      "description": "Microsoft VFS for Git 1.0.21014.1 - 'GVFS.Service' Unquoted Service Path",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/local/49661.txt"
+    }
+  ],
   "CVE-2021-47761": [
     {
       "source": "exploitdb",
@@ -7179,14 +7187,6 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/local/49641.txt"
     }
   ],
-  "CVE-2021-47874": [
-    {
-      "source": "exploitdb",
-      "name": "VFS for Git 1.0.21014.1 - 'GVFS.Service' Unquoted Service Path",
-      "description": "VFS for Git 1.0.21014.1 - 'GVFS.Service' Unquoted Service Path",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/local/49661.txt"
-    }
-  ],
   "CVE-2021-47974": [
     {
       "source": "exploitdb",
@@ -7238,8 +7238,8 @@
   "CVE-2021-47804": [
     {
       "source": "exploitdb",
-      "name": "Wise Care 365 5.6.7.568 - 'WiseBootAssistant' Unquoted Service Path",
-      "description": "Wise Care 365 5.6.7.568 - 'WiseBootAssistant' Unquoted Service Path",
+      "name": "WiseCleaner Wise Care 365 5.6.7.568 - 'WiseBootAssistant' Unquoted Service Path",
+      "description": "WiseCleaner Wise Care 365 5.6.7.568 - 'WiseBootAssistant' Unquoted Service Path",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/local/50038.txt"
     }
   ],

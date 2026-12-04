@@ -16,7 +16,7 @@
       "source": "exploitdb",
       "name": "Atlassian Confluence Data Center and Server - Authentication Bypass (Metasploit)",
       "description": "Atlassian Confluence Data Center and Server - Authentication Bypass (Metasploit)",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/webapps/51829.rb"
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/jsp/webapps/51829.rb"
     },
     {
       "source": "nuclei",
@@ -890,7 +890,7 @@
       "source": "exploitdb",
       "name": "SolarView Compact 6.00 - Command Injection",
       "description": "SolarView Compact 6.00 - Command Injection",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/hardware/remote/51886.py"
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/remote/51886.py"
     },
     {
       "source": "nuclei",
@@ -1464,7 +1464,7 @@
       "source": "exploitdb",
       "name": "WordPress Backup Migration 1.3.7 - Remote Command Execution (Metasploit)",
       "description": "WordPress Backup Migration 1.3.7 - Remote Command Execution (Metasploit)",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/webapps/52486.rb"
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/52486.rb"
     },
     {
       "source": "nuclei",
@@ -1498,7 +1498,7 @@
       "source": "exploitdb",
       "name": "Royal Elementor Addons and Templates 1.3.78 - Unauthenticated Arbitrary File Upload",
       "description": "Royal Elementor Addons and Templates 1.3.78 - Unauthenticated Arbitrary File Upload",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/webapps/52127.py"
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/52127.py"
     },
     {
       "source": "nuclei",
@@ -1870,9 +1870,17 @@
   "CVE-2023-53950": [
     {
       "source": "exploitdb",
-      "name": "InnovaStudio WYSIWYG Editor 5.4 - Unrestricted File Upload / Directory Traversal",
-      "description": "InnovaStudio WYSIWYG Editor 5.4 - Unrestricted File Upload / Directory Traversal",
+      "name": "InnovaStudio WYSIWYG Editor 5.4 - 'assetmanager.asp' Arbitrary File Upload / 'inpCurrFolder2' Directory Traversal / Remote Code Execution (RCE)",
+      "description": "InnovaStudio WYSIWYG Editor 5.4 - 'assetmanager.asp' Arbitrary File Upload / 'inpCurrFolder2' Directory Traversal / Remote Code Execution (RCE)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/asp/webapps/51362.txt"
+    }
+  ],
+  "CVE-2023-35759": [
+    {
+      "source": "exploitdb",
+      "name": "Progress WhatsUp Gold 22.1.0 Build 39 - Cross-Site Scripting (XSS)",
+      "description": "Progress WhatsUp Gold 22.1.0 Build 39 - Cross-Site Scripting (XSS)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/asp/webapps/51781.txt"
     }
   ],
   "CVE-2023-35813": [
@@ -1905,12 +1913,82 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/cgi/dos/51730.txt"
     }
   ],
+  "CVE-2023-53961": [
+    {
+      "source": "exploitdb",
+      "name": "SOUND4 IMPACT/FIRST/PULSE/Eco 2.x - Cross-Site Request Forgery (CSRF)",
+      "description": "SOUND4 IMPACT/FIRST/PULSE/Eco 2.x - Cross-Site Request Forgery (CSRF)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/cgi/local/51168.txt"
+    }
+  ],
+  "CVE-2023-53962": [
+    {
+      "source": "exploitdb",
+      "name": "SOUND4 IMPACT/FIRST/PULSE/Eco 2.x - Directory Traversal File Write",
+      "description": "SOUND4 IMPACT/FIRST/PULSE/Eco 2.x - Directory Traversal File Write",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/cgi/local/51172.txt"
+    }
+  ],
+  "CVE-2023-53964": [
+    {
+      "source": "exploitdb",
+      "name": "SOUND4 IMPACT/FIRST/PULSE/Eco 2.x - Unauthenticated Factory Reset",
+      "description": "SOUND4 IMPACT/FIRST/PULSE/Eco 2.x - Unauthenticated Factory Reset",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/cgi/local/51174.txt"
+    }
+  ],
+  "CVE-2023-26609": [
+    {
+      "source": "exploitdb",
+      "name": "ABUS Security Camera TVIP 20000-21150 - Local File Inclusion (LFI) / Remote Code Execution (RCE) / SSH Root Access",
+      "description": "ABUS Security Camera TVIP 20000-21150 - Local File Inclusion (LFI) / Remote Code Execution (RCE) / SSH Root Access",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/cgi/remote/51294.txt"
+    }
+  ],
+  "CVE-2023-46456": [
+    {
+      "source": "exploitdb",
+      "name": "GL.iNet AR300M 3.216 - Remote Code Execution (RCE)",
+      "description": "GL.iNet AR300M 3.216 - Remote Code Execution (RCE)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/cgi/remote/51854.py"
+    }
+  ],
   "CVE-2023-54327": [
     {
       "source": "exploitdb",
       "name": "Tinycontrol LAN Controller v3 (LK3) 1.58a - 'stm.cgi' Unauthenticated Remote Admin Password Change",
       "description": "Tinycontrol LAN Controller v3 (LK3) 1.58a - 'stm.cgi' Unauthenticated Remote Admin Password Change",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/cgi/remote/51732.sh"
+    }
+  ],
+  "CVE-2023-5702": [
+    {
+      "source": "exploitdb",
+      "name": "Viessmann Vitogate 300 2.1.3.0 - Remote Code Execution (RCE)",
+      "description": "Viessmann Vitogate 300 2.1.3.0 - Remote Code Execution (RCE)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/cgi/remote/51887.py"
+    }
+  ],
+  "CVE-2023-5222": [
+    {
+      "source": "exploitdb",
+      "name": "Viessmann Vitogate 300 2.1.3.0 - Remote Code Execution (RCE)",
+      "description": "Viessmann Vitogate 300 2.1.3.0 - Remote Code Execution (RCE)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/cgi/remote/51887.py"
+    },
+    {
+      "source": "nuclei",
+      "name": "Viessmann Vitogate 300 - Hardcoded Password",
+      "description": "A critical vulnerability in Viessmann Vitogate 300 up to 2.1.3.0 allows attackers to authenticate using hardcoded credentials in the Web Management Interface.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2023/CVE-2023-5222.yaml"
+    }
+  ],
+  "CVE-2023-27826": [
+    {
+      "source": "exploitdb",
+      "name": "WIMAX SWC-5100W Firmware V(1.11.0.1 :1.9.9.4) - Authenticated Remote Code Execution (RCE)",
+      "description": "WIMAX SWC-5100W Firmware V(1.11.0.1 :1.9.9.4) - Authenticated Remote Code Execution (RCE)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/cgi/remote/51311.py"
     }
   ],
   "CVE-2023-26692": [
@@ -1960,8 +2038,8 @@
   "CVE-2023-32751": [
     {
       "source": "exploitdb",
-      "name": "Pydio Cells 4.1.2 - Cross-Site Scripting (XSS) via File Download",
-      "description": "Pydio Cells 4.1.2 - Cross-Site Scripting (XSS) via File Download",
+      "name": "Pydio Cells 4.1.2 - 'response-content-disposition' Authenticated Stored Cross-Site Scripting (XSS)",
+      "description": "Pydio Cells 4.1.2 - 'response-content-disposition' Authenticated Stored Cross-Site Scripting (XSS)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/go/webapps/51497.txt"
     }
   ],
@@ -1989,19 +2067,11 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/hardware/local/51414.py"
     }
   ],
-  "CVE-2023-26609": [
-    {
-      "source": "exploitdb",
-      "name": "ABUS Security Camera TVIP 20000-21150 - Local File Inclusion (LFI) / Remote Code Execution (RCE) / SSH Root Access",
-      "description": "ABUS Security Camera TVIP 20000-21150 - Local File Inclusion (LFI) / Remote Code Execution (RCE) / SSH Root Access",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/hardware/remote/51294.txt"
-    }
-  ],
   "CVE-2023-26602": [
     {
       "source": "exploitdb",
-      "name": "ASUS ASMB8 iKVM 1.14.51 - Remote Code Execution (RCE)",
-      "description": "ASUS ASMB8 iKVM 1.14.51 - Remote Code Execution (RCE)",
+      "name": "ASUS ASMB8 iKVM 1.14.51 - SNMP Remote Command Execution / Hard-coded Credentials",
+      "description": "ASUS ASMB8 iKVM 1.14.51 - SNMP Remote Command Execution / Hard-coded Credentials",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/hardware/remote/52244.txt"
     }
   ],
@@ -2085,14 +2155,6 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/hardware/remote/51460.txt"
     }
   ],
-  "CVE-2023-45887": [
-    {
-      "source": "exploitdb",
-      "name": "DS Wireless Communication - Remote Code Execution (RCE)",
-      "description": "DS Wireless Communication - Remote Code Execution (RCE)",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/hardware/remote/51798.py"
-    }
-  ],
   "CVE-2023-0830": [
     {
       "source": "exploitdb",
@@ -2107,14 +2169,6 @@
       "name": "EPSON Stylus SX510W - Remote Power Off Denial of Service (DoS)",
       "description": "EPSON Stylus SX510W - Remote Power Off Denial of Service (DoS)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/hardware/remote/51441.txt"
-    }
-  ],
-  "CVE-2023-46456": [
-    {
-      "source": "exploitdb",
-      "name": "GL.iNet AR300M 3.216 - Remote Code Execution (RCE)",
-      "description": "GL.iNet AR300M 3.216 - Remote Code Execution (RCE)",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/hardware/remote/51854.py"
     }
   ],
   "CVE-2023-46455": [
@@ -2191,6 +2245,14 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/hardware/remote/51093.txt"
     }
   ],
+  "CVE-2023-45887": [
+    {
+      "source": "exploitdb",
+      "name": "Nintendo DS Wireless Communication - Remote Code Execution (RCE)",
+      "description": "Nintendo DS Wireless Communication - Remote Code Execution (RCE)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/hardware/remote/51798.py"
+    }
+  ],
   "CVE-2023-25187": [
     {
       "source": "exploitdb",
@@ -2210,8 +2272,8 @@
   "CVE-2023-33383": [
     {
       "source": "exploitdb",
-      "name": "Shelly PRO 4PM 0.11.0 - Authentication Bypass",
-      "description": "Shelly PRO 4PM 0.11.0 - Authentication Bypass",
+      "name": "Shelly PRO 4PM 0.11.0 - Out-of-Bounds Read / Authentication Bypass",
+      "description": "Shelly PRO 4PM 0.11.0 - Out-of-Bounds Read / Authentication Bypass",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/hardware/remote/51657.sh"
     }
   ],
@@ -2243,36 +2305,6 @@
       "name": "TP-Link Archer AX21 (AX1800) - Unauthenticated Command Injection",
       "description": "TP-Link Archer AX21 (AX1800) routers are vulnerable to unauthenticated OS command injection via the country parameter in the locale endpoint. This allows remote attackers to execute arbitrary commands as root.\n",
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2023/CVE-2023-1389.yaml"
-    }
-  ],
-  "CVE-2023-5702": [
-    {
-      "source": "exploitdb",
-      "name": "Viessmann Vitogate 300 2.1.3.0 - Remote Code Execution (RCE)",
-      "description": "Viessmann Vitogate 300 2.1.3.0 - Remote Code Execution (RCE)",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/hardware/remote/51887.py"
-    }
-  ],
-  "CVE-2023-5222": [
-    {
-      "source": "exploitdb",
-      "name": "Viessmann Vitogate 300 2.1.3.0 - Remote Code Execution (RCE)",
-      "description": "Viessmann Vitogate 300 2.1.3.0 - Remote Code Execution (RCE)",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/hardware/remote/51887.py"
-    },
-    {
-      "source": "nuclei",
-      "name": "Viessmann Vitogate 300 - Hardcoded Password",
-      "description": "A critical vulnerability in Viessmann Vitogate 300 up to 2.1.3.0 allows attackers to authenticate using hardcoded credentials in the Web Management Interface.\n",
-      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2023/CVE-2023-5222.yaml"
-    }
-  ],
-  "CVE-2023-27826": [
-    {
-      "source": "exploitdb",
-      "name": "WIMAX SWC-5100W Firmware V(1.11.0.1 :1.9.9.4) - Authenticated Remote Code Execution (RCE)",
-      "description": "WIMAX SWC-5100W Firmware V(1.11.0.1 :1.9.9.4) - Authenticated Remote Code Execution (RCE)",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/hardware/remote/51311.py"
     }
   ],
   "CVE-2023-1258": [
@@ -2350,8 +2382,8 @@
   "CVE-2023-31904": [
     {
       "source": "exploitdb",
-      "name": "Wifi HD Wireless Disk Drive 11 - Local File Inclusion (LFI)",
-      "description": "Wifi HD Wireless Disk Drive 11 - Local File Inclusion (LFI)",
+      "name": "SavySoda Wifi HD Wireless Disk Drive 11 - Directory Traversal",
+      "description": "SavySoda Wifi HD Wireless Disk Drive 11 - Directory Traversal",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/ios/remote/51015.txt"
     }
   ],
@@ -2371,12 +2403,40 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/java/webapps/51576.txt"
     }
   ],
+  "CVE-2023-3643": [
+    {
+      "source": "exploitdb",
+      "name": "Boss Mini 1.4.0 - Local File Inclusion (LFI) (1)",
+      "description": "Boss Mini 1.4.0 - Local File Inclusion (LFI) (1)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/jsp/webapps/51848.py"
+    },
+    {
+      "source": "exploitdb",
+      "name": "Boss Mini 1.4.0 - Local File Inclusion (LFI) (2)",
+      "description": "Boss Mini 1.4.0 - Local File Inclusion (LFI) (2)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/webapps/52482.py"
+    },
+    {
+      "source": "nuclei",
+      "name": "CAREL Boss Mini <= 1.4.0 - Local File Inclusion",
+      "description": "Boss Mini 1.4.0 Build 6221 contains a file inclusion caused by manipulation of the 'path' argument in boss/servlet/document, letting remote attackers include arbitrary files, exploit requires remote access.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2023/CVE-2023-3643.yaml"
+    }
+  ],
   "CVE-2023-40278": [
     {
       "source": "exploitdb",
       "name": "OpenClinic GA 5.247.01 - 'printAppointmentPdf.jsp' Information Disclosure",
       "description": "OpenClinic GA 5.247.01 - 'printAppointmentPdf.jsp' Information Disclosure",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/jsp/webapps/51994.md"
+    }
+  ],
+  "CVE-2023-40279": [
+    {
+      "source": "exploitdb",
+      "name": "OpenClinic GA 5.247.01 - Authenticated Path Traversal",
+      "description": "OpenClinic GA 5.247.01 - Authenticated Path Traversal",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/jsp/webapps/51995.md"
     }
   ],
   "CVE-2023-33243": [
@@ -2582,8 +2642,8 @@
   "CVE-2023-34060": [
     {
       "source": "exploitdb",
-      "name": "VMware Cloud Director 10.5 - Bypass identity Verification",
-      "description": "VMware Cloud Director 10.5 - Bypass identity Verification",
+      "name": "VMware Cloud Director 10.5 - Authentication Bypass",
+      "description": "VMware Cloud Director 10.5 - Authentication Bypass",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/remote/51882.py"
     }
   ],
@@ -2607,31 +2667,11 @@
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2023/CVE-2023-22232.yaml"
     }
   ],
-  "CVE-2023-3643": [
-    {
-      "source": "exploitdb",
-      "name": "Boss Mini 1.4.0 - Local File Inclusion (LFI) (2)",
-      "description": "Boss Mini 1.4.0 - Local File Inclusion (LFI) (2)",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/webapps/52482.py"
-    },
-    {
-      "source": "exploitdb",
-      "name": "Boss Mini 1.4.0 - Local File Inclusion (LFI) (1)",
-      "description": "Boss Mini 1.4.0 - Local File Inclusion (LFI) (1)",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/51848.py"
-    },
-    {
-      "source": "nuclei",
-      "name": "CAREL Boss Mini <= 1.4.0 - Local File Inclusion",
-      "description": "Boss Mini 1.4.0 Build 6221 contains a file inclusion caused by manipulation of the 'path' argument in boss/servlet/document, letting remote attackers include arbitrary files, exploit requires remote access.\n",
-      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2023/CVE-2023-3643.yaml"
-    }
-  ],
   "CVE-2023-0493": [
     {
       "source": "exploitdb",
-      "name": "BTCPay Server 1.7.4 - HTML Injection",
-      "description": "BTCPay Server 1.7.4 - HTML Injection",
+      "name": "BTCPay Server 1.7.4 - 'label' Authenticated HTML Injection",
+      "description": "BTCPay Server 1.7.4 - 'label' Authenticated HTML Injection",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/webapps/51254.txt"
     }
   ],
@@ -2733,14 +2773,6 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/webapps/52035.txt"
     }
   ],
-  "CVE-2023-35759": [
-    {
-      "source": "exploitdb",
-      "name": "Progress WhatsUp Gold 22.1.0 Build 39 - Cross-Site Scripting (XSS)",
-      "description": "Progress WhatsUp Gold 22.1.0 Build 39 - Cross-Site Scripting (XSS)",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/webapps/51781.txt"
-    }
-  ],
   "CVE-2023-23286": [
     {
       "source": "exploitdb",
@@ -2792,8 +2824,8 @@
   "CVE-2023-27167": [
     {
       "source": "exploitdb",
-      "name": "Suprema BioStar 2 2.8.16 - SQL Injection (SQLi)",
-      "description": "Suprema BioStar 2 2.8.16 - SQL Injection (SQLi)",
+      "name": "Suprema BioStar 2 2.8.16 - 'values' SQL Injection (SQLi)",
+      "description": "Suprema BioStar 2 2.8.16 - 'values' SQL Injection (SQLi)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/webapps/51340.txt"
     }
   ],
@@ -2838,9 +2870,25 @@
   "CVE-2023-34096": [
     {
       "source": "exploitdb",
-      "name": "Thruk Monitoring Web Interface 3.06 - Path Traversal",
-      "description": "Thruk Monitoring Web Interface 3.06 - Path Traversal",
+      "name": "Thruk Monitoring Web Interface 3.06 - 'location' Authenticated Directory Traversal",
+      "description": "Thruk Monitoring Web Interface 3.06 - 'location' Authenticated Directory Traversal",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/perl/webapps/51509.py"
+    }
+  ],
+  "CVE-2023-53960": [
+    {
+      "source": "exploitdb",
+      "name": "SOUND4 IMPACT/FIRST/PULSE/Eco 2.x - Authentication Bypass",
+      "description": "SOUND4 IMPACT/FIRST/PULSE/Eco 2.x - Authentication Bypass",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/local/51171.txt"
+    }
+  ],
+  "CVE-2023-53955": [
+    {
+      "source": "exploitdb",
+      "name": "SOUND4 IMPACT/FIRST/PULSE/Eco 2.x - Authorization Bypass (IDOR)",
+      "description": "SOUND4 IMPACT/FIRST/PULSE/Eco 2.x - Authorization Bypass (IDOR)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/local/51169.txt"
     }
   ],
   "CVE-2023-36306": [
@@ -2919,20 +2967,20 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/51283.md"
     }
   ],
+  "CVE-2023-0912": [
+    {
+      "source": "exploitdb",
+      "name": "Auto Dealer Management System 1.0 - 'view_transaction.php' Authenticated SQL Injection (SQLi)",
+      "description": "Auto Dealer Management System 1.0 - 'view_transaction.php' Authenticated SQL Injection (SQLi)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/51282.md"
+    }
+  ],
   "CVE-2023-0916": [
     {
       "source": "exploitdb",
       "name": "Auto Dealer Management System 1.0 - Missing Authorization",
       "description": "Auto Dealer Management System 1.0 - Missing Authorization",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/51281.md"
-    }
-  ],
-  "CVE-2023-0912": [
-    {
-      "source": "exploitdb",
-      "name": "Auto Dealer Management System 1.0 - SQL Injection (SQLi)",
-      "description": "Auto Dealer Management System 1.0 - SQL Injection (SQLi)",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/51282.md"
     }
   ],
   "CVE-2023-37607": [
@@ -2959,20 +3007,20 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/51963.txt"
     }
   ],
+  "CVE-2023-29848": [
+    {
+      "source": "exploitdb",
+      "name": "Bang Resto 1.0 - 'itemName' Authenticated Stored Cross-Site Scripting (XSS)",
+      "description": "Bang Resto 1.0 - 'itemName' Authenticated Stored Cross-Site Scripting (XSS)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/51377.txt"
+    }
+  ],
   "CVE-2023-29849": [
     {
       "source": "exploitdb",
       "name": "Bang Resto 1.0 - Multiple SQL Injections (SQLi)",
       "description": "Bang Resto 1.0 - Multiple SQL Injections (SQLi)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/51378.txt"
-    }
-  ],
-  "CVE-2023-29848": [
-    {
-      "source": "exploitdb",
-      "name": "Bang Resto 1.0 - Stored Cross-Site Scripting (XSS)",
-      "description": "Bang Resto 1.0 - Stored Cross-Site Scripting (XSS)",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/51377.txt"
     }
   ],
   "CVE-2023-36211": [
@@ -2989,6 +3037,14 @@
       "name": "Best pos Management System 1.0 - Remote Code Execution (RCE) on File Upload",
       "description": "Best pos Management System 1.0 - Remote Code Execution (RCE) on File Upload",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/51280.txt"
+    }
+  ],
+  "CVE-2023-6425": [
+    {
+      "source": "exploitdb",
+      "name": "BigProf Online Clinic Management System 2.2 - 'FirstRecord' Stored / Reflected Cross-Site Scripting (XSS)",
+      "description": "BigProf Online Clinic Management System 2.2 - 'FirstRecord' Stored / Reflected Cross-Site Scripting (XSS)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/51439.txt"
     }
   ],
   "CVE-2023-53892": [
@@ -3015,6 +3071,14 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/51912.txt"
     }
   ],
+  "CVE-2023-46020": [
+    {
+      "source": "exploitdb",
+      "name": "Blood Bank 1.0 - 'updateprofile.php' Stored Cross-Site Scripting (XSS)",
+      "description": "Blood Bank 1.0 - 'updateprofile.php' Stored Cross-Site Scripting (XSS)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/51955.txt"
+    }
+  ],
   "CVE-2023-46014": [
     {
       "source": "exploitdb",
@@ -3037,14 +3101,6 @@
       "name": "Blood Bank 1.0 - Multiple SQL Injections (SQLi)",
       "description": "Blood Bank 1.0 - Multiple SQL Injections (SQLi)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/51833.txt"
-    }
-  ],
-  "CVE-2023-46020": [
-    {
-      "source": "exploitdb",
-      "name": "Blood Bank 1.0 - Stored Cross-Site Scripting (XSS)",
-      "description": "Blood Bank 1.0 - Stored Cross-Site Scripting (XSS)",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/51955.txt"
     }
   ],
   "CVE-2023-53907": [
@@ -3151,6 +3207,20 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/51422.md"
     }
   ],
+  "CVE-2023-36346": [
+    {
+      "source": "exploitdb",
+      "name": "Codekop Sales of Cashier Goods 1.0 - 'nm_member' Reflected Cross-Site Scripting (XSS)",
+      "description": "Codekop Sales of Cashier Goods 1.0 - 'nm_member' Reflected Cross-Site Scripting (XSS)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/51549.py"
+    },
+    {
+      "source": "nuclei",
+      "name": "POS Codekop v2.0 - Cross Site Scripting",
+      "description": "POS Codekop v2.0 was discovered to contain a reflected cross-site scripting (XSS) vulnerability via the nm_member parameter at print.php.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2023/CVE-2023-36346.yaml"
+    }
+  ],
   "CVE-2023-3244": [
     {
       "source": "exploitdb",
@@ -3203,14 +3273,6 @@
       "name": "Academy LMS 6.2 - SQL Injection",
       "description": "A vulnerability was found in Academy LMS 6.2. It has been rated as critical. Affected by this issue is some unknown functionality of the file /academy/tutor/filter of the component GET Parameter Handler. The manipulation of the argument price_min/price_max leads to sql injection. The attack may be launched remotely. VDB-239750 is the identifier assigned to this vulnerability. NOTE: The vendor was contacted early about this disclosure but did not respond in any way.\n",
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2023/CVE-2023-4974.yaml"
-    }
-  ],
-  "CVE-2023-4407": [
-    {
-      "source": "exploitdb",
-      "name": "Credit Lite 1.5.4 - SQL Injection (SQLi)",
-      "description": "Credit Lite 1.5.4 - SQL Injection (SQLi)",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/51701.txt"
     }
   ],
   "CVE-2023-37759": [
@@ -3301,6 +3363,14 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/51956.py"
     }
   ],
+  "CVE-2023-0905": [
+    {
+      "source": "exploitdb",
+      "name": "Employee Task Management System 1.0 - 'changePasswordForEmployee.php' Missing Authentication",
+      "description": "Employee Task Management System 1.0 - 'changePasswordForEmployee.php' Missing Authentication",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/51285.md"
+    }
+  ],
   "CVE-2023-0902": [
     {
       "source": "exploitdb",
@@ -3321,14 +3391,6 @@
       "name": "Employee Task Management System 1.0 - 'task_id' SQL Injection (SQLi)",
       "description": "Employee Task Management System 1.0 - 'task_id' SQL Injection (SQLi)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/51286.md"
-    }
-  ],
-  "CVE-2023-0905": [
-    {
-      "source": "exploitdb",
-      "name": "Employee Task Management System 1.0 - Broken Authentication",
-      "description": "Employee Task Management System 1.0 - Broken Authentication",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/51285.md"
     }
   ],
   "CVE-2023-33584": [
@@ -3400,17 +3462,17 @@
   "CVE-2023-31903": [
     {
       "source": "exploitdb",
-      "name": "GuppY CMS 6.00.10 - Remote Code Execution (RCE)",
-      "description": "GuppY CMS 6.00.10 - Remote Code Execution (RCE)",
+      "name": "GuppY CMS 6.00.10 - Authenticated Remote Code Execution (RCE)",
+      "description": "GuppY CMS 6.00.10 - Authenticated Remote Code Execution (RCE)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/51052.php"
     }
   ],
-  "CVE-2023-4382": [
+  "CVE-2023-4407": [
     {
       "source": "exploitdb",
-      "name": "Hyip Rio 2.1 - Arbitrary File Upload",
-      "description": "Hyip Rio 2.1 - Arbitrary File Upload",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/51698.txt"
+      "name": "Hobby-Tech Credit Lite 1.5.4 - 'date1'/'date2' SQL Injection (SQLi)",
+      "description": "Hobby-Tech Credit Lite 1.5.4 - 'date1'/'date2' SQL Injection (SQLi)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/51701.txt"
     }
   ],
   "CVE-2023-4987": [
@@ -3485,19 +3547,11 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/51595.py"
     }
   ],
-  "CVE-2023-4642": [
-    {
-      "source": "exploitdb",
-      "name": "kk Star Ratings < 5.4.6 - Rating Tampering via Race Condition",
-      "description": "kk Star Ratings < 5.4.6 - Rating Tampering via Race Condition",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/51859.txt"
-    }
-  ],
   "CVE-2023-53958": [
     {
       "source": "exploitdb",
-      "name": "LDAP Tool Box Self Service Password 1.5.2 - Account Takeover",
-      "description": "LDAP Tool Box Self Service Password 1.5.2 - Account Takeover",
+      "name": "LDAP Tool Box Self Service Password 1.5.2 - HTTP Host Header Injection / Account Takeover",
+      "description": "LDAP Tool Box Self Service Password 1.5.2 - HTTP Host Header Injection / Account Takeover",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/51275.txt"
     }
   ],
@@ -3537,14 +3591,6 @@
       "name": "Media Library Assistant < 3.09 - Remote Code Execution/Local File Inclusion",
       "description": "A vulnerability in the Wordpress Media-Library-Assistant plugins in version < 3.09 is vulnerable to a local file inclusion which leading to RCE on default Imagegick installation/configuration.\n",
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2023/CVE-2023-4634.yaml"
-    }
-  ],
-  "CVE-2023-53878": [
-    {
-      "source": "exploitdb",
-      "name": "Member Login Script 3.3 - Client-side desync",
-      "description": "Member Login Script 3.3 - Client-side desync",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/51710.txt"
     }
   ],
   "CVE-2023-37307": [
@@ -3667,6 +3713,20 @@
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2023/CVE-2023-3843.yaml"
     }
   ],
+  "CVE-2023-4174": [
+    {
+      "source": "exploitdb",
+      "name": "mooSocial Social-Commerce 3.1.6 - Multiple Reflected Cross-Site Scripting (XSS)",
+      "description": "mooSocial Social-Commerce 3.1.6 - Multiple Reflected Cross-Site Scripting (XSS)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/51671.txt"
+    },
+    {
+      "source": "nuclei",
+      "name": "mooSocial 3.1.6 - Reflected Cross Site Scripting",
+      "description": "A vulnerability has been found in mooSocial mooStore 3.1.6 and classified as problematic. Affected by this vulnerability is an unknown functionality. The manipulation leads to cross site scripting. The attack can be launched remotely.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2023/CVE-2023-4174.yaml"
+    }
+  ],
   "CVE-2023-0962": [
     {
       "source": "exploitdb",
@@ -3747,28 +3807,12 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/51524.py"
     }
   ],
-  "CVE-2023-6425": [
-    {
-      "source": "exploitdb",
-      "name": "Online Clinic Management System 2.2 - Multiple Stored Cross-Site Scripting (XSS)",
-      "description": "Online Clinic Management System 2.2 - Multiple Stored Cross-Site Scripting (XSS)",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/51439.txt"
-    }
-  ],
   "CVE-2023-1826": [
     {
       "source": "exploitdb",
       "name": "Online Computer and Laptop Store 1.0 - 'img' Arbitrary File Upload / Remote Code Execution (RCE)",
       "description": "Online Computer and Laptop Store 1.0 - 'img' Arbitrary File Upload / Remote Code Execution (RCE)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/51358.py"
-    }
-  ],
-  "CVE-2023-36256": [
-    {
-      "source": "exploitdb",
-      "name": "Online Examination System Project 1.0 - Cross-Site Request Forgery (CSRF)",
-      "description": "Online Examination System Project 1.0 - Cross-Site Request Forgery (CSRF)",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/51511.txt"
     }
   ],
   "CVE-2023-37629": [
@@ -3813,14 +3857,6 @@
       "name": "Online Shopping Portal 3.1 - Unauthenticated Remote Code Execution (RCE)",
       "description": "Online Shopping Portal 3.1 - Unauthenticated Remote Code Execution (RCE)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/50029.py"
-    }
-  ],
-  "CVE-2023-40279": [
-    {
-      "source": "exploitdb",
-      "name": "OpenClinic GA 5.247.01 - Authenticated Path Traversal",
-      "description": "OpenClinic GA 5.247.01 - Authenticated Path Traversal",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/51995.md"
     }
   ],
   "CVE-2023-44088": [
@@ -3877,12 +3913,28 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/51528.txt"
     }
   ],
+  "CVE-2023-46024": [
+    {
+      "source": "exploitdb",
+      "name": "PHPGurukul Teacher Subject Allocation Management System 1.0 - 'searchdata' SQL Injection (SQLi)",
+      "description": "PHPGurukul Teacher Subject Allocation Management System 1.0 - 'searchdata' SQL Injection (SQLi)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/51914.txt"
+    }
+  ],
   "CVE-2023-3187": [
     {
       "source": "exploitdb",
       "name": "PHPGurukul Teachers Record Management System 1.0 - File Upload Type Validation",
       "description": "PHPGurukul Teachers Record Management System 1.0 - File Upload Type Validation",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/51512.txt"
+    }
+  ],
+  "CVE-2023-40851": [
+    {
+      "source": "exploitdb",
+      "name": "PHPGurukul User Registration & Login and User Management System 3.0 - 'fname'/'lname'/'email'/'contact' Stored Cross-Site Scripting (XSS)",
+      "description": "PHPGurukul User Registration & Login and User Management System 3.0 - 'fname'/'lname'/'email'/'contact' Stored Cross-Site Scripting (XSS)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/51694.txt"
     }
   ],
   "CVE-2023-1211": [
@@ -3919,6 +3971,14 @@
       "name": "PHPJabbers Cleaning Business 1.0 - Cross-Site Scripting",
       "description": "The attacker can send to victim a link containing a malicious URL in an email or instant message can perform a wide variety of actions, such as stealing the victim's session token or login credentials.\n",
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2023/CVE-2023-4115.yaml"
+    }
+  ],
+  "CVE-2023-53878": [
+    {
+      "source": "exploitdb",
+      "name": "PHPJabbers Member Login Script 3.3 - Client-Side Desync",
+      "description": "PHPJabbers Member Login Script 3.3 - Client-Side Desync",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/51710.txt"
     }
   ],
   "CVE-2023-4114": [
@@ -4057,6 +4117,22 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/51518.txt"
     }
   ],
+  "CVE-2023-36256": [
+    {
+      "source": "exploitdb",
+      "name": "projectworlds Online Examination System Project 1.0 - 'update.php' Cross-Site Request Forgery (CSRF)",
+      "description": "projectworlds Online Examination System Project 1.0 - 'update.php' Cross-Site Request Forgery (CSRF)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/51511.txt"
+    }
+  ],
+  "CVE-2023-5495": [
+    {
+      "source": "exploitdb",
+      "name": "QDocs Smart School 6.4.1 - Multiple SQL Injections (SQLi)",
+      "description": "QDocs Smart School 6.4.1 - Multiple SQL Injections (SQLi)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/51958.txt"
+    }
+  ],
   "CVE-2023-54348": [
     {
       "source": "exploitdb",
@@ -4079,20 +4155,6 @@
       "name": "RosarioSIS 10.8.4 - 'Title' Authenticated CSV Injection",
       "description": "RosarioSIS 10.8.4 - 'Title' Authenticated CSV Injection",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/51622.txt"
-    }
-  ],
-  "CVE-2023-36346": [
-    {
-      "source": "exploitdb",
-      "name": "Sales of Cashier Goods 1.0 - Cross-Site Scripting (XSS)",
-      "description": "Sales of Cashier Goods 1.0 - Cross-Site Scripting (XSS)",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/51549.py"
-    },
-    {
-      "source": "nuclei",
-      "name": "POS Codekop v2.0 - Cross Site Scripting",
-      "description": "POS Codekop v2.0 was discovered to contain a reflected cross-site scripting (XSS) vulnerability via the nm_member parameter at print.php.\n",
-      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2023/CVE-2023-36346.yaml"
     }
   ],
   "CVE-2023-3184": [
@@ -4127,28 +4189,6 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/51913.txt"
     }
   ],
-  "CVE-2023-5495": [
-    {
-      "source": "exploitdb",
-      "name": "Smart School 6.4.1 - SQL Injection (SQLi)",
-      "description": "Smart School 6.4.1 - SQL Injection (SQLi)",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/51958.txt"
-    }
-  ],
-  "CVE-2023-4174": [
-    {
-      "source": "exploitdb",
-      "name": "Social-Commerce 3.1.6 - Reflected Cross-Site Scripting (XSS)",
-      "description": "Social-Commerce 3.1.6 - Reflected Cross-Site Scripting (XSS)",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/51671.txt"
-    },
-    {
-      "source": "nuclei",
-      "name": "mooSocial 3.1.6 - Reflected Cross Site Scripting",
-      "description": "A vulnerability has been found in mooSocial mooStore 3.1.6 and classified as problematic. Affected by this vulnerability is an unknown functionality. The manipulation leads to cross site scripting. The attack can be launched remotely.\n",
-      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2023/CVE-2023-4174.yaml"
-    }
-  ],
   "CVE-2023-54333": [
     {
       "source": "exploitdb",
@@ -4177,6 +4217,14 @@
       "name": "Sophos Web Appliance - Remote Code Execution",
       "description": "A pre-auth command injection vulnerability in the warn-proceed handler of Sophos Web Appliance older than version 4.3.10.4 allows execution of arbitrary code.\n",
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2023/CVE-2023-1671.yaml"
+    }
+  ],
+  "CVE-2023-53963": [
+    {
+      "source": "exploitdb",
+      "name": "SOUND4 IMPACT/FIRST/PULSE/Eco 2.x - Remote Command Execution (RCE)",
+      "description": "SOUND4 IMPACT/FIRST/PULSE/Eco 2.x - Remote Command Execution (RCE)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/51173.txt"
     }
   ],
   "CVE-2023-4548": [
@@ -4217,26 +4265,12 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/51990.py"
     }
   ],
-  "CVE-2023-2779": [
+  "CVE-2023-4382": [
     {
       "source": "exploitdb",
-      "name": "Super Socializer 7.13.52 - Reflected Cross-Site Scripting (XSS)",
-      "description": "Super Socializer 7.13.52 - Reflected Cross-Site Scripting (XSS)",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/51534.py"
-    },
-    {
-      "source": "nuclei",
-      "name": "Super Socializer < 7.13.52 - Cross-Site Scripting",
-      "description": "The plugin does not sanitise and escape a parameter before outputting it back in the page, leading to a Reflected Cross-Site Scripting which could be used against high privilege users such as admin.\n",
-      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2023/CVE-2023-2779.yaml"
-    }
-  ],
-  "CVE-2023-46024": [
-    {
-      "source": "exploitdb",
-      "name": "Teacher Subject Allocation Management System 1.0 - 'searchdata' SQL Injection (SQLi)",
-      "description": "Teacher Subject Allocation Management System 1.0 - 'searchdata' SQL Injection (SQLi)",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/51914.txt"
+      "name": "tdevs Hyip Rio 2.1 - Authenticated Arbitrary File Upload / Stored Cross-Site Scripting (XSS)",
+      "description": "tdevs Hyip Rio 2.1 - Authenticated Arbitrary File Upload / Stored Cross-Site Scripting (XSS)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/51698.txt"
     }
   ],
   "CVE-2023-1545": [
@@ -4285,20 +4319,6 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/51500.txt"
     }
   ],
-  "CVE-2023-30868": [
-    {
-      "source": "exploitdb",
-      "name": "Tree Page View Plugin 1.6.7 - Cross-Site Scripting (XSS)",
-      "description": "Tree Page View Plugin 1.6.7 - Cross-Site Scripting (XSS)",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/51507.txt"
-    },
-    {
-      "source": "nuclei",
-      "name": "Tree Page View Plugin < 1.6.7 - Cross-Site Scripting",
-      "description": "The CMS Tree Page View plugin for WordPress has a Reflected Cross-Site Scripting vulnerability up to version 1.6.7. This is due to the post_type parameter not properly escaping user input. As a result, users with administrator privileges or higher can inject JavaScript code that will execute whenever accessed.\n",
-      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2023/CVE-2023-30868.yaml"
-    }
-  ],
   "CVE-2023-30451": [
     {
       "source": "exploitdb",
@@ -4321,14 +4341,6 @@
       "name": "unilogies/bumsys 1.0.3-beta - Unrestricted File Upload",
       "description": "unilogies/bumsys 1.0.3-beta - Unrestricted File Upload",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/51492.txt"
-    }
-  ],
-  "CVE-2023-40851": [
-    {
-      "source": "exploitdb",
-      "name": "User Registration & Login and User Management System 3.0 - Stored Cross-Site Scripting (XSS)",
-      "description": "User Registration & Login and User Management System 3.0 - Stored Cross-Site Scripting (XSS)",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/51694.txt"
     }
   ],
   "CVE-2023-40852": [
@@ -4523,6 +4535,20 @@
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2023/CVE-2023-3452.yaml"
     }
   ],
+  "CVE-2023-30868": [
+    {
+      "source": "exploitdb",
+      "name": "WordPress Plugin CMS Tree Page View 1.6.7 - 'post_type' Reflected Cross-Site Scripting (XSS)",
+      "description": "WordPress Plugin CMS Tree Page View 1.6.7 - 'post_type' Reflected Cross-Site Scripting (XSS)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/51507.txt"
+    },
+    {
+      "source": "nuclei",
+      "name": "Tree Page View Plugin < 1.6.7 - Cross-Site Scripting",
+      "description": "The CMS Tree Page View plugin for WordPress has a Reflected Cross-Site Scripting vulnerability up to version 1.6.7. This is due to the post_type parameter not properly escaping user input. As a result, users with administrator privileges or higher can inject JavaScript code that will execute whenever accessed.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2023/CVE-2023-30868.yaml"
+    }
+  ],
   "CVE-2023-6114": [
     {
       "source": "exploitdb",
@@ -4579,6 +4605,14 @@
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2023/CVE-2023-4596.yaml"
     }
   ],
+  "CVE-2023-4642": [
+    {
+      "source": "exploitdb",
+      "name": "WordPress Plugin kk Star Ratings < 5.4.6 - Rating Tampering via Race Condition",
+      "description": "WordPress Plugin kk Star Ratings < 5.4.6 - Rating Tampering via Race Condition",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/51859.txt"
+    }
+  ],
   "CVE-2023-4278": [
     {
       "source": "exploitdb",
@@ -4609,6 +4643,28 @@
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2023/CVE-2023-37979.yaml"
     }
   ],
+  "CVE-2023-2779": [
+    {
+      "source": "exploitdb",
+      "name": "WordPress Plugin Super Socializer 7.13.52 - 'urls' Reflected Cross-Site Scripting (XSS)",
+      "description": "WordPress Plugin Super Socializer 7.13.52 - 'urls' Reflected Cross-Site Scripting (XSS)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/51534.py"
+    },
+    {
+      "source": "nuclei",
+      "name": "Super Socializer < 7.13.52 - Cross-Site Scripting",
+      "description": "The plugin does not sanitise and escape a parameter before outputting it back in the page, leading to a Reflected Cross-Site Scripting which could be used against high privilege users such as admin.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2023/CVE-2023-2779.yaml"
+    }
+  ],
+  "CVE-2023-3320": [
+    {
+      "source": "exploitdb",
+      "name": "WordPress Plugin WP Sticky Social 1.0.1 - Cross-Site Request Forgery (CSRF) / Stored Cross-Site Scripting (XSS)",
+      "description": "WordPress Plugin WP Sticky Social 1.0.1 - Cross-Site Request Forgery (CSRF) / Stored Cross-Site Scripting (XSS)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/51533.py"
+    }
+  ],
   "CVE-2023-54352": [
     {
       "source": "exploitdb",
@@ -4631,14 +4687,6 @@
       "name": "WorkOrder CMS 0.1.0 - 'userName'/'password' Unauthenticated SQL Injection (SQLi) / Authentication Bypass",
       "description": "WorkOrder CMS 0.1.0 - 'userName'/'password' Unauthenticated SQL Injection (SQLi) / Authentication Bypass",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/51038.txt"
-    }
-  ],
-  "CVE-2023-3320": [
-    {
-      "source": "exploitdb",
-      "name": "WP Sticky Social 1.0.1 - Cross-Site Request Forgery (CSRF) to Stored Cross-Site Scripting (XSS)",
-      "description": "WP Sticky Social 1.0.1 - Cross-Site Request Forgery (CSRF) to Stored Cross-Site Scripting (XSS)",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/51533.py"
     }
   ],
   "CVE-2023-33177": [
@@ -4931,46 +4979,6 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/local/51389.txt"
     }
   ],
-  "CVE-2023-53960": [
-    {
-      "source": "exploitdb",
-      "name": "SOUND4 IMPACT/FIRST/PULSE/Eco 2.x - Authentication Bypass",
-      "description": "SOUND4 IMPACT/FIRST/PULSE/Eco 2.x - Authentication Bypass",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/local/51171.txt"
-    }
-  ],
-  "CVE-2023-53955": [
-    {
-      "source": "exploitdb",
-      "name": "SOUND4 IMPACT/FIRST/PULSE/Eco 2.x - Authorization Bypass (IDOR)",
-      "description": "SOUND4 IMPACT/FIRST/PULSE/Eco 2.x - Authorization Bypass (IDOR)",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/local/51169.txt"
-    }
-  ],
-  "CVE-2023-53961": [
-    {
-      "source": "exploitdb",
-      "name": "SOUND4 IMPACT/FIRST/PULSE/Eco 2.x - Cross-Site Request Forgery (CSRF)",
-      "description": "SOUND4 IMPACT/FIRST/PULSE/Eco 2.x - Cross-Site Request Forgery (CSRF)",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/local/51168.txt"
-    }
-  ],
-  "CVE-2023-53962": [
-    {
-      "source": "exploitdb",
-      "name": "SOUND4 IMPACT/FIRST/PULSE/Eco 2.x - Directory Traversal File Write",
-      "description": "SOUND4 IMPACT/FIRST/PULSE/Eco 2.x - Directory Traversal File Write",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/local/51172.txt"
-    }
-  ],
-  "CVE-2023-53964": [
-    {
-      "source": "exploitdb",
-      "name": "SOUND4 IMPACT/FIRST/PULSE/Eco 2.x - Unauthenticated Factory Reset",
-      "description": "SOUND4 IMPACT/FIRST/PULSE/Eco 2.x - Unauthenticated Factory Reset",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/local/51174.txt"
-    }
-  ],
   "CVE-2023-53965": [
     {
       "source": "exploitdb",
@@ -5065,20 +5073,20 @@
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/network/cves/2023/CVE-2023-22629.yaml"
     }
   ],
-  "CVE-2023-31069": [
-    {
-      "source": "exploitdb",
-      "name": "TSPlus 16.0.0.0 - Remote Work Insecure Credential Storage",
-      "description": "TSPlus 16.0.0.0 - Remote Work Insecure Credential Storage",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/remote/51681.txt"
-    }
-  ],
   "CVE-2023-31067": [
     {
       "source": "exploitdb",
-      "name": "TSplus 16.0.2.14 - Remote Access Insecure Files and Folders Permissions",
-      "description": "TSplus 16.0.2.14 - Remote Access Insecure Files and Folders Permissions",
+      "name": "TSplus Remote Access 16.0.2.14 - Insecure Files and Folders Permissions",
+      "description": "TSplus Remote Access 16.0.2.14 - Insecure Files and Folders Permissions",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/remote/51679.txt"
+    }
+  ],
+  "CVE-2023-31069": [
+    {
+      "source": "exploitdb",
+      "name": "TSplus Remote Work 16.0.0.0 - Insecure Credential Storage",
+      "description": "TSplus Remote Work 16.0.0.0 - Insecure Credential Storage",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/remote/51681.txt"
     }
   ],
   "CVE-2023-31068": [
@@ -5097,20 +5105,20 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/remote/51765.txt"
     }
   ],
+  "CVE-2023-31703": [
+    {
+      "source": "exploitdb",
+      "name": "eScan Management Console 14.0.1400.2281 - 'from' Authenticated Reflected Cross-Site Scripting (XSS)",
+      "description": "eScan Management Console 14.0.1400.2281 - 'from' Authenticated Reflected Cross-Site Scripting (XSS)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/webapps/51467.txt"
+    }
+  ],
   "CVE-2023-31702": [
     {
       "source": "exploitdb",
       "name": "eScan Management Console 14.0.1400.2281 - Authenticated SQL Injection (SQLi)",
       "description": "eScan Management Console 14.0.1400.2281 - Authenticated SQL Injection (SQLi)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/webapps/51466.txt"
-    }
-  ],
-  "CVE-2023-31703": [
-    {
-      "source": "exploitdb",
-      "name": "eScan Management Console 14.0.1400.2281 - Cross-Site Scripting (XSS)",
-      "description": "eScan Management Console 14.0.1400.2281 - Cross-Site Scripting (XSS)",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/webapps/51467.txt"
     }
   ],
   "CVE-2023-31492": [
@@ -5127,14 +5135,6 @@
       "name": "MCL-Net 4.3.5.8788 - Information Disclosure",
       "description": "MCL-Net 4.3.5.8788 - Information Disclosure",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/webapps/51542.txt"
-    }
-  ],
-  "CVE-2023-53963": [
-    {
-      "source": "exploitdb",
-      "name": "SOUND4 IMPACT/FIRST/PULSE/Eco 2.x - Remote Command Execution (RCE)",
-      "description": "SOUND4 IMPACT/FIRST/PULSE/Eco 2.x - Remote Command Execution (RCE)",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/webapps/51173.txt"
     }
   ],
   "CVE-2023-0037": [
@@ -6791,6 +6791,14 @@
       "name": "Fortinet FortiWLM Unauthenticated Command Injection Vulnerability",
       "description": "A improper neutralization of special elements used in an os command ('os\ncommand injection') in Fortinet FortiWLM version 8.6.0 through 8.6.5 and\n8.5.0 through 8.5.4 allows attacker to execute unauthorized code or commands\nSuccessful exploitation of this vulnerability could allow an attacker to\nbypass authentication and gain unauthorized access to the affected system.\n",
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2023/CVE-2023-34993.yaml"
+    }
+  ],
+  "CVE-2023-35042": [
+    {
+      "source": "nuclei",
+      "name": "GeoServer <1.2.2 - Remote Code Execution",
+      "description": "Programs run on GeoServer before 1.2.2 which use jt-jiffle and allow Jiffle script to be provided via network request are susceptible to remote code execution. The Jiffle script is compiled into Java code via Janino, and executed. In particular, this affects downstream GeoServer 1.1.22.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2023/CVE-2023-35042.yaml"
     }
   ],
   "CVE-2023-35078": [

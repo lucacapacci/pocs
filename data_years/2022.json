@@ -278,7 +278,7 @@
       "source": "exploitdb",
       "name": "CentOS Web Panel 7 < 0.9.8.1147 - Unauthenticated Remote Code Execution (RCE)",
       "description": "CentOS Web Panel 7 < 0.9.8.1147 - Unauthenticated Remote Code Execution (RCE)",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/linux/webapps/51194.txt"
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/51194.txt"
     },
     {
       "source": "exploitdb",
@@ -882,8 +882,8 @@
     },
     {
       "source": "exploitdb",
-      "name": "Apache CouchDB 3.2.1 - Remote Code Execution (RCE)",
-      "description": "Apache CouchDB 3.2.1 - Remote Code Execution (RCE)",
+      "name": "Apache CouchDB 3.2.1 - Default Credentials / Remote Command Execution",
+      "description": "Apache CouchDB 3.2.1 - Default Credentials / Remote Command Execution",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/linux/remote/50914.py"
     },
     {
@@ -1198,8 +1198,8 @@
     },
     {
       "source": "exploitdb",
-      "name": "pfBlockerNG 2.1.4_26 - Remote Code Execution (RCE)",
-      "description": "pfBlockerNG 2.1.4_26 - Remote Code Execution (RCE)",
+      "name": "pfBlockerNG 2.1.4_26 - 'Host' Unauthenticated Command Injection",
+      "description": "pfBlockerNG 2.1.4_26 - 'Host' Unauthenticated Command Injection",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/51032.py"
     },
     {
@@ -1471,6 +1471,14 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/android/dos/51438.py"
     }
   ],
+  "CVE-2022-36664": [
+    {
+      "source": "exploitdb",
+      "name": "Adiscon Password Manager for IIS 2.0 - 'ReturnURL' Cross-Site Scripting (XSS)",
+      "description": "Adiscon Password Manager for IIS 2.0 - 'ReturnURL' Cross-Site Scripting (XSS)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/asp/webapps/51055.txt"
+    }
+  ],
   "CVE-2022-30076": [
     {
       "source": "exploitdb",
@@ -1487,20 +1495,28 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/asp/webapps/51154.txt"
     }
   ],
-  "CVE-2022-36664": [
-    {
-      "source": "exploitdb",
-      "name": "Password Manager for IIS 2.0 - Cross-Site Scripting (XSS)",
-      "description": "Password Manager for IIS 2.0 - Cross-Site Scripting (XSS)",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/asp/webapps/51055.txt"
-    }
-  ],
   "CVE-2022-35583": [
     {
       "source": "exploitdb",
       "name": "wkhtmltopdf 0.12.6 - Server-Side Request Forgery (SSRF)",
       "description": "wkhtmltopdf 0.12.6 - Server-Side Request Forgery (SSRF)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/asp/webapps/51039.txt"
+    }
+  ],
+  "CVE-2022-31885": [
+    {
+      "source": "exploitdb",
+      "name": "Marval MSM 14.19.0.12476 - Authenticated Remote Code Execution (RCE)",
+      "description": "Marval MSM 14.19.0.12476 - Authenticated Remote Code Execution (RCE)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/aspx/remote/50956.txt"
+    }
+  ],
+  "CVE-2022-31886": [
+    {
+      "source": "exploitdb",
+      "name": "Marval MSM 14.19.0.12476 - Cross-Site Request Forgery (CSRF)",
+      "description": "Marval MSM 14.19.0.12476 - Cross-Site Request Forgery (CSRF)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/aspx/remote/50957.html"
     }
   ],
   "CVE-2022-35543": [
@@ -1514,8 +1530,8 @@
   "CVE-2022-41441": [
     {
       "source": "exploitdb",
-      "name": "ReQlogic 11.3 - Reflected Cross-Site Scripting (XSS)",
-      "description": "ReQlogic 11.3 - Reflected Cross-Site Scripting (XSS)",
+      "name": "ReQlogic 11.3 - 'POBatch'/'WaitDuration' Reflected Cross-Site Scripting (XSS)",
+      "description": "ReQlogic 11.3 - 'POBatch'/'WaitDuration' Reflected Cross-Site Scripting (XSS)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/aspx/webapps/51118.txt"
     },
     {
@@ -1555,12 +1571,54 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/cgi/remote/50742.txt"
     }
   ],
+  "CVE-2022-32429": [
+    {
+      "source": "exploitdb",
+      "name": "MSNSwitch Firmware MNT.2408 - Remote Code Execution (RCE)",
+      "description": "MSNSwitch Firmware MNT.2408 - Remote Code Execution (RCE)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/cgi/remote/51027.py"
+    },
+    {
+      "source": "nuclei",
+      "name": "MSNSwitch Firmware MNT.2408 - Authentication Bypass",
+      "description": "MSNSwitch Firmware MNT.2408 is susceptible to authentication bypass in the component http://MYDEVICEIP/cgi-bin-sdb/ExportSettings.sh. An attacker can arbitrarily configure settings, leading to possible remote code execution and subsequent unauthorized operations.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2022/CVE-2022-32429.yaml"
+    }
+  ],
+  "CVE-2022-34753": [
+    {
+      "source": "exploitdb",
+      "name": "Schneider Electric SpaceLogic C-Bus Home Controller (5200WHC2) - Remote Code Execution (RCE)",
+      "description": "Schneider Electric SpaceLogic C-Bus Home Controller (5200WHC2) - Remote Code Execution (RCE)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/cgi/remote/50987.ps1"
+    },
+    {
+      "source": "nuclei",
+      "name": "SpaceLogic C-Bus Home Controller <=1.31.460 - Remote Command Execution",
+      "description": "SpaceLogic C-Bus Home Controller through 1.31.460 is susceptible to remote command execution via improper neutralization of special elements. Remote root exploit can be enabled when the command is compromised, and an attacker can potentially execute malware, obtain sensitive information, modify data, and/or gain full control without entering necessary credentials.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2022/CVE-2022-34753.yaml"
+    }
+  ],
   "CVE-2022-29593": [
     {
       "source": "exploitdb",
       "name": "Dingtian DT-R002 3.1.276A - Authentication Bypass",
       "description": "Dingtian DT-R002 3.1.276A - Authentication Bypass",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/cgi/webapps/50984.py"
+    }
+  ],
+  "CVE-2022-38840": [
+    {
+      "source": "exploitdb",
+      "name": "G\u00fcralp MAN-EAM-0003 3.2.4 - XML External Entity (XXE)",
+      "description": "G\u00fcralp MAN-EAM-0003 3.2.4 - XML External Entity (XXE)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/cgi/webapps/51037.txt"
+    },
+    {
+      "source": "nuclei",
+      "name": "G\u00fcralp MAN-EAM-0003 3.2.4 - XML External Entity (XXE)",
+      "description": "cgi-bin/xmlstatus.cgi in G\u00fcralp MAN-EAM-0003 3.2.4 is vulnerable to an XML External Entity (XXE) issue via XML file upload, which leads to local file disclosure.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2022/CVE-2022-38840.yaml"
     }
   ],
   "CVE-2022-40319": [
@@ -1655,42 +1713,12 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/hardware/remote/51243.txt"
     }
   ],
-  "CVE-2022-28171": [
-    {
-      "source": "exploitdb",
-      "name": "Hikvision Hybrid SAN Ds-a71024 Firmware - Multiple Remote Code Execution (RCE)",
-      "description": "Hikvision Hybrid SAN Ds-a71024 Firmware - Multiple Remote Code Execution (RCE)",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/hardware/remote/51607.py"
-    }
-  ],
-  "CVE-2022-25359": [
-    {
-      "source": "exploitdb",
-      "name": "ICL ScadaFlex II SCADA Controllers SC-1/SC-2 1.03.07 - Remote File CRUD",
-      "description": "ICL ScadaFlex II SCADA Controllers SC-1/SC-2 1.03.07 - Remote File CRUD",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/hardware/remote/50783.py"
-    }
-  ],
   "CVE-2022-27226": [
     {
       "source": "exploitdb",
       "name": "iRZ Mobile Router - Cross-Site Request Forgery (CSRF) / Remote Code Execution (RCE)",
       "description": "iRZ Mobile Router - Cross-Site Request Forgery (CSRF) / Remote Code Execution (RCE)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/hardware/remote/50832.py"
-    }
-  ],
-  "CVE-2022-32429": [
-    {
-      "source": "exploitdb",
-      "name": "MSNSwitch Firmware MNT.2408 - Remote Code Execution (RCE)",
-      "description": "MSNSwitch Firmware MNT.2408 - Remote Code Execution (RCE)",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/hardware/remote/51027.py"
-    },
-    {
-      "source": "nuclei",
-      "name": "MSNSwitch Firmware MNT.2408 - Authentication Bypass",
-      "description": "MSNSwitch Firmware MNT.2408 is susceptible to authentication bypass in the component http://MYDEVICEIP/cgi-bin-sdb/ExportSettings.sh. An attacker can arbitrarily configure settings, leading to possible remote code execution and subsequent unauthorized operations.\n",
-      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2022/CVE-2022-32429.yaml"
     }
   ],
   "CVE-2022-44149": [
@@ -1701,40 +1729,12 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/hardware/remote/51195.py"
     }
   ],
-  "CVE-2022-34753": [
-    {
-      "source": "exploitdb",
-      "name": "Schneider Electric SpaceLogic C-Bus Home Controller (5200WHC2) - Remote Code Execution (RCE)",
-      "description": "Schneider Electric SpaceLogic C-Bus Home Controller (5200WHC2) - Remote Code Execution (RCE)",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/hardware/remote/50987.ps1"
-    },
-    {
-      "source": "nuclei",
-      "name": "SpaceLogic C-Bus Home Controller <=1.31.460 - Remote Command Execution",
-      "description": "SpaceLogic C-Bus Home Controller through 1.31.460 is susceptible to remote command execution via improper neutralization of special elements. Remote root exploit can be enabled when the command is compromised, and an attacker can potentially execute malware, obtain sensitive information, modify data, and/or gain full control without entering necessary credentials.\n",
-      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2022/CVE-2022-34753.yaml"
-    }
-  ],
   "CVE-2022-37661": [
     {
       "source": "exploitdb",
       "name": "SmartRG Router SR510n 2.6.13 - Remote Code Execution (RCE)",
       "description": "SmartRG Router SR510n 2.6.13 - Remote Code Execution (RCE)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/hardware/remote/51031.py"
-    }
-  ],
-  "CVE-2022-29298": [
-    {
-      "source": "exploitdb",
-      "name": "SolarView Compact 6.00 - Directory Traversal",
-      "description": "SolarView Compact 6.00 - Directory Traversal",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/hardware/remote/50950.txt"
-    },
-    {
-      "source": "nuclei",
-      "name": "SolarView Compact 6.00 - Local File Inclusion",
-      "description": "SolarView Compact 6.00 is vulnerable to local file inclusion which could allow attackers to access sensitive files.",
-      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2022/CVE-2022-29298.yaml"
     }
   ],
   "CVE-2022-37255": [
@@ -1953,6 +1953,20 @@
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2022/CVE-2022-1040.yaml"
     }
   ],
+  "CVE-2022-29548": [
+    {
+      "source": "exploitdb",
+      "name": "WSO2 Management Console (Multiple Products) - Unauthenticated Reflected Cross-Site Scripting (XSS)",
+      "description": "WSO2 Management Console (Multiple Products) - Unauthenticated Reflected Cross-Site Scripting (XSS)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/jsp/webapps/50970.py"
+    },
+    {
+      "source": "nuclei",
+      "name": "WSO2 - Cross-Site Scripting",
+      "description": "WSO2 contains a reflected cross-site scripting vulnerability in the Management Console of API Manager 2.2.0, 2.5.0, 2.6.0, 3.0.0, 3.1.0, 3.2.0, and 4.0.0; API Manager Analytics 2.2.0, 2.5.0, and 2.6.0; API Microgateway 2.2.0; Data Analytics Server 3.2.0; Enterprise Integrator 6.2.0, 6.3.0, 6.4.0, 6.5.0, and 6.6.0; IS as Key Manager 5.5.0, 5.6.0, 5.7.0, 5.9.0, and 5.10.0; Identity Server 5.5.0, 5.6.0, 5.7.0, 5.9.0, 5.10.0, and 5.11.0; Identity Server Analytics 5.5.0 and 5.6.0; and WSO2 Micro Integrator 1.0.0.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2022/CVE-2022-29548.yaml"
+    }
+  ],
   "CVE-2022-42953": [
     {
       "source": "exploitdb",
@@ -1993,14 +2007,6 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/dos/51262.py"
     }
   ],
-  "CVE-2022-35513": [
-    {
-      "source": "exploitdb",
-      "name": "Blink1Control2 2.2.7 - Weak Password Encryption",
-      "description": "Blink1Control2 2.2.7 - Weak Password Encryption",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/local/51014.js"
-    }
-  ],
   "CVE-2022-44268": [
     {
       "source": "exploitdb",
@@ -2015,6 +2021,14 @@
       "name": "sleuthkit 4.11.1 - Command Injection",
       "description": "sleuthkit 4.11.1 - Command Injection",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/local/51225.txt"
+    }
+  ],
+  "CVE-2022-35513": [
+    {
+      "source": "exploitdb",
+      "name": "ThingM Blink1Control2 2.2.7 - Weak Password Encryption",
+      "description": "ThingM Blink1Control2 2.2.7 - Weak Password Encryption",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/local/51014.js"
     }
   ],
   "CVE-2022-2070": [
@@ -2036,8 +2050,8 @@
   "CVE-2022-47986": [
     {
       "source": "exploitdb",
-      "name": "IBM Aspera Faspex 4.4.1 - YAML Deserialization (RCE)",
-      "description": "IBM Aspera Faspex 4.4.1 - YAML Deserialization (RCE)",
+      "name": "IBM Aspera Faspex 4.4.1 - 'relay_package' YAML Deserialization / Remote Code Execution (RCE)",
+      "description": "IBM Aspera Faspex 4.4.1 - 'relay_package' YAML Deserialization / Remote Code Execution (RCE)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/remote/51316.py"
     },
     {
@@ -2050,8 +2064,8 @@
   "CVE-2022-1257": [
     {
       "source": "exploitdb",
-      "name": "McAfee Agent 5.7.6 - Insecure Storage of Sensitive Information",
-      "description": "McAfee Agent 5.7.6 - Insecure Storage of Sensitive Information",
+      "name": "McAfee Agent 5.7.6 - 'ma.db' Insecure Storage of Sensitive Information",
+      "description": "McAfee Agent 5.7.6 - 'ma.db' Insecure Storage of Sensitive Information",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/remote/52345.ps1"
     }
   ],
@@ -2161,14 +2175,6 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/webapps/51134.txt"
     }
   ],
-  "CVE-2022-23409": [
-    {
-      "source": "exploitdb",
-      "name": "Ethercreative Logs <= 3.0.3 - Path Traversal",
-      "description": "Ethercreative Logs <= 3.0.3 - Path Traversal",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/webapps/52241.txt"
-    }
-  ],
   "CVE-2022-32272": [
     {
       "source": "exploitdb",
@@ -2180,8 +2186,8 @@
   "CVE-2022-0020": [
     {
       "source": "exploitdb",
-      "name": "Palo Alto Cortex XSOAR 6.5.0 - Stored Cross-Site Scripting (XSS)",
-      "description": "Palo Alto Cortex XSOAR 6.5.0 - Stored Cross-Site Scripting (XSS)",
+      "name": "Palo Alto Networks Cortex XSOAR 6.5.0 - 'incidentfield' Authenticated Stored Cross-Site Scripting (XSS)",
+      "description": "Palo Alto Networks Cortex XSOAR 6.5.0 - 'incidentfield' Authenticated Stored Cross-Site Scripting (XSS)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/webapps/51343.txt"
     }
   ],
@@ -2261,14 +2267,6 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/webapps/51342.txt"
     }
   ],
-  "CVE-2022-28132": [
-    {
-      "source": "exploitdb",
-      "name": "T-Soft E-Commerce 4 - Authenticated SQL Injection (SQLi)",
-      "description": "T-Soft E-Commerce 4 - Authenticated SQL Injection (SQLi)",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/webapps/50939.txt"
-    }
-  ],
   "CVE-2022-0088": [
     {
       "source": "exploitdb",
@@ -2299,12 +2297,42 @@
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2022/CVE-2022-29303.yaml"
     }
   ],
+  "CVE-2022-28171": [
+    {
+      "source": "exploitdb",
+      "name": "Hikvision Hybrid SAN Ds-a71024 Firmware - Multiple Remote Code Execution (RCE)",
+      "description": "Hikvision Hybrid SAN Ds-a71024 Firmware - Multiple Remote Code Execution (RCE)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/remote/51607.py"
+    }
+  ],
+  "CVE-2022-25359": [
+    {
+      "source": "exploitdb",
+      "name": "ICL ScadaFlex II SCADA Controllers SC-1/SC-2 1.03.07 - Remote File CRUD",
+      "description": "ICL ScadaFlex II SCADA Controllers SC-1/SC-2 1.03.07 - Remote File CRUD",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/remote/50783.py"
+    }
+  ],
   "CVE-2022-44151": [
     {
       "source": "exploitdb",
       "name": "Simple Inventory Management System 1.0 - 'email' SQL Injection (SQLi)",
       "description": "Simple Inventory Management System 1.0 - 'email' SQL Injection (SQLi)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/remote/51808.txt"
+    }
+  ],
+  "CVE-2022-29298": [
+    {
+      "source": "exploitdb",
+      "name": "SolarView Compact 6.00 - Directory Traversal",
+      "description": "SolarView Compact 6.00 - Directory Traversal",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/remote/50950.txt"
+    },
+    {
+      "source": "nuclei",
+      "name": "SolarView Compact 6.00 - Local File Inclusion",
+      "description": "SolarView Compact 6.00 is vulnerable to local file inclusion which could allow attackers to access sensitive files.",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2022/CVE-2022-29298.yaml"
     }
   ],
   "CVE-2022-26521": [
@@ -2579,6 +2607,14 @@
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2022/CVE-2022-0482.yaml"
     }
   ],
+  "CVE-2022-23409": [
+    {
+      "source": "exploitdb",
+      "name": "Ethercreative Logs <= 3.0.3 - Path Traversal",
+      "description": "Ethercreative Logs <= 3.0.3 - Path Traversal",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/52241.txt"
+    }
+  ],
   "CVE-2022-40877": [
     {
       "source": "exploitdb",
@@ -2636,8 +2672,8 @@
   "CVE-2022-41544": [
     {
       "source": "exploitdb",
-      "name": "GetSimple CMS 3.3.16 - Remote Code Execution (RCE)",
-      "description": "GetSimple CMS 3.3.16 - Remote Code Execution (RCE)",
+      "name": "GetSimple CMS 3.3.16 - Information Disclosure / Directory Traversal / Remote Code Execution (RCE)",
+      "description": "GetSimple CMS 3.3.16 - Information Disclosure / Directory Traversal / Remote Code Execution (RCE)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/51475.py"
     }
   ],
@@ -3140,8 +3176,8 @@
   "CVE-2022-50805": [
     {
       "source": "exploitdb",
-      "name": "Senayan Library Management System 9.0.0 - SQL Injection (SQLi)",
-      "description": "Senayan Library Management System 9.0.0 - SQL Injection (SQLi)",
+      "name": "Senayan Library Management System 9.0.0 - 'class' SQL Injection (SQLi)",
+      "description": "Senayan Library Management System 9.0.0 - 'class' SQL Injection (SQLi)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/51161.txt"
     }
   ],
@@ -3197,6 +3233,14 @@
       "name": "SolarView Compact 6.00 - 'time_begin' Cross-Site Scripting (XSS)",
       "description": "SolarView Compact 6.00 - 'time_begin' Cross-Site Scripting (XSS)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/50967.txt"
+    }
+  ],
+  "CVE-2022-28132": [
+    {
+      "source": "exploitdb",
+      "name": "T-Soft E-Commerce 4 - Authenticated SQL Injection (SQLi)",
+      "description": "T-Soft E-Commerce 4 - Authenticated SQL Injection (SQLi)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/50939.txt"
     }
   ],
   "CVE-2022-3141": [
@@ -3517,20 +3561,6 @@
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2022/CVE-2022-25148.yaml"
     }
   ],
-  "CVE-2022-29548": [
-    {
-      "source": "exploitdb",
-      "name": "WSO2 Management Console (Multiple Products) - Unauthenticated Reflected Cross-Site Scripting (XSS)",
-      "description": "WSO2 Management Console (Multiple Products) - Unauthenticated Reflected Cross-Site Scripting (XSS)",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/50970.py"
-    },
-    {
-      "source": "nuclei",
-      "name": "WSO2 - Cross-Site Scripting",
-      "description": "WSO2 contains a reflected cross-site scripting vulnerability in the Management Console of API Manager 2.2.0, 2.5.0, 2.6.0, 3.0.0, 3.1.0, 3.2.0, and 4.0.0; API Manager Analytics 2.2.0, 2.5.0, and 2.6.0; API Microgateway 2.2.0; Data Analytics Server 3.2.0; Enterprise Integrator 6.2.0, 6.3.0, 6.4.0, 6.5.0, and 6.6.0; IS as Key Manager 5.5.0, 5.6.0, 5.7.0, 5.9.0, and 5.10.0; Identity Server 5.5.0, 5.6.0, 5.7.0, 5.9.0, 5.10.0, and 5.11.0; Identity Server Analytics 5.5.0 and 5.6.0; and WSO2 Micro Integrator 1.0.0.\n",
-      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2022/CVE-2022-29548.yaml"
-    }
-  ],
   "CVE-2022-48177": [
     {
       "source": "exploitdb",
@@ -3604,8 +3634,8 @@
   "CVE-2022-34668": [
     {
       "source": "exploitdb",
-      "name": "NVFLARE < 2.1.4 - Unsafe Deserialization Due to Pickle",
-      "description": "NVFLARE < 2.1.4 - Unsafe Deserialization Due to Pickle",
+      "name": "NVIDIA NVFlare < 2.1.4 - 'pickle' Unsafe Deserialization / Remote Code Execution (RCE)",
+      "description": "NVIDIA NVFlare < 2.1.4 - 'pickle' Unsafe Deserialization / Remote Code Execution (RCE)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/python/remote/51051.txt"
     }
   ],
@@ -3742,8 +3772,8 @@
   "CVE-2022-50922": [
     {
       "source": "exploitdb",
-      "name": "Audio Conversion Wizard 2.01 - Buffer Overflow",
-      "description": "Audio Conversion Wizard 2.01 - Buffer Overflow",
+      "name": "Audio Conversion Wizard 2.01 - 'Enter Code' Buffer Overflow",
+      "description": "Audio Conversion Wizard 2.01 - 'Enter Code' Buffer Overflow",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/local/50811.py"
     }
   ],
@@ -4011,22 +4041,6 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/remote/50904.py"
     }
   ],
-  "CVE-2022-31885": [
-    {
-      "source": "exploitdb",
-      "name": "Marval MSM 14.19.0.12476 - Authenticated Remote Code Execution (RCE)",
-      "description": "Marval MSM 14.19.0.12476 - Authenticated Remote Code Execution (RCE)",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/remote/50956.txt"
-    }
-  ],
-  "CVE-2022-31886": [
-    {
-      "source": "exploitdb",
-      "name": "Marval MSM 14.19.0.12476 - Cross-Site Request Forgery (CSRF)",
-      "description": "Marval MSM 14.19.0.12476 - Cross-Site Request Forgery (CSRF)",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/remote/50957.html"
-    }
-  ],
   "CVE-2022-21907": [
     {
       "source": "exploitdb",
@@ -4071,20 +4085,6 @@
       "name": "Reprise Software RLM 14.2BL4 - Cross-Site Scripting (XSS)",
       "description": "Reprise Software RLM 14.2BL4 - Cross-Site Scripting (XSS)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/webapps/51188.txt"
-    }
-  ],
-  "CVE-2022-38840": [
-    {
-      "source": "exploitdb",
-      "name": "G\u00fcralp MAN-EAM-0003 3.2.4 - XML External Entity (XXE)",
-      "description": "G\u00fcralp MAN-EAM-0003 3.2.4 - XML External Entity (XXE)",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/xml/webapps/51037.txt"
-    },
-    {
-      "source": "nuclei",
-      "name": "G\u00fcralp MAN-EAM-0003 3.2.4 - XML External Entity (XXE)",
-      "description": "cgi-bin/xmlstatus.cgi in G\u00fcralp MAN-EAM-0003 3.2.4 is vulnerable to an XML External Entity (XXE) issue via XML file upload, which leads to local file disclosure.\n",
-      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2022/CVE-2022-38840.yaml"
     }
   ],
   "CVE-2022-0087": [
@@ -5533,14 +5533,6 @@
       "name": "Zimbra Collaboration Suite < 8.8.15 - Improper Encoding",
       "description": "An issue was discovered in the Calendar feature in Zimbra Collaboration Suite 8.8.x before 8.8.15 patch 30 (update 1), as exploited in the wild starting in December 2021. An attacker could place HTML containing executable JavaScript inside element attributes. This markup becomes unescaped, causing arbitrary markup to be injected into the document.\n",
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2022/CVE-2022-24682.yaml"
-    }
-  ],
-  "CVE-2022-24816": [
-    {
-      "source": "nuclei",
-      "name": "GeoServer <1.2.2 - Remote Code Execution",
-      "description": "Programs run on GeoServer before 1.2.2 which use jt-jiffle and allow Jiffle script to be provided via network request are susceptible to remote code execution. The Jiffle script is compiled into Java code via Janino, and executed. In particular, this affects downstream GeoServer 1.1.22.\n",
-      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2022/CVE-2022-24816.yaml"
     }
   ],
   "CVE-2022-24819": [

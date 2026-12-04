@@ -694,15 +694,15 @@
     },
     {
       "source": "exploitdb",
-      "name": "Netgear DGN1000 / DGN2200 - Authentication Bypass / Command Execution",
-      "description": "Netgear DGN1000 / DGN2200 - Authentication Bypass / Command Execution",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/cgi/webapps/25978.txt"
+      "name": "Netgear DGN1000 1.1.00.48 - 'Setup.cgi' Remote Code Execution (RCE) (Metasploit)",
+      "description": "Netgear DGN1000 1.1.00.48 - 'Setup.cgi' Remote Code Execution (RCE) (Metasploit)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/cgi/remote/43055.rb"
     },
     {
       "source": "exploitdb",
-      "name": "Netgear DGN1000 1.1.00.48 - 'Setup.cgi' Remote Code Execution (RCE) (Metasploit)",
-      "description": "Netgear DGN1000 1.1.00.48 - 'Setup.cgi' Remote Code Execution (RCE) (Metasploit)",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/hardware/remote/43055.rb"
+      "name": "Netgear DGN1000 / DGN2200 - Authentication Bypass / Command Execution",
+      "description": "Netgear DGN1000 / DGN2200 - Authentication Bypass / Command Execution",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/cgi/webapps/25978.txt"
     }
   ],
   "CVE-2024-22729": [
@@ -884,8 +884,8 @@
     },
     {
       "source": "exploitdb",
-      "name": "Palo Alto PAN-OS < 11.1.2-h3 - Command Injection and Arbitrary File Creation",
-      "description": "Palo Alto PAN-OS < 11.1.2-h3 - Command Injection and Arbitrary File Creation",
+      "name": "Palo Alto Networks PAN-OS < 11.1.2-h3 - 'SESSID' Command Injection / Arbitrary File Creation",
+      "description": "Palo Alto Networks PAN-OS < 11.1.2-h3 - 'SESSID' Command Injection / Arbitrary File Creation",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/linux_x86-64/remote/51996.py"
     },
     {
@@ -963,6 +963,12 @@
       "name": "Pyload RCE (CVE-2024-39205) with js2py sandbox escape (CVE-2024-28397)",
       "description": "CVE-2024-28397 is sandbox escape in js2py (<=0.74) which is a popular python package that can evaluate\n          javascript code inside a python interpreter. The vulnerability allows for an attacker to obtain a reference\n          to a python object in the js2py environment enabling them to escape the sandbox, bypass pyimport restrictions\n          and execute arbitrary commands on the host. At the time of writing no patch has been released, version 0.74\n          is the latest version of js2py which was released Nov 6, 2022.\n\n          CVE-2024-39205 is an remote code execution vulnerability in Pyload (<=0.5.0b3.dev85) which is an open-source\n          download manager designed to automate file downloads from various online sources. Pyload is vulnerable because\n          it exposes the vulnerable js2py functionality mentioned above on the /flash/addcrypted2 API endpoint.\n          This endpoint was designed to only accept connections from localhost but by manipulating the HOST header we\n          can bypass this restriction in order to access the API to achieve unauth RCE.",
       "file": "https://raw.githubusercontent.com/rapid7/metasploit-framework/refs/heads/master/modules/exploits/linux/http/pyload_js2py_cve_2024_39205.rb"
+    },
+    {
+      "source": "nuclei",
+      "name": "pyLoad <= 0.5.0b3.dev85 - Remote Code Execution",
+      "description": "pyLoad-ng through 0.5.0b3.dev85, when running on Python 3.11 or below, exposes the js2py-backed /flash/addcrypted2 API endpoint which is vulnerable to a js2py sandbox escape (CVE-2024-28397). Although the endpoint is designed for localhost only, the check can be bypassed by setting the Host header to 127.0.0.1:9666, allowing an unauthenticated remote attacker to execute arbitrary OS commands via the jk parameter.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2024/CVE-2024-39205.yaml"
     }
   ],
   "CVE-2024-28397": [
@@ -1254,7 +1260,7 @@
       "source": "exploitdb",
       "name": "GestioIP 3.5.7 - Remote Command Execution (RCE)",
       "description": "GestioIP 3.5.7 - Remote Command Execution (RCE)",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/remote/52204.py"
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/cgi/remote/52204.py"
     }
   ],
   "CVE-2024-24725": [
@@ -1462,8 +1468,8 @@
     },
     {
       "source": "exploitdb",
-      "name": "Really Simple Security 9.1.1.1 - Authentication Bypass",
-      "description": "Really Simple Security 9.1.1.1 - Authentication Bypass",
+      "name": "WordPress Plugin Really Simple Security 9.1.1.1 - Unauthenticated Authentication Bypass",
+      "description": "WordPress Plugin Really Simple Security 9.1.1.1 - Unauthenticated Authentication Bypass",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/52207.py"
     },
     {
@@ -1592,8 +1598,8 @@
     },
     {
       "source": "exploitdb",
-      "name": "CyberPanel 2.3.6 - Remote Code Execution (RCE)",
-      "description": "CyberPanel 2.3.6 - Remote Code Execution (RCE)",
+      "name": "CyberPanel 2.3.6 - 'statusfile' Unauthenticated Command Injection",
+      "description": "CyberPanel 2.3.6 - 'statusfile' Unauthenticated Command Injection",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/webapps/52172.py"
     },
     {
@@ -1811,6 +1817,14 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/cgi/remote/52201.txt"
     }
   ],
+  "CVE-2024-58277": [
+    {
+      "source": "exploitdb",
+      "name": "R Radio Network FM Transmitter 1.07 system.cgi - Credential Disclosure",
+      "description": "R Radio Network FM Transmitter 1.07 system.cgi - Credential Disclosure",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/cgi/remote/51855.txt"
+    }
+  ],
   "CVE-2024-38944": [
     {
       "source": "exploitdb",
@@ -1866,8 +1880,8 @@
   "CVE-2024-58338": [
     {
       "source": "exploitdb",
-      "name": "Ateme Anevia Flamingo XL 3.2.9 - Remote Root Jailbreak",
-      "description": "Ateme Anevia Flamingo XL 3.2.9 - Remote Root Jailbreak",
+      "name": "Ateme Anevia Flamingo XL 3.2.9 - 'traceroute' Authenticated Command Injection / Restricted Shell Escape",
+      "description": "Ateme Anevia Flamingo XL 3.2.9 - 'traceroute' Authenticated Command Injection / Restricted Shell Escape",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/hardware/remote/51516.txt"
     }
   ],
@@ -1917,14 +1931,6 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/hardware/remote/52122.txt"
     }
   ],
-  "CVE-2024-58277": [
-    {
-      "source": "exploitdb",
-      "name": "R Radio Network FM Transmitter 1.07 system.cgi - Credential Disclosure",
-      "description": "R Radio Network FM Transmitter 1.07 system.cgi - Credential Disclosure",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/hardware/remote/51855.txt"
-    }
-  ],
   "CVE-2024-58300": [
     {
       "source": "exploitdb",
@@ -1958,8 +1964,8 @@
   "CVE-2024-52302": [
     {
       "source": "exploitdb",
-      "name": "Spring Boot common-user-management 0.1 - Remote Code Execution (RCE)",
-      "description": "Spring Boot common-user-management 0.1 - Remote Code Execution (RCE)",
+      "name": "Spring Boot common-user-management 0.1 - 'profile-picture' Authenticated Arbitrary File Upload / Remote Code Execution (RCE)",
+      "description": "Spring Boot common-user-management 0.1 - 'profile-picture' Authenticated Arbitrary File Upload / Remote Code Execution (RCE)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/java/webapps/52206.py"
     }
   ],
@@ -1969,6 +1975,20 @@
       "name": "BMC Compuware iStrobe Web 20.13 - Unauthenticated Remote Code Execution (RCE)",
       "description": "BMC Compuware iStrobe Web 20.13 - Unauthenticated Remote Code Execution (RCE)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/jsp/webapps/51991.py"
+    }
+  ],
+  "CVE-2024-4879": [
+    {
+      "source": "exploitdb",
+      "name": "ServiceNow Multiple Versions - Input Validation & Template Injection",
+      "description": "ServiceNow Multiple Versions - Input Validation & Template Injection",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/jsp/webapps/52410.py"
+    },
+    {
+      "source": "nuclei",
+      "name": "ServiceNow UI Macros - Template Injection",
+      "description": "ServiceNow has addressed an input validation vulnerability that was identified in Vancouver and Washington DC Now Platform releases. This vulnerability could enable an unauthenticated user to remotely execute code within the context of the Now Platform.\u00a0ServiceNow applied an update to hosted instances, and ServiceNow released the update to our partners and self-hosted customers. Listed below are the patches and hot fixes that address the vulnerability. If you have not done so already, we recommend applying security patches relevant to your instance as soon as possible.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2024/CVE-2024-4879.yaml"
     }
   ],
   "CVE-2024-53586": [
@@ -2027,56 +2047,6 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/dos/52382.pl"
     }
   ],
-  "CVE-2024-6516": [
-    {
-      "source": "exploitdb",
-      "name": "ABB Cylon Aspect 3.08.02 (bbmdUpdate.php) - Remote Code Execution (RCE)",
-      "description": "ABB Cylon Aspect 3.08.02 (bbmdUpdate.php) - Remote Code Execution (RCE)",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/hardware/52217.txt"
-    },
-    {
-      "source": "exploitdb",
-      "name": "ABB Cylon Aspect 3.08.02 - 'licenseServerUpdate.php' Authenticated Stored Cross-Site Scripting (XSS)",
-      "description": "ABB Cylon Aspect 3.08.02 - 'licenseServerUpdate.php' Authenticated Stored Cross-Site Scripting (XSS)",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/hardware/52214.txt"
-    },
-    {
-      "source": "exploitdb",
-      "name": "ABB Cylon Aspect 3.08.02 - 'licenseUpload.php' Authenticated Stored Cross-Site Scripting (XSS)",
-      "description": "ABB Cylon Aspect 3.08.02 - 'licenseUpload.php' Authenticated Stored Cross-Site Scripting (XSS)",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/hardware/52215.txt"
-    }
-  ],
-  "CVE-2024-51550": [
-    {
-      "source": "exploitdb",
-      "name": "ABB Cylon Aspect 3.08.02 (bbmdUpdate.php) - Remote Code Execution (RCE)",
-      "description": "ABB Cylon Aspect 3.08.02 (bbmdUpdate.php) - Remote Code Execution (RCE)",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/hardware/52217.txt"
-    }
-  ],
-  "CVE-2024-48839": [
-    {
-      "source": "exploitdb",
-      "name": "ABB Cylon Aspect 3.08.02 (bbmdUpdate.php) - Remote Code Execution (RCE)",
-      "description": "ABB Cylon Aspect 3.08.02 (bbmdUpdate.php) - Remote Code Execution (RCE)",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/hardware/52217.txt"
-    },
-    {
-      "source": "exploitdb",
-      "name": "ABB Cylon Aspect 3.08.02 (uploadDb.php) - Remote Code Execution (RCE)",
-      "description": "ABB Cylon Aspect 3.08.02 (uploadDb.php) - Remote Code Execution (RCE)",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/hardware/52216.txt"
-    }
-  ],
-  "CVE-2024-51546": [
-    {
-      "source": "exploitdb",
-      "name": "ABB Cylon Aspect 3.08.02 - Cookie User Credential Disclosure",
-      "description": "ABB Cylon Aspect 3.08.02 - Cookie User Credential Disclosure",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/hardware/52224.txt"
-    }
-  ],
   "CVE-2024-48846": [
     {
       "source": "exploitdb",
@@ -2085,26 +2055,26 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/hardware/52231.html"
     }
   ],
+  "CVE-2024-48841": [
+    {
+      "source": "exploitdb",
+      "name": "ABB Cylon FLXeon 9.3.4 - 'newPassword' Authenticated Command Injection",
+      "description": "ABB Cylon FLXeon 9.3.4 - 'newPassword' Authenticated Command Injection",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/hardware/52186.txt"
+    },
+    {
+      "source": "exploitdb",
+      "name": "ABB Cylon FLXeon 9.3.4 - Authenticated Remote Code Execution (RCE)",
+      "description": "ABB Cylon FLXeon 9.3.4 - Authenticated Remote Code Execution (RCE)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/hardware/52188.txt"
+    }
+  ],
   "CVE-2024-48849": [
     {
       "source": "exploitdb",
       "name": "ABB Cylon FLXeon 9.3.4 - 'wsConnect.js' Unauthenticated WebSocket Command Spawning",
       "description": "ABB Cylon FLXeon 9.3.4 - 'wsConnect.js' Unauthenticated WebSocket Command Spawning",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/hardware/52184.sh"
-    }
-  ],
-  "CVE-2024-48841": [
-    {
-      "source": "exploitdb",
-      "name": "ABB Cylon FLXeon 9.3.4 - Authenticated Remote Code Execution (RCE)",
-      "description": "ABB Cylon FLXeon 9.3.4 - Authenticated Remote Code Execution (RCE)",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/hardware/52188.txt"
-    },
-    {
-      "source": "exploitdb",
-      "name": "ABB Cylon FLXeon 9.3.4 - Remote Code Execution (RCE)",
-      "description": "ABB Cylon FLXeon 9.3.4 - Remote Code Execution (RCE)",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/hardware/52186.txt"
     }
   ],
   "CVE-2024-48852": [
@@ -2166,7 +2136,7 @@
       "source": "exploitdb",
       "name": "Angular-Base64-Upload Library 0.1.21 - Unauthenticated Remote Code Execution (RCE)",
       "description": "Angular-Base64-Upload Library 0.1.21 - Unauthenticated Remote Code Execution (RCE)",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/webapps/52253.py"
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/52253.py"
     },
     {
       "source": "nuclei",
@@ -2288,17 +2258,9 @@
   "CVE-2024-50672": [
     {
       "source": "exploitdb",
-      "name": "Adapt Authoring Tool 0.11.3 - Remote Command Execution (RCE)",
-      "description": "Adapt Authoring Tool 0.11.3 - Remote Command Execution (RCE)",
+      "name": "Adapt Authoring Tool 0.11.3 - Authenticated NoSQL Injection / Remote Code Execution (RCE)",
+      "description": "Adapt Authoring Tool 0.11.3 - Authenticated NoSQL Injection / Remote Code Execution (RCE)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/webapps/52208.py"
-    }
-  ],
-  "CVE-2024-12955": [
-    {
-      "source": "exploitdb",
-      "name": "Blood Bank & Donor Management System 2.4 - Cross-Site Request Forgery (CSRF) Improper Input Validation",
-      "description": "Blood Bank & Donor Management System 2.4 - Cross-Site Request Forgery (CSRF) Improper Input Validation",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/webapps/52256.txt"
     }
   ],
   "CVE-2024-39123": [
@@ -2439,14 +2401,6 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/webapps/52097.txt"
     }
   ],
-  "CVE-2024-24401": [
-    {
-      "source": "exploitdb",
-      "name": "Nagios XI 2024R1.01 - SQL Injection (SQLi)",
-      "description": "Nagios XI 2024R1.01 - SQL Injection (SQLi)",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/webapps/51925.py"
-    }
-  ],
   "CVE-2024-26503": [
     {
       "source": "exploitdb",
@@ -2499,20 +2453,6 @@
       "name": "Pimcore customer-data-framework 4.2.0 - SQL Injection (SQLi)",
       "description": "Pimcore customer-data-framework 4.2.0 - SQL Injection (SQLi)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/webapps/52193.py"
-    }
-  ],
-  "CVE-2024-4879": [
-    {
-      "source": "exploitdb",
-      "name": "ServiceNow Multiple Versions - Input Validation & Template Injection",
-      "description": "ServiceNow Multiple Versions - Input Validation & Template Injection",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/webapps/52410.py"
-    },
-    {
-      "source": "nuclei",
-      "name": "ServiceNow UI Macros - Template Injection",
-      "description": "ServiceNow has addressed an input validation vulnerability that was identified in Vancouver and Washington DC Now Platform releases. This vulnerability could enable an unauthenticated user to remotely execute code within the context of the Now Platform.\u00a0ServiceNow applied an update to hosted instances, and ServiceNow released the update to our partners and self-hosted customers. Listed below are the patches and hot fixes that address the vulnerability. If you have not done so already, we recommend applying security patches relevant to your instance as soon as possible.\n",
-      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2024/CVE-2024-4879.yaml"
     }
   ],
   "CVE-2024-47605": [
@@ -2583,22 +2523,6 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/webapps/52130.py"
     }
   ],
-  "CVE-2024-0399": [
-    {
-      "source": "exploitdb",
-      "name": "WooCommerce Customers Manager 29.4 - Authenticated SQL Injection (SQLi)",
-      "description": "WooCommerce Customers Manager 29.4 - Authenticated SQL Injection (SQLi)",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/webapps/52248.md"
-    }
-  ],
-  "CVE-2024-11605": [
-    {
-      "source": "exploitdb",
-      "name": "WP Publications WordPress Plugin 1.2 - Stored Cross-Site Scripting (XSS)",
-      "description": "WP Publications WordPress Plugin 1.2 - Stored Cross-Site Scripting (XSS)",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/webapps/52368.md"
-    }
-  ],
   "CVE-2024-24409": [
     {
       "source": "exploitdb",
@@ -2631,6 +2555,48 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/hardware/52221.txt"
     }
   ],
+  "CVE-2024-6516": [
+    {
+      "source": "exploitdb",
+      "name": "ABB Cylon Aspect 3.08.02 (bbmdUpdate.php) - Remote Code Execution (RCE)",
+      "description": "ABB Cylon Aspect 3.08.02 (bbmdUpdate.php) - Remote Code Execution (RCE)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/hardware/52217.txt"
+    },
+    {
+      "source": "exploitdb",
+      "name": "ABB Cylon Aspect 3.08.02 - 'licenseServerUpdate.php' Authenticated Stored Cross-Site Scripting (XSS)",
+      "description": "ABB Cylon Aspect 3.08.02 - 'licenseServerUpdate.php' Authenticated Stored Cross-Site Scripting (XSS)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/hardware/52214.txt"
+    },
+    {
+      "source": "exploitdb",
+      "name": "ABB Cylon Aspect 3.08.02 - 'licenseUpload.php' Authenticated Stored Cross-Site Scripting (XSS)",
+      "description": "ABB Cylon Aspect 3.08.02 - 'licenseUpload.php' Authenticated Stored Cross-Site Scripting (XSS)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/hardware/52215.txt"
+    }
+  ],
+  "CVE-2024-51550": [
+    {
+      "source": "exploitdb",
+      "name": "ABB Cylon Aspect 3.08.02 (bbmdUpdate.php) - Remote Code Execution (RCE)",
+      "description": "ABB Cylon Aspect 3.08.02 (bbmdUpdate.php) - Remote Code Execution (RCE)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/hardware/52217.txt"
+    }
+  ],
+  "CVE-2024-48839": [
+    {
+      "source": "exploitdb",
+      "name": "ABB Cylon Aspect 3.08.02 (bbmdUpdate.php) - Remote Code Execution (RCE)",
+      "description": "ABB Cylon Aspect 3.08.02 (bbmdUpdate.php) - Remote Code Execution (RCE)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/hardware/52217.txt"
+    },
+    {
+      "source": "exploitdb",
+      "name": "ABB Cylon Aspect 3.08.02 (uploadDb.php) - Remote Code Execution (RCE)",
+      "description": "ABB Cylon Aspect 3.08.02 (uploadDb.php) - Remote Code Execution (RCE)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/hardware/52216.txt"
+    }
+  ],
   "CVE-2024-48844": [
     {
       "source": "exploitdb",
@@ -2647,6 +2613,14 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/hardware/52182.txt"
     }
   ],
+  "CVE-2024-51546": [
+    {
+      "source": "exploitdb",
+      "name": "ABB Cylon Aspect 3.08.02 - Cookie User Credential Disclosure",
+      "description": "ABB Cylon Aspect 3.08.02 - Cookie User Credential Disclosure",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/hardware/52224.txt"
+    }
+  ],
   "CVE-2024-48840": [
     {
       "source": "exploitdb",
@@ -2658,8 +2632,8 @@
   "CVE-2024-58276": [
     {
       "source": "exploitdb",
-      "name": "Enrollment System 1.0 - SQL Injection (SQLi)",
-      "description": "Enrollment System 1.0 - SQL Injection (SQLi)",
+      "name": "Enrollment System 1.0 - 'keyword' SQL Injection (SQLi)",
+      "description": "Enrollment System 1.0 - 'keyword' SQL Injection (SQLi)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/remote/51845.py"
     }
   ],
@@ -2743,6 +2717,22 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/51870.py"
     }
   ],
+  "CVE-2024-41947": [
+    {
+      "source": "exploitdb",
+      "name": "Alkacon OpenCms 17.0 - 'author' Authenticated Stored Cross-Site Scripting (XSS)",
+      "description": "Alkacon OpenCms 17.0 - 'author' Authenticated Stored Cross-Site Scripting (XSS)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/52209.txt"
+    }
+  ],
+  "CVE-2024-58310": [
+    {
+      "source": "exploitdb",
+      "name": "APC UPS Network Management Card 4 - Directory Traversal",
+      "description": "APC UPS Network Management Card 4 - Directory Traversal",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/51897.txt"
+    }
+  ],
   "CVE-2024-58279": [
     {
       "source": "exploitdb",
@@ -2773,6 +2763,14 @@
       "name": "BigAnt Office Messenger 5.6.06 - 'dev_code' Authenticated SQL Injection (SQLi) / Remote Code Execution (RCE)",
       "description": "BigAnt Office Messenger 5.6.06 - 'dev_code' Authenticated SQL Injection (SQLi) / Remote Code Execution (RCE)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/52412.py"
+    }
+  ],
+  "CVE-2024-12955": [
+    {
+      "source": "exploitdb",
+      "name": "Blood Bank & Donor Management System 2.4 - Cross-Site Request Forgery (CSRF) Improper Input Validation",
+      "description": "Blood Bank & Donor Management System 2.4 - Cross-Site Request Forgery (CSRF) Improper Input Validation",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/52256.txt"
     }
   ],
   "CVE-2024-36840": [
@@ -2818,16 +2816,16 @@
   "CVE-2024-0264": [
     {
       "source": "exploitdb",
-      "name": "Clinic Queuing System 1.0 - Remote Code Execution (RCE)",
-      "description": "Clinic Queuing System 1.0 - Remote Code Execution (RCE)",
+      "name": "Clinic Queuing System 1.0 - Missing Authentication / 'page' Local File Inclusion (LFI) / Remote Code Execution (RCE)",
+      "description": "Clinic Queuing System 1.0 - Missing Authentication / 'page' Local File Inclusion (LFI) / Remote Code Execution (RCE)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/52008.py"
     }
   ],
   "CVE-2024-0265": [
     {
       "source": "exploitdb",
-      "name": "Clinic Queuing System 1.0 - Remote Code Execution (RCE)",
-      "description": "Clinic Queuing System 1.0 - Remote Code Execution (RCE)",
+      "name": "Clinic Queuing System 1.0 - Missing Authentication / 'page' Local File Inclusion (LFI) / Remote Code Execution (RCE)",
+      "description": "Clinic Queuing System 1.0 - Missing Authentication / 'page' Local File Inclusion (LFI) / Remote Code Execution (RCE)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/52008.py"
     }
   ],
@@ -2992,8 +2990,8 @@
   "CVE-2024-31777": [
     {
       "source": "exploitdb",
-      "name": "GUnet OpenEclass E-learning platform 3.15 - 'certbadge.php' Unrestricted File Upload",
-      "description": "GUnet OpenEclass E-learning platform 3.15 - 'certbadge.php' Unrestricted File Upload",
+      "name": "GUnet OpenEclass E-learning platform 3.15 - 'certbadge.php' Authenticated Arbitrary File Upload / Remote Code Execution (RCE)",
+      "description": "GUnet OpenEclass E-learning platform 3.15 - 'certbadge.php' Authenticated Arbitrary File Upload / Remote Code Execution (RCE)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/51975.py"
     }
   ],
@@ -3065,6 +3063,14 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/52096.txt"
     }
   ],
+  "CVE-2024-24401": [
+    {
+      "source": "exploitdb",
+      "name": "Nagios XI 2024R1.01 - SQL Injection (SQLi)",
+      "description": "Nagios XI 2024R1.01 - SQL Injection (SQLi)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/51925.py"
+    }
+  ],
   "CVE-2024-10758": [
     {
       "source": "exploitdb",
@@ -3103,14 +3109,6 @@
       "name": "OpenCart Core 4.0.2.3 - 'search' SQL Injection (SQLi)",
       "description": "OpenCart Core 4.0.2.3 - 'search' SQL Injection (SQLi)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/51940.txt"
-    }
-  ],
-  "CVE-2024-41947": [
-    {
-      "source": "exploitdb",
-      "name": "OpenCMS 17.0 - Stored Cross-Site Scripting (XSS)",
-      "description": "OpenCMS 17.0 - Stored Cross-Site Scripting (XSS)",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/52209.txt"
     }
   ],
   "CVE-2024-58308": [
@@ -3277,14 +3275,6 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/52161.go"
     }
   ],
-  "CVE-2024-58310": [
-    {
-      "source": "exploitdb",
-      "name": "UPS Network Management Card 4 - Path Traversal",
-      "description": "UPS Network Management Card 4 - Path Traversal",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/51897.txt"
-    }
-  ],
   "CVE-2024-58283": [
     {
       "source": "exploitdb",
@@ -3299,6 +3289,14 @@
       "name": "Winter CMS 1.2.3 - Authenticated Server-Side Template Injection (SSTI)",
       "description": "Winter CMS 1.2.3 - Authenticated Server-Side Template Injection (SSTI)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/51893.txt"
+    }
+  ],
+  "CVE-2024-0399": [
+    {
+      "source": "exploitdb",
+      "name": "WooCommerce Customers Manager 29.4 - Authenticated SQL Injection (SQLi)",
+      "description": "WooCommerce Customers Manager 29.4 - Authenticated SQL Injection (SQLi)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/52248.md"
     }
   ],
   "CVE-2024-58348": [
@@ -3339,6 +3337,14 @@
       "name": "Workout Journal App 1.0 - 'first_name'/'last_name' Stored Cross-Site Scripting (XSS)",
       "description": "Workout Journal App 1.0 - 'first_name'/'last_name' Stored Cross-Site Scripting (XSS)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/51928.txt"
+    }
+  ],
+  "CVE-2024-11605": [
+    {
+      "source": "exploitdb",
+      "name": "WP Publications WordPress Plugin 1.2 - Stored Cross-Site Scripting (XSS)",
+      "description": "WP Publications WordPress Plugin 1.2 - Stored Cross-Site Scripting (XSS)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/52368.md"
     }
   ],
   "CVE-2024-48120": [
@@ -3426,8 +3432,8 @@
   "CVE-2024-31621": [
     {
       "source": "exploitdb",
-      "name": "Flowise 1.6.5 - Authentication Bypass",
-      "description": "Flowise 1.6.5 - Authentication Bypass",
+      "name": "FlowiseAI Flowise 1.6.5 - Authentication Bypass",
+      "description": "FlowiseAI Flowise 1.6.5 - Authentication Bypass",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/typescript/webapps/52001.txt"
     },
     {
@@ -4547,6 +4553,14 @@
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2024/CVE-2024-2053.yaml"
     }
   ],
+  "CVE-2024-2087": [
+    {
+      "source": "nuclei",
+      "name": "Brizy Page Builder <= 2.4.43 - Unauthenticated Stored Cross-Site Scripting",
+      "description": "The Brizy \u2013 Page Builder plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the form name values in all versions up to, and including, 2.4.43 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2024/CVE-2024-2087.yaml"
+    }
+  ],
   "CVE-2024-21136": [
     {
       "source": "nuclei",
@@ -5137,6 +5151,14 @@
       "name": "Sunshine Photo Cart <= 3.1.1 - Reflected Cross-Site Scripting",
       "description": "WP Sunshine Sunshine Photo Cart versions up to 3.1.1 contain a cross-site scripting caused by improper neutralization of input during web page generation, letting attackers execute malicious scripts in users' browsers, exploit requires attacker to craft malicious input.\n",
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2024/CVE-2024-30194.yaml"
+    }
+  ],
+  "CVE-2024-30265": [
+    {
+      "source": "nuclei",
+      "name": "Collabora Online - File Inclusion",
+      "description": "Collabora Online based on LibreOffice technology contains a local file inclusion caused by the Voila dashboard allowing access to any readable filesystem file, letting network attackers download arbitrary files, exploit requires network access and depends on deployment configuration.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2024/CVE-2024-30265.yaml"
     }
   ],
   "CVE-2024-3032": [
@@ -6449,6 +6471,14 @@
       "name": "Cobbler 'XML-RPC' - Authentication Bypass",
       "description": "Cobbler, a Linux installation server that allows for rapid setup of network installation environments, has an improper authentication vulnerability starting in version 3.0.0 and prior to versions 3.2.3 and 3.3.7. `utils.get_shared_secret()` always returns `-1`, which allows anyone to connect to cobbler XML-RPC as user `''` password `-1` and make any changes. This gives anyone with network access to a cobbler server full control of the server. Versions 3.2.3 and 3.3.7 fix the issue.\n",
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2024/CVE-2024-47533.yaml"
+    }
+  ],
+  "CVE-2024-47769": [
+    {
+      "source": "nuclei",
+      "name": "IDURAR ERP CRM < 2.1.0 - Path Traversal",
+      "description": "IDURAR ERP CRM is vulnerable to an unauthenticated path traversal in corePublicRouter.js. The subPath route parameter of the /public/:subPath/:directory/:file endpoint is concatenated into the sendFile root path without normalisation, allowing an attacker to supply URL-encoded ../ sequences and read arbitrary files outside the public directory.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2024/CVE-2024-47769.yaml"
     }
   ],
   "CVE-2024-48248": [

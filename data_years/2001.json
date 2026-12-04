@@ -74,20 +74,20 @@
     },
     {
       "source": "exploitdb",
-      "name": "HP OpenView OmniBack II - Command Execution (Metasploit)",
-      "description": "HP OpenView OmniBack II - Command Execution (Metasploit)",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/remote/16291.rb"
-    },
-    {
-      "source": "exploitdb",
-      "name": "HP OpenView OmniBack II - Generic Remote Command Execution",
-      "description": "HP OpenView OmniBack II - Generic Remote Command Execution",
+      "name": "HP OpenView OmniBack II - Directory Traversal / Remote Command Execution",
+      "description": "HP OpenView OmniBack II - Directory Traversal / Remote Command Execution",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/remote/1114.c"
     },
     {
       "source": "exploitdb",
-      "name": "HP OpenView OmniBack II A.03.50 - Command Execution (Metasploit)",
-      "description": "HP OpenView OmniBack II A.03.50 - Command Execution (Metasploit)",
+      "name": "HP OpenView OmniBack II - Directory Traversal / Remote Command Execution (Metasploit)",
+      "description": "HP OpenView OmniBack II - Directory Traversal / Remote Command Execution (Metasploit)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/remote/16291.rb"
+    },
+    {
+      "source": "exploitdb",
+      "name": "HP OpenView OmniBack II A.03.50 - Directory Traversal / Remote Command Execution (Metasploit)",
+      "description": "HP OpenView OmniBack II A.03.50 - Directory Traversal / Remote Command Execution (Metasploit)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/remote/9942.rb"
     }
   ],
@@ -144,12 +144,6 @@
     },
     {
       "source": "exploitdb",
-      "name": "Solaris 2.x/7.0/8 - Derived 'login' Remote Buffer Overflow",
-      "description": "Solaris 2.x/7.0/8 - Derived 'login' Remote Buffer Overflow",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/solaris/remote/21179.pl"
-    },
-    {
-      "source": "exploitdb",
       "name": "Solaris TelnetD - 'TTYPROMPT' Remote Buffer Overflow (1) (Metasploit)",
       "description": "Solaris TelnetD - 'TTYPROMPT' Remote Buffer Overflow (1) (Metasploit)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/solaris/remote/9917.rb"
@@ -171,6 +165,12 @@
       "name": "Sun Solaris 2.6/7/8 - 'TTYPROMPT in.telnet' Remote Authentication Bypass",
       "description": "Sun Solaris 2.6/7/8 - 'TTYPROMPT in.telnet' Remote Authentication Bypass",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/solaris/remote/57.txt"
+    },
+    {
+      "source": "exploitdb",
+      "name": "Sun Solaris 2.x/7.0/8 - 'login' Unauthenticated Remote Buffer Overflow",
+      "description": "Sun Solaris 2.x/7.0/8 - 'login' Unauthenticated Remote Buffer Overflow",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/solaris/remote/21179.pl"
     },
     {
       "source": "exploitdb",
@@ -270,14 +270,14 @@
     },
     {
       "source": "exploitdb",
-      "name": "Microsoft Windows Server 2000 SP1/SP2 - isapi .printer Extension Overflow (1)",
-      "description": "Microsoft Windows Server 2000 SP1/SP2 - isapi .printer Extension Overflow (1)",
+      "name": "Microsoft Windows Server 2000 SP1/SP2 - ISAPI '.printer' Extension Buffer Overflow (1)",
+      "description": "Microsoft Windows Server 2000 SP1/SP2 - ISAPI '.printer' Extension Buffer Overflow (1)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/remote/266.c"
     },
     {
       "source": "exploitdb",
-      "name": "Microsoft Windows Server 2000 SP1/SP2 - isapi .printer Extension Overflow (2)",
-      "description": "Microsoft Windows Server 2000 SP1/SP2 - isapi .printer Extension Overflow (2)",
+      "name": "Microsoft Windows Server 2000 SP1/SP2 - ISAPI '.printer' Extension Buffer Overflow (2)",
+      "description": "Microsoft Windows Server 2000 SP1/SP2 - ISAPI '.printer' Extension Buffer Overflow (2)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/remote/268.c"
     }
   ],
@@ -352,8 +352,8 @@
     },
     {
       "source": "exploitdb",
-      "name": "Microsoft Index Server 2.0 / Indexing Service (Windows 2000) - ISAPI Extension Buffer Overflow (PoC)",
-      "description": "Microsoft Index Server 2.0 / Indexing Service (Windows 2000) - ISAPI Extension Buffer Overflow (PoC)",
+      "name": "Microsoft Index Server 2.0 / Indexing Service (Windows 2000) - 'idq.dll' ISAPI Extension Buffer Overflow (PoC)",
+      "description": "Microsoft Index Server 2.0 / Indexing Service (Windows 2000) - 'idq.dll' ISAPI Extension Buffer Overflow (PoC)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/dos/20930.c"
     },
     {
@@ -459,6 +459,14 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/aix/local/20965.sh"
     }
   ],
+  "CVE-2001-0986": [
+    {
+      "source": "exploitdb",
+      "name": "Microsoft Index Server 2.0 - File Information / Full Path Disclosure",
+      "description": "Microsoft Index Server 2.0 - File Information / Full Path Disclosure",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/asp/remote/21113.txt"
+    }
+  ],
   "CVE-2001-0760": [
     {
       "source": "exploitdb",
@@ -557,6 +565,14 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/cgi/remote/21194.txt"
     }
   ],
+  "CVE-2001-0463": [
+    {
+      "source": "exploitdb",
+      "name": "Acme Software PerlCal 2.x - 'cal_make.pl' Directory Traversal",
+      "description": "Acme Software PerlCal 2.x - 'cal_make.pl' Directory Traversal",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/cgi/remote/20808.txt"
+    }
+  ],
   "CVE-2001-1290": [
     {
       "source": "exploitdb",
@@ -576,9 +592,17 @@
   "CVE-2001-0593": [
     {
       "source": "exploitdb",
-      "name": "anaconda clipper 3.3 - Directory Traversal",
-      "description": "anaconda clipper 3.3 - Directory Traversal",
+      "name": "Anaconda! Partners Clipper 3.3 - 'template' Directory Traversal",
+      "description": "Anaconda! Partners Clipper 3.3 - 'template' Directory Traversal",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/cgi/remote/20714.txt"
+    }
+  ],
+  "CVE-2001-1188": [
+    {
+      "source": "exploitdb",
+      "name": "Brian Dorricott MAILTO 1.0.7-9 - Unauthorized Mail Server Use",
+      "description": "Brian Dorricott MAILTO 1.0.7-9 - Unauthorized Mail Server Use",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/cgi/remote/21178.html"
     }
   ],
   "CVE-2001-0099": [
@@ -648,8 +672,8 @@
   "CVE-2001-0464": [
     {
       "source": "exploitdb",
-      "name": "CrossWind CyberScheduler 2.1 - websyncd Remote Buffer Overflow",
-      "description": "CrossWind CyberScheduler 2.1 - websyncd Remote Buffer Overflow",
+      "name": "CrossWind CyberScheduler 2.1 - 'websyncd' Unauthenticated Remote Buffer Overflow",
+      "description": "CrossWind CyberScheduler 2.1 - 'websyncd' Unauthenticated Remote Buffer Overflow",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/cgi/remote/20780.c"
     }
   ],
@@ -695,6 +719,14 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/cgi/remote/20833.txt"
     }
   ],
+  "CVE-2001-0021": [
+    {
+      "source": "exploitdb",
+      "name": "Endymion MailMan 3.0.x - Arbitrary Command Execution",
+      "description": "Endymion MailMan 3.0.x - Arbitrary Command Execution",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/cgi/remote/20469.txt"
+    }
+  ],
   "CVE-2001-0123": [
     {
       "source": "exploitdb",
@@ -706,8 +738,8 @@
   "CVE-2001-0461": [
     {
       "source": "exploitdb",
-      "name": "Free Online Dictionary of Computing 1.0 - Remote File Viewing",
-      "description": "Free Online Dictionary of Computing 1.0 - Remote File Viewing",
+      "name": "Free Online Dictionary of Computing 1.0 - 'template.cgi' Arbitrary File Read / Remote Command Execution",
+      "description": "Free Online Dictionary of Computing 1.0 - 'template.cgi' Arbitrary File Read / Remote Command Execution",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/cgi/remote/20686.txt"
     }
   ],
@@ -727,12 +759,28 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/cgi/remote/20609.txt"
     }
   ],
+  "CVE-2001-0212": [
+    {
+      "source": "exploitdb",
+      "name": "his software auktion 1.62 - Directory Traversal",
+      "description": "his software auktion 1.62 - Directory Traversal",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/cgi/remote/20628.txt"
+    }
+  ],
   "CVE-2001-0839": [
     {
       "source": "exploitdb",
       "name": "iBill Management Script - Weak Hard-coded Credentials",
       "description": "iBill Management Script - Weak Hard-coded Credentials",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/cgi/remote/21129.java"
+    }
+  ],
+  "CVE-2001-0319": [
+    {
+      "source": "exploitdb",
+      "name": "IBM Net.Commerce 2.0/3.x/4.x - orderdspc.d2w order_rn Option SQL Injection (SQLi)",
+      "description": "IBM Net.Commerce 2.0/3.x/4.x - orderdspc.d2w order_rn Option SQL Injection (SQLi)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/cgi/remote/20618.txt"
     }
   ],
   "CVE-2001-0360": [
@@ -749,6 +797,14 @@
       "name": "Interactive story 1.3 - Directory Traversal",
       "description": "Interactive story 1.3 - Directory Traversal",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/cgi/remote/21008.txt"
+    }
+  ],
+  "CVE-2001-0253": [
+    {
+      "source": "exploitdb",
+      "name": "iweb hyperseek 2000 - Directory Traversal",
+      "description": "iweb hyperseek 2000 - Directory Traversal",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/cgi/remote/20601.txt"
     }
   ],
   "CVE-2001-0025": [
@@ -802,8 +858,8 @@
   "CVE-2001-0466": [
     {
       "source": "exploitdb",
-      "name": "Microburst uStorekeeper 1.x - Arbitrary Commands",
-      "description": "Microburst uStorekeeper 1.x - Arbitrary Commands",
+      "name": "Microburst uStorekeeper 1.x - 'file' Directory Traversal / Command Injection",
+      "description": "Microburst uStorekeeper 1.x - 'file' Directory Traversal / Command Injection",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/cgi/remote/20725.txt"
     }
   ],
@@ -826,16 +882,16 @@
   "CVE-2001-0329": [
     {
       "source": "exploitdb",
-      "name": "Mozilla Bugzilla 2.4/2.6/2.8/2.10 - Arbitrary Command Execution",
-      "description": "Mozilla Bugzilla 2.4/2.6/2.8/2.10 - Arbitrary Command Execution",
+      "name": "Mozilla Bugzilla 2.4/2.6/2.8/2.10 - 'who' Authenticated Command Injection",
+      "description": "Mozilla Bugzilla 2.4/2.6/2.8/2.10 - 'who' Authenticated Command Injection",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/cgi/remote/19909.pl"
     }
   ],
   "CVE-2001-0418": [
     {
       "source": "exploitdb",
-      "name": "NCM Content Management System - content.pl Input Validation",
-      "description": "NCM Content Management System - content.pl Input Validation",
+      "name": "NCM Content Management System - 'content.pl' SQL Injection (SQLi) / Information Disclosure",
+      "description": "NCM Content Management System - 'content.pl' SQL Injection (SQLi) / Information Disclosure",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/cgi/remote/20752.txt"
     }
   ],
@@ -845,6 +901,22 @@
       "name": "nph-maillist 3.0/3.5 - 'emailaddress' Command Injection",
       "description": "nph-maillist 3.0/3.5 - 'emailaddress' Command Injection",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/cgi/remote/20744.pl"
+    }
+  ],
+  "CVE-2001-0114": [
+    {
+      "source": "exploitdb",
+      "name": "Omnicron OmniHTTPd 2.0.7 - File Corruption / Command Execution",
+      "description": "Omnicron OmniHTTPd 2.0.7 - File Corruption / Command Execution",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/cgi/remote/20557.pl"
+    }
+  ],
+  "CVE-2001-0113": [
+    {
+      "source": "exploitdb",
+      "name": "Omnicron OmniHTTPd 2.0.7 - File Corruption / Command Execution",
+      "description": "Omnicron OmniHTTPd 2.0.7 - File Corruption / Command Execution",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/cgi/remote/20557.pl"
     }
   ],
   "CVE-2001-0216": [
@@ -863,14 +935,6 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/cgi/remote/20631.txt"
     }
   ],
-  "CVE-2001-0463": [
-    {
-      "source": "exploitdb",
-      "name": "PerlCal 2.x - Directory Traversal",
-      "description": "PerlCal 2.x - Directory Traversal",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/cgi/remote/20808.txt"
-    }
-  ],
   "CVE-2001-1138": [
     {
       "source": "exploitdb",
@@ -887,12 +951,28 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/cgi/remote/20606.pl"
     }
   ],
+  "CVE-2001-0211": [
+    {
+      "source": "exploitdb",
+      "name": "SilverPlatter WebSPIRS 3.3.1 - File Disclosure",
+      "description": "SilverPlatter WebSPIRS 3.3.1 - File Disclosure",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/cgi/remote/20625.txt"
+    }
+  ],
   "CVE-2001-1115": [
     {
       "source": "exploitdb",
       "name": "SIX-webboard 2.01 - 'content' Directory Traversal",
       "description": "SIX-webboard 2.01 - 'content' Directory Traversal",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/cgi/remote/21068.txt"
+    }
+  ],
+  "CVE-2001-1130": [
+    {
+      "source": "exploitdb",
+      "name": "SuSE 6.3/6.4/7.0 sdb - Arbitrary Command Execution",
+      "description": "SuSE 6.3/6.4/7.0 sdb - Arbitrary Command Execution",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/cgi/remote/21075.txt"
     }
   ],
   "CVE-2001-0476": [
@@ -927,6 +1007,22 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/cgi/remote/20523.pl"
     }
   ],
+  "CVE-2001-0305": [
+    {
+      "source": "exploitdb",
+      "name": "thinking arts es.one 1.0 - Directory Traversal",
+      "description": "thinking arts es.one 1.0 - Directory Traversal",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/cgi/remote/20636.txt"
+    }
+  ],
+  "CVE-2001-0791": [
+    {
+      "source": "exploitdb",
+      "name": "Trend Micro Interscan VirusWall for Windows NT 3.4/3.5/3.51 - Remote Reconfiguration",
+      "description": "Trend Micro Interscan VirusWall for Windows NT 3.4/3.5/3.51 - Remote Reconfiguration",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/cgi/remote/20893.txt"
+    }
+  ],
   "CVE-2001-0214": [
     {
       "source": "exploitdb",
@@ -938,8 +1034,8 @@
   "CVE-2001-1196": [
     {
       "source": "exploitdb",
-      "name": "Webmin 0.91 - Directory Traversal",
-      "description": "Webmin 0.91 - Directory Traversal",
+      "name": "Webmin 0.91 - 'edit_action.cgi' Directory Traversal",
+      "description": "Webmin 0.91 - 'edit_action.cgi' Directory Traversal",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/cgi/remote/21183.txt"
     }
   ],
@@ -1188,8 +1284,8 @@
   "CVE-2001-0979": [
     {
       "source": "exploitdb",
-      "name": "HP-UX 11.0 - SWVerify Buffer Overflow",
-      "description": "HP-UX 11.0 - SWVerify Buffer Overflow",
+      "name": "HP HP-UX 11.0 - 'swverify' Local Buffer Overflow",
+      "description": "HP HP-UX 11.0 - 'swverify' Local Buffer Overflow",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/hp-ux/local/21098.c"
     },
     {
@@ -1216,16 +1312,16 @@
   "CVE-2001-0823": [
     {
       "source": "exploitdb",
-      "name": "SGI Performance Co-Pilot 2.1.x/2.2 - pmpost Symbolic Link",
-      "description": "SGI Performance Co-Pilot 2.1.x/2.2 - pmpost Symbolic Link",
+      "name": "SGI Performance Co-Pilot 2.1.x/2.2 - 'pmpost' Symbolic Link Following / Local Privilege Escalation (LPE)",
+      "description": "SGI Performance Co-Pilot 2.1.x/2.2 - 'pmpost' Symbolic Link Following / Local Privilege Escalation (LPE)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/irix/local/20937.c"
     }
   ],
   "CVE-2001-0555": [
     {
       "source": "exploitdb",
-      "name": "SiteWare 2.5/3.0/3.1 Editor Desktop - Directory Traversal",
-      "description": "SiteWare 2.5/3.0/3.1 Editor Desktop - Directory Traversal",
+      "name": "Screaming Media SiteWare 2.5/3.0/3.1 Editor Desktop - 'template' Directory Traversal",
+      "description": "Screaming Media SiteWare 2.5/3.0/3.1 Editor Desktop - 'template' Directory Traversal",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/java/webapps/20925.txt"
     }
   ],
@@ -1246,8 +1342,8 @@
     },
     {
       "source": "exploitdb",
-      "name": "eXtremail 1.5.x (Linux) - Remote Format Strings",
-      "description": "eXtremail 1.5.x (Linux) - Remote Format Strings",
+      "name": "eXtremail 1.5.x (Linux) - 'fLog()' Remote Format String",
+      "description": "eXtremail 1.5.x (Linux) - 'fLog()' Remote Format String",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/linux/remote/49.c"
     },
     {
@@ -1334,23 +1430,15 @@
   "CVE-2001-1346": [
     {
       "source": "exploitdb",
-      "name": "ARCservIT 6.61/6.63 Client - asagent.tmp Arbitrary File Overwrite",
-      "description": "ARCservIT 6.61/6.63 Client - asagent.tmp Arbitrary File Overwrite",
+      "name": "Computer Associates ARCservIT 6.61/6.63 Client - 'asagent.tmp' Arbitrary File Overwrite",
+      "description": "Computer Associates ARCservIT 6.61/6.63 Client - 'asagent.tmp' Arbitrary File Overwrite",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/linux/local/20867.txt"
     },
     {
       "source": "exploitdb",
-      "name": "ARCservIT 6.61/6.63 Client - inetd.tmp Arbitrary File Overwrite",
-      "description": "ARCservIT 6.61/6.63 Client - inetd.tmp Arbitrary File Overwrite",
+      "name": "Computer Associates ARCservIT 6.61/6.63 Client - 'inetd.tmp' Arbitrary File Overwrite",
+      "description": "Computer Associates ARCservIT 6.61/6.63 Client - 'inetd.tmp' Arbitrary File Overwrite",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/linux/local/20868.txt"
-    }
-  ],
-  "CVE-2001-0759": [
-    {
-      "source": "exploitdb",
-      "name": "BestCrypt 0.6/0.7/0.8 - BCTool UMount Buffer Overflow",
-      "description": "BestCrypt 0.6/0.7/0.8 - BCTool UMount Buffer Overflow",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/linux/local/20927.c"
     }
   ],
   "CVE-2001-0111": [
@@ -1442,14 +1530,14 @@
   "CVE-2001-1442": [
     {
       "source": "exploitdb",
-      "name": "ISC INN 2.x - Command-Line Buffer Overflow (1)",
-      "description": "ISC INN 2.x - Command-Line Buffer Overflow (1)",
+      "name": "ISC INN (InterNetNews) 2.x - 'innfeed' Command-Line Buffer Overflow (1)",
+      "description": "ISC INN (InterNetNews) 2.x - 'innfeed' Command-Line Buffer Overflow (1)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/linux/local/20777.c"
     },
     {
       "source": "exploitdb",
-      "name": "ISC INN 2.x - Command-Line Buffer Overflow (2)",
-      "description": "ISC INN 2.x - Command-Line Buffer Overflow (2)",
+      "name": "ISC INN (InterNetNews) 2.x - 'innfeed' Command-Line Buffer Overflow (2)",
+      "description": "ISC INN (InterNetNews) 2.x - 'innfeed' Command-Line Buffer Overflow (2)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/linux/local/20778.sh"
     }
   ],
@@ -1467,6 +1555,14 @@
       "name": "jaZip 0.32-2 - 'DISPLAY' Local Buffer Overflow",
       "description": "jaZip 0.32-2 - 'DISPLAY' Local Buffer Overflow",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/linux/local/257.pl"
+    }
+  ],
+  "CVE-2001-0759": [
+    {
+      "source": "exploitdb",
+      "name": "Jetico BestCrypt 0.6/0.7/0.8 - 'bctool umount' Buffer Overflow",
+      "description": "Jetico BestCrypt 0.6/0.7/0.8 - 'bctool umount' Buffer Overflow",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/linux/local/20927.c"
     }
   ],
   "CVE-2001-0317": [
@@ -1534,48 +1630,48 @@
   "CVE-2001-0406": [
     {
       "source": "exploitdb",
-      "name": "Samba 2.0.x - Insecure TMP File Symbolic Link",
-      "description": "Samba 2.0.x - Insecure TMP File Symbolic Link",
+      "name": "Samba 2.0.x - Insecure Temporary File Symbolic Link / Local Privilege Escalation (LPE)",
+      "description": "Samba 2.0.x - Insecure Temporary File Symbolic Link / Local Privilege Escalation (LPE)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/linux/local/20776.c"
     }
   ],
   "CVE-2001-0623": [
     {
       "source": "exploitdb",
-      "name": "Sendfile 1.x/2.1 - Forced Privilege Lowering Failure",
-      "description": "Sendfile 1.x/2.1 - Forced Privilege Lowering Failure",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/linux/local/20798.sh"
+      "name": "Sendfile 1.x/2.1 - 'forward' Forced Privilege Lowering Failure / Local Privilege Escalation (LPE)",
+      "description": "Sendfile 1.x/2.1 - 'forward' Forced Privilege Lowering Failure / Local Privilege Escalation (LPE)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/linux/local/20795.sh"
     },
     {
       "source": "exploitdb",
-      "name": "Sendfile 1.x/2.1 - Local Privileged Arbitrary Command Execution",
-      "description": "Sendfile 1.x/2.1 - Local Privileged Arbitrary Command Execution",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/linux/local/20795.sh"
+      "name": "Sendfile 1.x/2.1 - 'notification' Serialization Error / Local Privilege Escalation (LPE)",
+      "description": "Sendfile 1.x/2.1 - 'notification' Serialization Error / Local Privilege Escalation (LPE)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/linux/local/20798.sh"
     }
   ],
   "CVE-2001-0653": [
     {
       "source": "exploitdb",
-      "name": "Sendmail 8.11/8.12 Debugger - Arbitrary Code Execution (1)",
-      "description": "Sendmail 8.11/8.12 Debugger - Arbitrary Code Execution (1)",
+      "name": "Sendmail 8.11/8.12 Debugger - 'tTflag()' Signed Integer Overflow / Local Privilege Escalation (LPE) (1)",
+      "description": "Sendmail 8.11/8.12 Debugger - 'tTflag()' Signed Integer Overflow / Local Privilege Escalation (LPE) (1)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/linux/local/21060.c"
     },
     {
       "source": "exploitdb",
-      "name": "Sendmail 8.11/8.12 Debugger - Arbitrary Code Execution (2)",
-      "description": "Sendmail 8.11/8.12 Debugger - Arbitrary Code Execution (2)",
+      "name": "Sendmail 8.11/8.12 Debugger - 'tTflag()' Signed Integer Overflow / Local Privilege Escalation (LPE) (2)",
+      "description": "Sendmail 8.11/8.12 Debugger - 'tTflag()' Signed Integer Overflow / Local Privilege Escalation (LPE) (2)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/linux/local/21061.c"
     },
     {
       "source": "exploitdb",
-      "name": "Sendmail 8.11/8.12 Debugger - Arbitrary Code Execution (3)",
-      "description": "Sendmail 8.11/8.12 Debugger - Arbitrary Code Execution (3)",
+      "name": "Sendmail 8.11/8.12 Debugger - 'tTflag()' Signed Integer Overflow / Local Privilege Escalation (LPE) (3)",
+      "description": "Sendmail 8.11/8.12 Debugger - 'tTflag()' Signed Integer Overflow / Local Privilege Escalation (LPE) (3)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/linux/local/21062.txt"
     },
     {
       "source": "exploitdb",
-      "name": "Sendmail 8.11/8.12 Debugger - Arbitrary Code Execution (4)",
-      "description": "Sendmail 8.11/8.12 Debugger - Arbitrary Code Execution (4)",
+      "name": "Sendmail 8.11/8.12 Debugger - 'tTflag()' Signed Integer Overflow / Local Privilege Escalation (LPE) (4)",
+      "description": "Sendmail 8.11/8.12 Debugger - 'tTflag()' Signed Integer Overflow / Local Privilege Escalation (LPE) (4)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/linux/local/21063.txt"
     }
   ],
@@ -1690,20 +1786,20 @@
   "CVE-2001-0815": [
     {
       "source": "exploitdb",
-      "name": "ActivePerl 5.6.1 - 'perlIIS.dll' Remote Buffer Overflow (1)",
-      "description": "ActivePerl 5.6.1 - 'perlIIS.dll' Remote Buffer Overflow (1)",
+      "name": "ActiveState ActivePerl 5.6.1 - 'perlIIS.dll' Remote Buffer Overflow (1)",
+      "description": "ActiveState ActivePerl 5.6.1 - 'perlIIS.dll' Remote Buffer Overflow (1)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/linux/remote/21152.c"
     },
     {
       "source": "exploitdb",
-      "name": "ActivePerl 5.6.1 - 'perlIIS.dll' Remote Buffer Overflow (3)",
-      "description": "ActivePerl 5.6.1 - 'perlIIS.dll' Remote Buffer Overflow (3)",
+      "name": "ActiveState ActivePerl 5.6.1 - 'perlIIS.dll' Remote Buffer Overflow (3)",
+      "description": "ActiveState ActivePerl 5.6.1 - 'perlIIS.dll' Remote Buffer Overflow (3)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/remote/21154.pl"
     },
     {
       "source": "exploitdb",
-      "name": "ActivePerl 5.6.1 - 'perlIIS.dll' Remote Buffer Overflow (2)",
-      "description": "ActivePerl 5.6.1 - 'perlIIS.dll' Remote Buffer Overflow (2)",
+      "name": "ActiveState ActivePerl 5.6.1 - 'perlIIS.dll' Remote Buffer Overflow (2)",
+      "description": "ActiveState ActivePerl 5.6.1 - 'perlIIS.dll' Remote Buffer Overflow (2)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/remote/21153.c"
     }
   ],
@@ -1732,14 +1828,14 @@
   "CVE-2001-0820": [
     {
       "source": "exploitdb",
-      "name": "ghttpd 1.4 - Daemon Buffer Overflow",
-      "description": "ghttpd 1.4 - Daemon Buffer Overflow",
+      "name": "GazTek ghttpd 1.4 - Daemon Buffer Overflow",
+      "description": "GazTek ghttpd 1.4 - Daemon Buffer Overflow",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/linux/remote/20929.c"
     },
     {
       "source": "exploitdb",
-      "name": "ghttpd 1.4.x - 'Log()' Remote Buffer Overflow",
-      "description": "ghttpd 1.4.x - 'Log()' Remote Buffer Overflow",
+      "name": "GazTek ghttpd 1.4.x - 'Log()' Remote Buffer Overflow",
+      "description": "GazTek ghttpd 1.4.x - 'Log()' Remote Buffer Overflow",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/linux/remote/21937.c"
     }
   ],
@@ -1749,14 +1845,6 @@
       "name": "GNU groff 1.1x - xploitation via LPD",
       "description": "GNU groff 1.1x - xploitation via LPD",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/linux/remote/21037.c"
-    }
-  ],
-  "CVE-2001-0857": [
-    {
-      "source": "exploitdb",
-      "name": "Horde IMP 2.2.x - Session Hijacking",
-      "description": "Horde IMP 2.2.x - Session Hijacking",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/linux/remote/21151.txt"
     }
   ],
   "CVE-2001-0010": [
@@ -1860,8 +1948,8 @@
   "CVE-2001-1163": [
     {
       "source": "exploitdb",
-      "name": "NetSQL 1.0 - Remote Buffer Overflow",
-      "description": "NetSQL 1.0 - Remote Buffer Overflow",
+      "name": "Munica NetSQL 1.0 - Remote Buffer Overflow",
+      "description": "Munica NetSQL 1.0 - Remote Buffer Overflow",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/linux/remote/20936.c"
     }
   ],
@@ -1871,22 +1959,6 @@
       "name": "Red Hat 6.2/7.0/7.1 Lpd - Remote Command Execution via DVI Printfilter Configuration Error",
       "description": "Red Hat 6.2/7.0/7.1 Lpd - Remote Command Execution via DVI Printfilter Configuration Error",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/linux/remote/21095.txt"
-    }
-  ],
-  "CVE-2001-1130": [
-    {
-      "source": "exploitdb",
-      "name": "SuSE 6.3/6.4/7.0 sdb - Arbitrary Command Execution",
-      "description": "SuSE 6.3/6.4/7.0 sdb - Arbitrary Command Execution",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/linux/remote/21075.txt"
-    }
-  ],
-  "CVE-2001-0305": [
-    {
-      "source": "exploitdb",
-      "name": "thinking arts es.one 1.0 - Directory Traversal",
-      "description": "thinking arts es.one 1.0 - Directory Traversal",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/linux/remote/20636.txt"
     }
   ],
   "CVE-2001-1501": [
@@ -1900,8 +1972,8 @@
   "CVE-2001-0550": [
     {
       "source": "exploitdb",
-      "name": "WU-FTPD 2.6.1 - Remote Command Execution",
-      "description": "WU-FTPD 2.6.1 - Remote Command Execution",
+      "name": "WU-FTPD 2.6.1 - 'glob' Heap Corruption / Remote Code Execution (RCE)",
+      "description": "WU-FTPD 2.6.1 - 'glob' Heap Corruption / Remote Code Execution (RCE)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/linux/remote/348.c"
     },
     {
@@ -2102,8 +2174,8 @@
   "CVE-2001-1528": [
     {
       "source": "exploitdb",
-      "name": "Amtote Homebet - Account Information Brute Force",
-      "description": "Amtote Homebet - Account Information Brute Force",
+      "name": "Amtote Homebet - 'homebet.dll' Unauthenticated Account Information Brute Force",
+      "description": "Amtote Homebet - 'homebet.dll' Unauthenticated Account Information Brute Force",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/remote/21116.pl"
     }
   ],
@@ -2123,32 +2195,6 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/remote/20466.txt"
     }
   ],
-  "CVE-2001-0925": [
-    {
-      "source": "exploitdb",
-      "name": "Apache 1.3 - Artificially Long Slash Path Directory Listing (1)",
-      "description": "Apache 1.3 - Artificially Long Slash Path Directory Listing (1)",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/remote/20692.pl"
-    },
-    {
-      "source": "exploitdb",
-      "name": "Apache 1.3 - Artificially Long Slash Path Directory Listing (2)",
-      "description": "Apache 1.3 - Artificially Long Slash Path Directory Listing (2)",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/remote/20693.c"
-    },
-    {
-      "source": "exploitdb",
-      "name": "Apache 1.3 - Artificially Long Slash Path Directory Listing (3)",
-      "description": "Apache 1.3 - Artificially Long Slash Path Directory Listing (3)",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/remote/20694.pl"
-    },
-    {
-      "source": "exploitdb",
-      "name": "Apache 1.3 - Artificially Long Slash Path Directory Listing (4)",
-      "description": "Apache 1.3 - Artificially Long Slash Path Directory Listing (4)",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/remote/20695.pl"
-    }
-  ],
   "CVE-2001-0731": [
     {
       "source": "exploitdb",
@@ -2157,19 +2203,45 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/remote/21002.txt"
     }
   ],
+  "CVE-2001-0925": [
+    {
+      "source": "exploitdb",
+      "name": "Apache HTTP Server 1.3 - Artificially Long Slash Path Directory Listing (1)",
+      "description": "Apache HTTP Server 1.3 - Artificially Long Slash Path Directory Listing (1)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/remote/20692.pl"
+    },
+    {
+      "source": "exploitdb",
+      "name": "Apache HTTP Server 1.3 - Artificially Long Slash Path Directory Listing (2)",
+      "description": "Apache HTTP Server 1.3 - Artificially Long Slash Path Directory Listing (2)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/remote/20693.c"
+    },
+    {
+      "source": "exploitdb",
+      "name": "Apache HTTP Server 1.3 - Artificially Long Slash Path Directory Listing (3)",
+      "description": "Apache HTTP Server 1.3 - Artificially Long Slash Path Directory Listing (3)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/remote/20694.pl"
+    },
+    {
+      "source": "exploitdb",
+      "name": "Apache HTTP Server 1.3 - Artificially Long Slash Path Directory Listing (4)",
+      "description": "Apache HTTP Server 1.3 - Artificially Long Slash Path Directory Listing (4)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/remote/20695.pl"
+    }
+  ],
   "CVE-2001-0307": [
     {
       "source": "exploitdb",
-      "name": "Bajie 0.78 - Arbitrary Shell Command Execution",
-      "description": "Bajie 0.78 - Arbitrary Shell Command Execution",
+      "name": "Bajie WebServer 0.78 - Command Injection",
+      "description": "Bajie WebServer 0.78 - Command Injection",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/remote/20639.txt"
     }
   ],
   "CVE-2001-0308": [
     {
       "source": "exploitdb",
-      "name": "Bajie WebServer 0.78/0.90 - Remote Command Execution",
-      "description": "Bajie WebServer 0.78/0.90 - Remote Command Execution",
+      "name": "Bajie WebServer 0.78/0.90 - 'upload.html' Arbitrary File Upload / Remote Code Execution (RCE)",
+      "description": "Bajie WebServer 0.78/0.90 - 'upload.html' Arbitrary File Upload / Remote Code Execution (RCE)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/remote/20638.txt"
     }
   ],
@@ -2285,14 +2357,6 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/remote/21160.txt"
     }
   ],
-  "CVE-2001-0319": [
-    {
-      "source": "exploitdb",
-      "name": "IBM Net.Commerce 2.0/3.x/4.x - orderdspc.d2w order_rn Option SQL Injection (SQLi)",
-      "description": "IBM Net.Commerce 2.0/3.x/4.x - orderdspc.d2w order_rn Option SQL Injection (SQLi)",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/remote/20618.txt"
-    }
-  ],
   "CVE-2001-0552": [
     {
       "source": "exploitdb",
@@ -2309,19 +2373,11 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/remote/20972.txt"
     }
   ],
-  "CVE-2001-0253": [
-    {
-      "source": "exploitdb",
-      "name": "iweb hyperseek 2000 - Directory Traversal",
-      "description": "iweb hyperseek 2000 - Directory Traversal",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/remote/20601.txt"
-    }
-  ],
   "CVE-2001-0034": [
     {
       "source": "exploitdb",
-      "name": "KTH Kerberos 4 - Arbitrary Proxy Usage",
-      "description": "KTH Kerberos 4 - Arbitrary Proxy Usage",
+      "name": "KTH Kerberos 4 - 'krb4_proxy' Unauthenticated Arbitrary Proxy Usage",
+      "description": "KTH Kerberos 4 - 'krb4_proxy' Unauthenticated Arbitrary Proxy Usage",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/remote/20491.txt"
     }
   ],
@@ -2342,8 +2398,8 @@
   "CVE-2001-0250": [
     {
       "source": "exploitdb",
-      "name": "Netscape Enterprise Server 3.0/4.0 - 'Index' Disclosure",
-      "description": "Netscape Enterprise Server 3.0/4.0 - 'Index' Disclosure",
+      "name": "Netscape Enterprise Server 3.0/4.0 - 'INDEX' Unauthenticated Directory Listing",
+      "description": "Netscape Enterprise Server 3.0/4.0 - 'INDEX' Unauthenticated Directory Listing",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/remote/20591.txt"
     }
   ],
@@ -2374,8 +2430,8 @@
   "CVE-2001-1010": [
     {
       "source": "exploitdb",
-      "name": "Sambar Server 4.4/5.0 - 'pagecount' File Overwrite",
-      "description": "Sambar Server 4.4/5.0 - 'pagecount' File Overwrite",
+      "name": "Sambar Server 4.4/5.0 - 'pagecount' Directory Traversal / Arbitrary File Overwrite",
+      "description": "Sambar Server 4.4/5.0 - 'pagecount' Directory Traversal / Arbitrary File Overwrite",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/remote/21026.txt"
     }
   ],
@@ -2385,14 +2441,6 @@
       "name": "Sambar Server 4.x/5.0 - Insecure Default Password Protection",
       "description": "Sambar Server 4.x/5.0 - Insecure Default Password Protection",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/remote/21027.txt"
-    }
-  ],
-  "CVE-2001-0211": [
-    {
-      "source": "exploitdb",
-      "name": "SilverPlatter WebSPIRS 3.3.1 - File Disclosure",
-      "description": "SilverPlatter WebSPIRS 3.3.1 - File Disclosure",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/remote/20625.txt"
     }
   ],
   "CVE-2001-0144": [
@@ -2484,8 +2532,8 @@
   "CVE-2001-0597": [
     {
       "source": "exploitdb",
-      "name": "Strip Password Generator 0.3/0.4/0.5 - Limited Password-Space",
-      "description": "Strip Password Generator 0.3/0.4/0.5 - Limited Password-Space",
+      "name": "Zetetic Strip Password Generator 0.3/0.4/0.5 - Limited Password-Space",
+      "description": "Zetetic Strip Password Generator 0.3/0.4/0.5 - Limited Password-Space",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/palm_os/local/20746.c"
     }
   ],
@@ -2495,6 +2543,14 @@
       "name": "PHP 4.x - SafeMode Arbitrary File Execution",
       "description": "PHP 4.x - SafeMode Arbitrary File Execution",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/local/20985.php"
+    }
+  ],
+  "CVE-2001-0857": [
+    {
+      "source": "exploitdb",
+      "name": "Horde IMP 2.2.x - Session Hijacking",
+      "description": "Horde IMP 2.2.x - Session Hijacking",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/remote/21151.txt"
     }
   ],
   "CVE-2001-0899": [
@@ -2508,8 +2564,8 @@
   "CVE-2001-1044": [
     {
       "source": "exploitdb",
-      "name": "Basilix Webmail 0.9.7 - Incorrect File Permissions",
-      "description": "Basilix Webmail 0.9.7 - Incorrect File Permissions",
+      "name": "Basilix Webmail 0.9.7 - '.class'/'.inc' Source Code Disclosure / Credential Disclosure",
+      "description": "Basilix Webmail 0.9.7 - '.class'/'.inc' Source Code Disclosure / Credential Disclosure",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/20538.txt"
     }
   ],
@@ -2594,16 +2650,16 @@
   "CVE-2001-1334": [
     {
       "source": "exploitdb",
-      "name": "PHPSlash 0.5.3 2/0.6.1 - URL Block Arbitrary File Disclosure",
-      "description": "PHPSlash 0.5.3 2/0.6.1 - URL Block Arbitrary File Disclosure",
+      "name": "PHPSlash 0.5.3 2/0.6.1 - Authenticated URL Block Arbitrary File Read",
+      "description": "PHPSlash 0.5.3 2/0.6.1 - Authenticated URL Block Arbitrary File Read",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/20848.txt"
     }
   ],
   "CVE-2001-1460": [
     {
       "source": "exploitdb",
-      "name": "PostNuke 0.6 - User Login",
-      "description": "PostNuke 0.6 - User Login",
+      "name": "PostNuke 0.6 - 'user' SQL Injection (SQLi) / Authentication Bypass",
+      "description": "PostNuke 0.6 - 'user' SQL Injection (SQLi) / Authentication Bypass",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/21119.txt"
     }
   ],
@@ -2658,20 +2714,20 @@
   "CVE-2001-0095": [
     {
       "source": "exploitdb",
-      "name": "SunOS 5.7 Catman - Local Insecure tmp Symlink Clobber",
-      "description": "SunOS 5.7 Catman - Local Insecure tmp Symlink Clobber",
+      "name": "Sun SunOS 5.7 Catman - Local Insecure tmp Symlink Clobber",
+      "description": "Sun SunOS 5.7 Catman - Local Insecure tmp Symlink Clobber",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/solaris/dos/235.pl"
     },
     {
       "source": "exploitdb",
-      "name": "Solaris 2.x/7.0/8 - 'catman' Race Condition (1)",
-      "description": "Solaris 2.x/7.0/8 - 'catman' Race Condition (1)",
+      "name": "Sun Solaris 2.x/7.0/8 - 'catman' Race Condition (1)",
+      "description": "Sun Solaris 2.x/7.0/8 - 'catman' Race Condition (1)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/solaris/local/20520.pl"
     },
     {
       "source": "exploitdb",
-      "name": "Solaris 2.x/7.0/8 - 'catman' Race Condition (2)",
-      "description": "Solaris 2.x/7.0/8 - 'catman' Race Condition (2)",
+      "name": "Sun Solaris 2.x/7.0/8 - 'catman' Race Condition (2)",
+      "description": "Sun Solaris 2.x/7.0/8 - 'catman' Race Condition (2)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/solaris/local/20521.pl"
     },
     {
@@ -2684,39 +2740,9 @@
   "CVE-2001-0403": [
     {
       "source": "exploitdb",
-      "name": "Junsoft JSparm 4.0 - Logging Output File",
-      "description": "Junsoft JSparm 4.0 - Logging Output File",
+      "name": "Junsoft JSparm 4.0 - 'perfmon' Arbitrary File Overwrite / Local Privilege Escalation (LPE)",
+      "description": "Junsoft JSparm 4.0 - 'perfmon' Arbitrary File Overwrite / Local Privilege Escalation (LPE)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/solaris/local/20715.txt"
-    }
-  ],
-  "CVE-2001-0422": [
-    {
-      "source": "exploitdb",
-      "name": "Solaris 2.x/7.0/8 - Xsun HOME Buffer Overflow",
-      "description": "Solaris 2.x/7.0/8 - Xsun HOME Buffer Overflow",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/solaris/local/20743.c"
-    }
-  ],
-  "CVE-2001-0594": [
-    {
-      "source": "exploitdb",
-      "name": "Solaris 7/8 - 'kcms_configure' Command-Line Buffer Overflow (1)",
-      "description": "Solaris 7/8 - 'kcms_configure' Command-Line Buffer Overflow (1)",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/solaris/local/20740.c"
-    },
-    {
-      "source": "exploitdb",
-      "name": "Solaris 7/8 - 'kcms_configure' Command-Line Buffer Overflow (2)",
-      "description": "Solaris 7/8 - 'kcms_configure' Command-Line Buffer Overflow (2)",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/solaris/local/20741.c"
-    }
-  ],
-  "CVE-2001-0165": [
-    {
-      "source": "exploitdb",
-      "name": "Solaris 7/8 - ximp40 Library Buffer Overflow",
-      "description": "Solaris 7/8 - ximp40 Library Buffer Overflow",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/solaris/local/20603.c"
     }
   ],
   "CVE-2001-0115": [
@@ -2801,12 +2827,42 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/solaris/local/21059.c"
     }
   ],
+  "CVE-2001-0422": [
+    {
+      "source": "exploitdb",
+      "name": "Sun Solaris 2.x/7.0/8 - 'Xsun' HOME Buffer Overflow",
+      "description": "Sun Solaris 2.x/7.0/8 - 'Xsun' HOME Buffer Overflow",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/solaris/local/20743.c"
+    }
+  ],
   "CVE-2001-0423": [
     {
       "source": "exploitdb",
       "name": "Sun Solaris 7.0/8 - IPCS Timezone Buffer Overflow",
       "description": "Sun Solaris 7.0/8 - IPCS Timezone Buffer Overflow",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/solaris/local/20751.txt"
+    }
+  ],
+  "CVE-2001-0594": [
+    {
+      "source": "exploitdb",
+      "name": "Sun Solaris 7/8 - 'kcms_configure' Command-Line Buffer Overflow (1)",
+      "description": "Sun Solaris 7/8 - 'kcms_configure' Command-Line Buffer Overflow (1)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/solaris/local/20740.c"
+    },
+    {
+      "source": "exploitdb",
+      "name": "Sun Solaris 7/8 - 'kcms_configure' Command-Line Buffer Overflow (2)",
+      "description": "Sun Solaris 7/8 - 'kcms_configure' Command-Line Buffer Overflow (2)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/solaris/local/20741.c"
+    }
+  ],
+  "CVE-2001-0165": [
+    {
+      "source": "exploitdb",
+      "name": "Sun Solaris 7/8 - 'ximp40' Library Buffer Overflow",
+      "description": "Sun Solaris 7/8 - 'ximp40' Library Buffer Overflow",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/solaris/local/20603.c"
     }
   ],
   "CVE-2001-1582": [
@@ -2900,8 +2956,8 @@
   "CVE-2001-1093": [
     {
       "source": "exploitdb",
-      "name": "Digital Unix 4.0 - MSGCHK Buffer Overflow",
-      "description": "Digital Unix 4.0 - MSGCHK Buffer Overflow",
+      "name": "Digital Unix 4.0 - 'msgchk' Local Buffer Overflow",
+      "description": "Digital Unix 4.0 - 'msgchk' Local Buffer Overflow",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/unix/local/21105.c"
     }
   ],
@@ -2916,8 +2972,8 @@
   "CVE-2001-0084": [
     {
       "source": "exploitdb",
-      "name": "GTK+ 1.2.8 - Arbitrary Loadable Module Execution",
-      "description": "GTK+ 1.2.8 - Arbitrary Loadable Module Execution",
+      "name": "GTK+ 1.2.8 - 'GTK_MODULES' Arbitrary Loadable Module Execution / Local Privilege Escalation (LPE)",
+      "description": "GTK+ 1.2.8 - 'GTK_MODULES' Arbitrary Loadable Module Execution / Local Privilege Escalation (LPE)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/unix/local/20526.c"
     }
   ],
@@ -2932,16 +2988,16 @@
   "CVE-2001-0764": [
     {
       "source": "exploitdb",
-      "name": "Juergen Schoenwaelder scotty 2.1.x - ntping Buffer Overflow",
-      "description": "Juergen Schoenwaelder scotty 2.1.x - ntping Buffer Overflow",
+      "name": "Juergen Schoenwaelder scotty 2.1.x - 'ntping' Local Buffer Overflow",
+      "description": "Juergen Schoenwaelder scotty 2.1.x - 'ntping' Local Buffer Overflow",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/unix/local/20960.c"
     }
   ],
   "CVE-2001-0782": [
     {
       "source": "exploitdb",
-      "name": "KDE KTVision 0.1 - File Overwrite",
-      "description": "KDE KTVision 0.1 - File Overwrite",
+      "name": "KDE KTVision 0.1 - 'ktvisionrc' Symlink Arbitrary File Overwrite / Local Privilege Escalation (LPE)",
+      "description": "KDE KTVision 0.1 - 'ktvisionrc' Symlink Arbitrary File Overwrite / Local Privilege Escalation (LPE)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/unix/local/20961.sh"
     }
   ],
@@ -2972,8 +3028,8 @@
   "CVE-2001-0208": [
     {
       "source": "exploitdb",
-      "name": "Micro Focus Cobol 4.1 - Arbitrary Command Execution",
-      "description": "Micro Focus Cobol 4.1 - Arbitrary Command Execution",
+      "name": "Micro Focus Cobol 4.1 - 'nolicense' Insecure File Permissions / Local Privilege Escalation (LPE)",
+      "description": "Micro Focus Cobol 4.1 - 'nolicense' Insecure File Permissions / Local Privilege Escalation (LPE)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/unix/local/20621.txt"
     }
   ],
@@ -3042,16 +3098,16 @@
   "CVE-2001-0956": [
     {
       "source": "exploitdb",
-      "name": "SpeechD 0.1/0.2 - Privileged Command Execution",
-      "description": "SpeechD 0.1/0.2 - Privileged Command Execution",
+      "name": "SpeechD 0.1/0.2 - '/dev/speech' Command Injection / Local Privilege Escalation (LPE)",
+      "description": "SpeechD 0.1/0.2 - '/dev/speech' Command Injection / Local Privilege Escalation (LPE)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/unix/local/21108.txt"
     }
   ],
   "CVE-2001-0259": [
     {
       "source": "exploitdb",
-      "name": "SSH 1.2.x - Secure-RPC Weak Encrypted Authentication",
-      "description": "SSH 1.2.x - Secure-RPC Weak Encrypted Authentication",
+      "name": "SSH Communications Security SSH 1.2.x - Secure-RPC Weak Encrypted Authentication",
+      "description": "SSH Communications Security SSH 1.2.x - Secure-RPC Weak Encrypted Authentication",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/unix/local/20560.c"
     }
   ],
@@ -3091,14 +3147,6 @@
       "name": "BitchX IRC Client 1.0 c17 - DNS Buffer Overflow",
       "description": "BitchX IRC Client 1.0 c17 - DNS Buffer Overflow",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/unix/remote/20490.c"
-    }
-  ],
-  "CVE-2001-0021": [
-    {
-      "source": "exploitdb",
-      "name": "Endymion MailMan 3.0.x - Arbitrary Command Execution",
-      "description": "Endymion MailMan 3.0.x - Arbitrary Command Execution",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/unix/remote/20469.txt"
     }
   ],
   "CVE-2001-1009": [
@@ -3190,8 +3238,8 @@
   "CVE-2001-0471": [
     {
       "source": "exploitdb",
-      "name": "SSH 1.2.30 - Daemon Logging Failure",
-      "description": "SSH 1.2.30 - Daemon Logging Failure",
+      "name": "SSH Communications SSH 1.2.30 - Daemon Logging Failure",
+      "description": "SSH Communications SSH 1.2.30 - Daemon Logging Failure",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/unix/remote/20615.exp"
     }
   ],
@@ -3241,6 +3289,14 @@
       "name": "Alt-N MDaemon 3.5.6/5.0.7/6.x - IMAP Denial of Service (DoS)",
       "description": "Alt-N MDaemon 3.5.6/5.0.7/6.x - IMAP Denial of Service (DoS)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/dos/20696.txt"
+    }
+  ],
+  "CVE-2001-0386": [
+    {
+      "source": "exploitdb",
+      "name": "AnalogX SimpleServer:WWW 1.0.x - '/aux' Denial of Service (DoS)",
+      "description": "AnalogX SimpleServer:WWW 1.0.x - '/aux' Denial of Service (DoS)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/dos/20771.txt"
     }
   ],
   "CVE-2001-1259": [
@@ -3360,8 +3416,8 @@
   "CVE-2001-0302": [
     {
       "source": "exploitdb",
-      "name": "John Roy Pi3Web 1.0.1 - Buffer Overflow",
-      "description": "John Roy Pi3Web 1.0.1 - Buffer Overflow",
+      "name": "John Roy Pi3Web 1.0.1 - 'tstisapi.dll' Buffer Overflow / Full Path Disclosure",
+      "description": "John Roy Pi3Web 1.0.1 - 'tstisapi.dll' Buffer Overflow / Full Path Disclosure",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/dos/20634.txt"
     }
   ],
@@ -3537,19 +3593,11 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/dos/20650.txt"
     }
   ],
-  "CVE-2001-0386": [
-    {
-      "source": "exploitdb",
-      "name": "Simpleserver WWW 1.0.x - AUX Directory Denial of Service (DoS)",
-      "description": "Simpleserver WWW 1.0.x - AUX Directory Denial of Service (DoS)",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/dos/20771.txt"
-    }
-  ],
   "CVE-2001-0581": [
     {
       "source": "exploitdb",
-      "name": "SpyNet 6.5 Chat Server - Multiple Connection Denial of Service (DoS)",
-      "description": "SpyNet 6.5 Chat Server - Multiple Connection Denial of Service (DoS)",
+      "name": "Spytech SpyNet Chat Server 6.5 - Multiple Connection Denial of Service (DoS)",
+      "description": "Spytech SpyNet Chat Server 6.5 - Multiple Connection Denial of Service (DoS)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/dos/20828.txt"
     }
   ],
@@ -3612,8 +3660,8 @@
   "CVE-2001-1546": [
     {
       "source": "exploitdb",
-      "name": "McKesson Pathways Homecare 6.5 - Weak 'Username' and Password Encryption",
-      "description": "McKesson Pathways Homecare 6.5 - Weak 'Username' and Password Encryption",
+      "name": "McKesson Pathways Homecare 6.5 - 'pwhc.ini' Weak Username and Password Encryption",
+      "description": "McKesson Pathways Homecare 6.5 - 'pwhc.ini' Weak Username and Password Encryption",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/local/21173.txt"
     }
   ],
@@ -3700,8 +3748,8 @@
   "CVE-2001-0205": [
     {
       "source": "exploitdb",
-      "name": "aolserver 3.2 Win32 - Directory Traversal",
-      "description": "aolserver 3.2 Win32 - Directory Traversal",
+      "name": "AOL AOLserver 3.2 (Win32) - Directory Traversal",
+      "description": "AOL AOLserver 3.2 (Win32) - Directory Traversal",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/remote/20614.txt"
     }
   ],
@@ -3735,14 +3783,6 @@
       "name": "Atrium Software Mercur Mail Server 3.3 - 'EXPN' Buffer Overflow",
       "description": "Atrium Software Mercur Mail Server 3.3 - 'EXPN' Buffer Overflow",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/remote/20647.c"
-    }
-  ],
-  "CVE-2001-1188": [
-    {
-      "source": "exploitdb",
-      "name": "Brian Dorricott MAILTO 1.0.7-9 - Unauthorized Mail Server Use",
-      "description": "Brian Dorricott MAILTO 1.0.7-9 - Unauthorized Mail Server Use",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/remote/21178.html"
     }
   ],
   "CVE-2001-0452": [
@@ -3825,14 +3865,6 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/remote/20608.txt"
     }
   ],
-  "CVE-2001-0212": [
-    {
-      "source": "exploitdb",
-      "name": "his software auktion 1.62 - Directory Traversal",
-      "description": "his software auktion 1.62 - Directory Traversal",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/remote/20628.txt"
-    }
-  ],
   "CVE-2001-0197": [
     {
       "source": "exploitdb",
@@ -3876,8 +3908,8 @@
   "CVE-2001-0574": [
     {
       "source": "exploitdb",
-      "name": "Jason Rahaim MP3Mystic 1.0.x - Server Directory Traversal",
-      "description": "Jason Rahaim MP3Mystic 1.0.x - Server Directory Traversal",
+      "name": "Jason Rahaim MP3Mystic Server 1.0.x - Directory Traversal",
+      "description": "Jason Rahaim MP3Mystic Server 1.0.x - Directory Traversal",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/remote/20826.txt"
     }
   ],
@@ -3892,17 +3924,9 @@
   "CVE-2001-0038": [
     {
       "source": "exploitdb",
-      "name": "MetaProducts Offline Explorer 1.x - FileSystem Disclosure",
-      "description": "MetaProducts Offline Explorer 1.x - FileSystem Disclosure",
+      "name": "MetaProducts Offline Explorer 1.x - Unauthenticated Directory Listing",
+      "description": "MetaProducts Offline Explorer 1.x - Unauthenticated Directory Listing",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/remote/20488.txt"
-    }
-  ],
-  "CVE-2001-0986": [
-    {
-      "source": "exploitdb",
-      "name": "Microsoft Index Server 2.0 - File Information / Full Path Disclosure",
-      "description": "Microsoft Index Server 2.0 - File Information / Full Path Disclosure",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/remote/21113.txt"
     }
   ],
   "CVE-2001-0089": [
@@ -4073,22 +4097,6 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/remote/20886.txt"
     }
   ],
-  "CVE-2001-0114": [
-    {
-      "source": "exploitdb",
-      "name": "Omnicron OmniHTTPd 2.0.7 - File Corruption / Command Execution",
-      "description": "Omnicron OmniHTTPd 2.0.7 - File Corruption / Command Execution",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/remote/20557.pl"
-    }
-  ],
-  "CVE-2001-0113": [
-    {
-      "source": "exploitdb",
-      "name": "Omnicron OmniHTTPd 2.0.7 - File Corruption / Command Execution",
-      "description": "Omnicron OmniHTTPd 2.0.7 - File Corruption / Command Execution",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/remote/20557.pl"
-    }
-  ],
   "CVE-2001-0898": [
     {
       "source": "exploitdb",
@@ -4237,14 +4245,6 @@
       "name": "Trend Micro Interscan VirusWall 3.2.3/3.3 - 'HELO' Remote Denial of Service (DoS) (2)",
       "description": "Trend Micro Interscan VirusWall 3.2.3/3.3 - 'HELO' Remote Denial of Service (DoS) (2)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/remote/19614.asm"
-    }
-  ],
-  "CVE-2001-0791": [
-    {
-      "source": "exploitdb",
-      "name": "Trend Micro Interscan VirusWall for Windows NT 3.4/3.5/3.51 - Remote Reconfiguration",
-      "description": "Trend Micro Interscan VirusWall for Windows NT 3.4/3.5/3.51 - Remote Reconfiguration",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/remote/20893.txt"
     }
   ],
   "CVE-2001-0296": [

@@ -114,7 +114,7 @@
       "source": "exploitdb",
       "name": "Planyo_Online_Reservation_System 3.0 - Arbitrary File Read via Server-Side Request Forgery (SSRF)",
       "description": "Planyo_Online_Reservation_System 3.0 - Arbitrary File Read via Server-Side Request Forgery (SSRF)",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/webapps/52636.py"
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/52636.py"
     },
     {
       "source": "nuclei",
@@ -471,6 +471,14 @@
       "name": "N-able N-central <2026.3.1.14 - Pre-Authentication Remote Code Execution",
       "description": "N-able N-central versions before 2026.3.1.14 are vulnerable to pre-authentication remote code execution via static code injection (CWE-96). An unauthenticated attacker with network access to the N-central management interface can execute arbitrary code on the server, potentially compromising every managed endpoint under the platform's control. Huntress confirmed active in-the-wild exploitation. N-able's hosted (NCOD) instances were automatically patched, on-premises deployments require manual upgrade to 2026.3.1.14. The N-central build version is exposed pre-authentication in the login page JavaScript object (ncentralVersion), enabling reliable version-based detection.\n",
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-86218.yaml"
+    }
+  ],
+  "CVE-2026-27626": [
+    {
+      "source": "metasploit",
+      "name": "OliveTin Action Argument Command Injection",
+      "description": "OliveTin provides a web interface to run predefined shell commands, called actions. Each\n          action can declare typed arguments that are templated into the shell command string.\n\n          In affected versions the argument validation routine checkShellArgumentSafety() only rejects\n          shell metacharacters for the string, int, bool and choice argument types. An argument declared\n          with the password type falls through to a permissive branch, so its value is passed to the shell\n          unsanitised. An operator who can trigger a shell-mode action that has a password-typed argument\n          can inject arbitrary operating system commands that run as the OliveTin service account.\n\n          This module injects into a password-typed argument of an action chosen by the operator, starts\n          the action through the StartAction API, then reads the command output back through the\n          ExecutionStatus API. Because self registration and an auth type of none are common defaults, the\n          target is frequently reachable without credentials.",
+      "file": "https://raw.githubusercontent.com/rapid7/metasploit-framework/refs/heads/master/modules/exploits/linux/http/olivetin_action_command_injection.rb"
     }
   ],
   "CVE-2026-27960": [
@@ -884,15 +892,15 @@
     },
     {
       "source": "exploitdb",
-      "name": "Joomla 2.9.99.4 - Unauthenticated Remote Code Execution (RCE)",
-      "description": "Joomla 2.9.99.4 - Unauthenticated Remote Code Execution (RCE)",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/webapps/52630.py"
-    },
-    {
-      "source": "exploitdb",
       "name": "Joomla JCE_2.9.15 - Remote Code Execution (RCE)",
       "description": "Joomla JCE_2.9.15 - Remote Code Execution (RCE)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/webapps/52645.py"
+    },
+    {
+      "source": "exploitdb",
+      "name": "Joomla 2.9.99.4 - Unauthenticated Remote Code Execution (RCE)",
+      "description": "Joomla 2.9.99.4 - Unauthenticated Remote Code Execution (RCE)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/52630.py"
     },
     {
       "source": "nuclei",
@@ -1204,7 +1212,7 @@
       "source": "exploitdb",
       "name": "WooCommerce 1.5.0 - Unauthenticated Arbitrary File Upload",
       "description": "WooCommerce 1.5.0 - Unauthenticated Arbitrary File Upload",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/webapps/52642.py"
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/52642.py"
     },
     {
       "source": "nuclei",
@@ -1333,6 +1341,14 @@
       "name": "Linux Kernel __ptrace_may_access() Exit Race chage File Disclosure",
       "description": "This module exploits a race condition in the Linux kernel\n          do_exit() teardown path affecting __ptrace_may_access().\n\n          During process termination, privileged file descriptors may\n          remain accessible through pidfd_getfd() after task->mm becomes\n          NULL, allowing sensitive file disclosure from privileged SUID\n          binaries such as chage.\n\n          This module targets chage to disclose /etc/shadow.\n\n          This module performs information disclosure only and does not\n          create a new session.",
       "file": "https://raw.githubusercontent.com/rapid7/metasploit-framework/refs/heads/master/modules/post/linux/gather/cve_2026_46333_chage.rb"
+    }
+  ],
+  "CVE-2026-34473": [
+    {
+      "source": "exploitdb",
+      "name": "ZTE Routers - Unauthenticated Denial of Service (DoS)",
+      "description": "ZTE Routers - Unauthenticated Denial of Service (DoS)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/cgi/local/52594.py"
     }
   ],
   "CVE-2026-6815": [
@@ -1493,14 +1509,6 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/local/52592.py"
     }
   ],
-  "CVE-2026-34473": [
-    {
-      "source": "exploitdb",
-      "name": "ZTE Routers - Unauthenticated Denial of Service (DoS)",
-      "description": "ZTE Routers - Unauthenticated Denial of Service (DoS)",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/local/52594.py"
-    }
-  ],
   "CVE-2026-34472": [
     {
       "source": "exploitdb",
@@ -1625,19 +1633,11 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/webapps/52538.py"
     }
   ],
-  "CVE-2026-51134": [
-    {
-      "source": "exploitdb",
-      "name": "C-MOR 6.0104 - Directory Traversal",
-      "description": "C-MOR 6.0104 - Directory Traversal",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/webapps/52666.txt"
-    }
-  ],
   "CVE-2026-4631": [
     {
       "source": "exploitdb",
-      "name": "Cockpit 359 - Remote Code Execution (RCE)",
-      "description": "Cockpit 359 - Remote Code Execution (RCE)",
+      "name": "Cockpit 359 - Unauthenticated Command Injection",
+      "description": "Cockpit 359 - Unauthenticated Command Injection",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/webapps/52572.py"
     },
     {
@@ -1655,14 +1655,6 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/webapps/52558.py"
     }
   ],
-  "CVE-2026-58480": [
-    {
-      "source": "exploitdb",
-      "name": "Creative Themes Blocksy Companion 2.1.46 - Remote Code Execution (RCE)",
-      "description": "Creative Themes Blocksy Companion 2.1.46 - Remote Code Execution (RCE)",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/webapps/52640.py"
-    }
-  ],
   "CVE-2026-25130": [
     {
       "source": "exploitdb",
@@ -1677,22 +1669,6 @@
       "name": "deephas 1.0.7 - Prototype Pollution",
       "description": "deephas 1.0.7 - Prototype Pollution",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/webapps/52528.py"
-    }
-  ],
-  "CVE-2026-54644": [
-    {
-      "source": "exploitdb",
-      "name": "Devellion CubeCart 6.7.4 - Cross-Site Scripting (XSS)",
-      "description": "Devellion CubeCart 6.7.4 - Cross-Site Scripting (XSS)",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/webapps/52661.txt"
-    }
-  ],
-  "CVE-2026-54646": [
-    {
-      "source": "exploitdb",
-      "name": "Devellion CubeCart 6.7.4 - SQL",
-      "description": "Devellion CubeCart 6.7.4 - SQL",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/webapps/52663.txt"
     }
   ],
   "CVE-2026-44376": [
@@ -1795,34 +1771,12 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/webapps/52685.txt"
     }
   ],
-  "CVE-2026-56290": [
-    {
-      "source": "exploitdb",
-      "name": "Joomla Page Builder CK 3.5.10 - Arbitrary File Upload",
-      "description": "Joomla Page Builder CK 3.5.10 - Arbitrary File Upload",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/webapps/52626.py"
-    },
-    {
-      "source": "nuclei",
-      "name": "Page Builder CK <= 3.5.10 - Unauthenticated Arbitrary File Upload",
-      "description": "Joomla Page Builder CK contains an unrestricted file upload vulnerability caused by lack of proper validation, letting unauthenticated attackers upload executable files and achieve remote code execution.\n",
-      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-56290.yaml"
-    }
-  ],
   "CVE-2026-26235": [
     {
       "source": "exploitdb",
       "name": "JUNG Smart Visu Server 1.1.1050 - Dos",
       "description": "JUNG Smart Visu Server 1.1.1050 - Dos",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/webapps/52536.py"
-    }
-  ],
-  "CVE-2026-9271": [
-    {
-      "source": "exploitdb",
-      "name": "KeepInMind 0.8.4.2 - Stored Cross-Site Scripting (XSS)",
-      "description": "KeepInMind 0.8.4.2 - Stored Cross-Site Scripting (XSS)",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/webapps/52614.txt"
     }
   ],
   "CVE-2026-18963": [
@@ -1878,8 +1832,8 @@
   "CVE-2026-39987": [
     {
       "source": "exploitdb",
-      "name": "Marimo 0.20.4 - Remote Code Execution (RCE)",
-      "description": "Marimo 0.20.4 - Remote Code Execution (RCE)",
+      "name": "Marimo 0.20.4 - '/terminal/ws' Unauthenticated Remote Command Execution",
+      "description": "Marimo 0.20.4 - '/terminal/ws' Unauthenticated Remote Command Execution",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/webapps/52673.py"
     },
     {
@@ -1908,8 +1862,8 @@
   "CVE-2026-27483": [
     {
       "source": "exploitdb",
-      "name": "MindsDB 25.9.1.1 - Path Traversal",
-      "description": "MindsDB 25.9.1.1 - Path Traversal",
+      "name": "MindsDB 25.9.1.1 - Directory Traversal / Remote Code Execution (RCE)",
+      "description": "MindsDB 25.9.1.1 - Directory Traversal / Remote Code Execution (RCE)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/webapps/52547.py"
     },
     {
@@ -1917,14 +1871,6 @@
       "name": "MindsDB - Remote Code Execution",
       "description": "MindsDB < 25.9.1.1 contains a remote code execution caused by path traversal in the /api/files upload file module, letting authenticated attackers write arbitrary files and execute commands, exploit requires authentication.\n",
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-27483.yaml"
-    }
-  ],
-  "CVE-2026-15013": [
-    {
-      "source": "exploitdb",
-      "name": "miniOrange 5.4.3 - Unauthenticated Authentication Bypass",
-      "description": "miniOrange 5.4.3 - Unauthenticated Authentication Bypass",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/webapps/52668.py"
     }
   ],
   "CVE-2026-25732": [
@@ -2017,20 +1963,6 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/webapps/52616.txt"
     }
   ],
-  "CVE-2026-1830": [
-    {
-      "source": "exploitdb",
-      "name": "Quick Playground for WordPress 1.3.1 - Unauthenticated Remote Code Execution (RCE)",
-      "description": "Quick Playground for WordPress 1.3.1 - Unauthenticated Remote Code Execution (RCE)",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/webapps/52596.py"
-    },
-    {
-      "source": "nuclei",
-      "name": "Quick Playground <= 1.3.1 - Missing Authorization to Unauthenticated Arbitrary File Upload",
-      "description": "The Quick Playground plugin for WordPress is vulnerable to remote code execution in all versions up to, and including, 1.3.1.\nThe plugin exposes a blueprint REST API endpoint (permission_callback: __return_true) that leaks the sync code, and an upload_image endpoint that accepts file uploads with path traversal in the filename parameter without sufficient authorization checks, which can be chained into arbitrary PHP file upload and RCE.\n",
-      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-1830.yaml"
-    }
-  ],
   "CVE-2026-26335": [
     {
       "source": "exploitdb",
@@ -2091,22 +2023,6 @@
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-87902.yaml"
     }
   ],
-  "CVE-2026-3180": [
-    {
-      "source": "exploitdb",
-      "name": "WordPress Contest Gallery 28.1.4 - Unauthenticated Blind SQL Injection (SQLi)",
-      "description": "WordPress Contest Gallery 28.1.4 - Unauthenticated Blind SQL Injection (SQLi)",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/webapps/52609.py"
-    }
-  ],
-  "CVE-2026-7567": [
-    {
-      "source": "exploitdb",
-      "name": "Wordpress Temporary Login Plugin 1.0.0 - 'temp-login-token' Authentication Bypass to Account Takeover",
-      "description": "Wordpress Temporary Login Plugin 1.0.0 - 'temp-login-token' Authentication Bypass to Account Takeover",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/webapps/52575.py"
-    }
-  ],
   "CVE-2026-44596": [
     {
       "source": "exploitdb",
@@ -2129,6 +2045,14 @@
       "name": "YAMCS yamcs-core 5.12.7 - Authenticated User Enumeration",
       "description": "YAMCS yamcs-core 5.12.7 - Authenticated User Enumeration",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/webapps/52604.py"
+    }
+  ],
+  "CVE-2026-51134": [
+    {
+      "source": "exploitdb",
+      "name": "za-internet C-MOR Video Surveillance 6.0104 - 'cam' Unauthenticated Directory Traversal",
+      "description": "za-internet C-MOR Video Surveillance 6.0104 - 'cam' Unauthenticated Directory Traversal",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/webapps/52666.txt"
     }
   ],
   "CVE-2026-109618": [
@@ -2161,6 +2085,14 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/52553.py"
     }
   ],
+  "CVE-2026-58480": [
+    {
+      "source": "exploitdb",
+      "name": "Creative Themes Blocksy Companion 2.1.46 - Remote Code Execution (RCE)",
+      "description": "Creative Themes Blocksy Companion 2.1.46 - Remote Code Execution (RCE)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/52640.py"
+    }
+  ],
   "CVE-2026-54647": [
     {
       "source": "exploitdb",
@@ -2175,6 +2107,22 @@
       "name": "Devellion CubeCart 6.7.4 - 'products.index.inc.php' Authenticated Stored Cross-Site Scripting (XSS)",
       "description": "Devellion CubeCart 6.7.4 - 'products.index.inc.php' Authenticated Stored Cross-Site Scripting (XSS)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/52662.txt"
+    }
+  ],
+  "CVE-2026-54644": [
+    {
+      "source": "exploitdb",
+      "name": "Devellion CubeCart 6.7.4 - Cross-Site Scripting (XSS)",
+      "description": "Devellion CubeCart 6.7.4 - Cross-Site Scripting (XSS)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/52661.txt"
+    }
+  ],
+  "CVE-2026-54646": [
+    {
+      "source": "exploitdb",
+      "name": "Devellion CubeCart 6.7.4 - SQL",
+      "description": "Devellion CubeCart 6.7.4 - SQL",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/52663.txt"
     }
   ],
   "CVE-2026-49952": [
@@ -2235,6 +2183,36 @@
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/javascript/cves/2026/CVE-2026-48909.yaml"
     }
   ],
+  "CVE-2026-56290": [
+    {
+      "source": "exploitdb",
+      "name": "Joomla Page Builder CK 3.5.10 - Arbitrary File Upload",
+      "description": "Joomla Page Builder CK 3.5.10 - Arbitrary File Upload",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/52626.py"
+    },
+    {
+      "source": "nuclei",
+      "name": "Page Builder CK <= 3.5.10 - Unauthenticated Arbitrary File Upload",
+      "description": "Joomla Page Builder CK contains an unrestricted file upload vulnerability caused by lack of proper validation, letting unauthenticated attackers upload executable files and achieve remote code execution.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-56290.yaml"
+    }
+  ],
+  "CVE-2026-9271": [
+    {
+      "source": "exploitdb",
+      "name": "KeepInMind 0.8.4.2 - Stored Cross-Site Scripting (XSS)",
+      "description": "KeepInMind 0.8.4.2 - Stored Cross-Site Scripting (XSS)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/52614.txt"
+    }
+  ],
+  "CVE-2026-15013": [
+    {
+      "source": "exploitdb",
+      "name": "miniOrange 5.4.3 - Unauthenticated Authentication Bypass",
+      "description": "miniOrange 5.4.3 - Unauthenticated Authentication Bypass",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/52668.py"
+    }
+  ],
   "CVE-2026-42471": [
     {
       "source": "exploitdb",
@@ -2259,6 +2237,20 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/52523.txt"
     }
   ],
+  "CVE-2026-1830": [
+    {
+      "source": "exploitdb",
+      "name": "Quick Playground for WordPress 1.3.1 - Unauthenticated Remote Code Execution (RCE)",
+      "description": "Quick Playground for WordPress 1.3.1 - Unauthenticated Remote Code Execution (RCE)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/52596.py"
+    },
+    {
+      "source": "nuclei",
+      "name": "Quick Playground <= 1.3.1 - Missing Authorization to Unauthenticated Arbitrary File Upload",
+      "description": "The Quick Playground plugin for WordPress is vulnerable to remote code execution in all versions up to, and including, 1.3.1.\nThe plugin exposes a blueprint REST API endpoint (permission_callback: __return_true) that leaks the sync code, and an upload_image endpoint that accepts file uploads with path traversal in the filename parameter without sufficient authorization checks, which can be chained into arbitrary PHP file upload and RCE.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-1830.yaml"
+    }
+  ],
   "CVE-2026-44262": [
     {
       "source": "exploitdb",
@@ -2281,6 +2273,14 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/52672.py"
     }
   ],
+  "CVE-2026-3180": [
+    {
+      "source": "exploitdb",
+      "name": "WordPress Contest Gallery 28.1.4 - Unauthenticated Blind SQL Injection (SQLi)",
+      "description": "WordPress Contest Gallery 28.1.4 - Unauthenticated Blind SQL Injection (SQLi)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/52609.py"
+    }
+  ],
   "CVE-2026-49069": [
     {
       "source": "exploitdb",
@@ -2293,6 +2293,14 @@
       "name": "WPZOOM Portfolio <= 1.4.21 - Reflected Cross-Site Scripting",
       "description": "WPZOOM Portfolio <= 1.4.21 contains a reflected XSS caused by improper neutralization of input during web page generation, letting attackers execute scripts in victim's browser, exploit requires crafted request.\n",
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-49069.yaml"
+    }
+  ],
+  "CVE-2026-7567": [
+    {
+      "source": "exploitdb",
+      "name": "Wordpress Temporary Login Plugin 1.0.0 - 'temp-login-token' Authentication Bypass to Account Takeover",
+      "description": "Wordpress Temporary Login Plugin 1.0.0 - 'temp-login-token' Authentication Bypass to Account Takeover",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/52575.py"
     }
   ],
   "CVE-2026-59726": [
@@ -2333,14 +2341,6 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/dos/52652.txt"
     }
   ],
-  "CVE-2026-36213": [
-    {
-      "source": "exploitdb",
-      "name": "MEmu Android Emulator 9.2.7.0 - Local Privilege Escalation (LPE)",
-      "description": "MEmu Android Emulator 9.2.7.0 - Local Privilege Escalation (LPE)",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/local/52615.py"
-    }
-  ],
   "CVE-2026-21250": [
     {
       "source": "exploitdb",
@@ -2373,11 +2373,19 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/local/52567.txt"
     }
   ],
+  "CVE-2026-36213": [
+    {
+      "source": "exploitdb",
+      "name": "Microvirt MEmu Android Emulator 9.2.7.0 - 'MemuService.exe' Local Privilege Escalation (LPE)",
+      "description": "Microvirt MEmu Android Emulator 9.2.7.0 - 'MemuService.exe' Local Privilege Escalation (LPE)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/local/52615.py"
+    }
+  ],
   "CVE-2026-32202": [
     {
       "source": "exploitdb",
-      "name": "Microsoft - NTLMv2 Hash Capture",
-      "description": "Microsoft - NTLMv2 Hash Capture",
+      "name": "Microsoft Windows Shell - '.lnk' NTLMv2 Hash Capture",
+      "description": "Microsoft Windows Shell - '.lnk' NTLMv2 Hash Capture",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/remote/52601.txt"
     }
   ],
