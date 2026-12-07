@@ -319,6 +319,12 @@
       "name": "Citrix NetScaler Unauthenticated Login Log Command Injection (CVE-2026-88771)",
       "description": "NetScaler ADC and Gateway 13.1 before build 64.23 and 14.1 before\n          build 73.37 copy an unauthenticated failed-login username into system\n          logs. During a later diagnostic run, ns_monuploadd_err.pl mistakes a\n          crafted login record for a packet-engine failure and inserts\n          attacker-controlled text into a shell command as root. The diagnostic\n          can run up to 24 hours later. On a NetScaler Gateway with DTLS, the optional\n          CVE-2026-88772 trigger can restart the packet engine forcing the diagnostic run\n          to occur much sooner (around five minutes on a 13.1.x target).",
       "file": "https://raw.githubusercontent.com/rapid7/metasploit-framework/refs/heads/master/modules/exploits/freebsd/http/citrix_netscaler_cve_2026_88771.rb"
+    },
+    {
+      "source": "nuclei",
+      "name": "Citrix NetScaler ADC & Gateway - Command Injection",
+      "description": "Citrix NetScaler ADC and Gateway < 14.1-73.37, < 13.1-64.23 contain a command injection caused by improper input validation, letting unauthenticated attackers execute arbitrary commands remotely, exploit requires no authentication.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-88771.yaml"
     }
   ],
   "CVE-2026-88772": [
@@ -3009,6 +3015,14 @@
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-116485.yaml"
     }
   ],
+  "CVE-2026-116512": [
+    {
+      "source": "nuclei",
+      "name": "WordPress Project Manager Plugin <= 4.1.1 - Unauthenticated Remote Code Execution",
+      "description": "The Project Manager \u2013 AI Powered Project Management, Task Management, Kanban Board & Time Tracker plugin for WordPress is vulnerable to Remote Code Execution in all versions up to, and including, 4.1.1 via the 'id' parameter parameter. This is due to unsanitized 'id' parameter value concatenated directly into the pipe-delimited validation rule string, which is then split and each token invoked as a dynamic PHP function with no allowlist check. This makes it possible for unauthenticated attackers to execute code on the server. This is exploitable by unauthenticated attackers because WordPress core executes the route argument's validate_callback inside WP_REST_Server::dispatch() before the route's permission_callback is invoked, meaning the Project_Manage_Capability authorization gate is never reached on the vulnerable code path.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-116512.yaml"
+    }
+  ],
   "CVE-2026-116548": [
     {
       "source": "nuclei",
@@ -3295,6 +3309,14 @@
       "name": "Visual Composer <= 45.16.0 - Unauthenticated LFI",
       "description": "Visual Composer Website Builder for WordPress <= 45.16.0 contains a local file inclusion vulnerability caused by improper validation of the vcv-template parameter, letting unauthenticated attackers include and execute arbitrary files, exploit requires no authentication.\n",
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-12227.yaml"
+    }
+  ],
+  "CVE-2026-123044": [
+    {
+      "source": "nuclei",
+      "name": "ContentPen < 1.1.1 - API Key Disclosure",
+      "description": "ContentPen < 1.1.1 contains an information disclosure caused by its REST API key check writing the stored API key to the PHP error log on every failed authentication attempt, letting unauthenticated attackers recover the key from a publicly served wp-content/debug.log.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-123044.yaml"
     }
   ],
   "CVE-2026-123270": [
@@ -3697,6 +3719,14 @@
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-1357.yaml"
     }
   ],
+  "CVE-2026-136716": [
+    {
+      "source": "nuclei",
+      "name": "Drupal Core < 10.6.23, 11.3.23, 11.4.14 - Exposed Installer Access Bypass",
+      "description": "Drupal core before 10.6.23, 11.0.0 before 11.3.23, and 11.4.0 before 11.4.14 is affected by an improper check for unusual or exceptional conditions in the core installer (install.php). Sites left in an unusual or incomplete install state keep the installer remotely reachable, which can lead to site takeover. Sites that have already secured the installer are not vulnerable. This template sends a single GET request to the installer and reports hosts that still serve the interactive installer form instead of the \"already installed\" page.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-136716.yaml"
+    }
+  ],
   "CVE-2026-1368": [
     {
       "source": "nuclei",
@@ -3713,6 +3743,14 @@
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-13731.yaml"
     }
   ],
+  "CVE-2026-140348": [
+    {
+      "source": "nuclei",
+      "name": "PraisonAIUI <= 0.3.154 - Unprefixed Route Authentication Bypass",
+      "description": "PraisonAIUI before 0.3.155 protects /api/ routes when AUTH_ENFORCE is enabled but exposes the same session handlers at unprefixed routes without authentication.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-140348.yaml"
+    }
+  ],
   "CVE-2026-1405": [
     {
       "source": "nuclei",
@@ -3727,6 +3765,14 @@
       "name": "Realtyna Organic IDX/WPL <= 5.2.0 - Unauthenticated Arbitrary File Upload",
       "description": "Realtyna Organic IDX plugin + WPL Real Estate plugin for WordPress <= 5.2.0 contains an unrestricted file upload vulnerability caused by missing file type validation and static API credentials, letting unauthenticated attackers upload executable files and achieve remote code execution, exploit requires knowledge of static API credentials.\n",
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-14483.yaml"
+    }
+  ],
+  "CVE-2026-14491": [
+    {
+      "source": "nuclei",
+      "name": "WP Duplicate <= 1.1.11 - Path Traversal",
+      "description": "WP Duplicate <= 1.1.11 contains a path traversal caused by its sync request handler comparing the stored prod_key_random_id with a loose != check and passing the file_name value of the get_file_data action to fopen without validation, letting unauthenticated attackers who send the JSON boolean true as the key read arbitrary files on the server.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-14491.yaml"
     }
   ],
   "CVE-2026-14554": [
@@ -7209,6 +7255,14 @@
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-71427.yaml"
     }
   ],
+  "CVE-2026-72529": [
+    {
+      "source": "nuclei",
+      "name": "TrueConf server - Remote Code Execution (passive)",
+      "description": "TrueConf server 5.3.X to 5.3.9, 5.4.X to 5.4.9, 5.5.X to 5.5.5, and earlier contains a remote code execution caused by calling an undocumented function, letting remote unauthorized attackers execute arbitrary scripts, exploit requires network access to port 4307/TCP.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-72529.yaml"
+    }
+  ],
   "CVE-2026-72788": [
     {
       "source": "nuclei",
@@ -7343,6 +7397,14 @@
       "name": "mcp-atlassian - Unauthenticated Global Credential Fallback",
       "description": "mcp-atlassian before 0.22.0 permits requests without an Authorization header on its streamable HTTP transport when OAuth proxy authentication is not configured, and tool handlers can fall back to the operator's global Jira or Confluence credentials. Version 0.22.0 disables this fallback by default, but setting ALLOW_GLOBAL_CRED_FALLBACK=true retains the same unauthenticated exposure.\n",
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-77244.yaml"
+    }
+  ],
+  "CVE-2026-77295": [
+    {
+      "source": "nuclei",
+      "name": "MyMangaDB <= 2.7.1 - Database Export",
+      "description": "MyMangaDB <= 2.7.1 contains a missing authentication caused by the database export route having no auth dependency, letting unauthenticated attackers download the live SQLite database including user password hashes.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-77295.yaml"
     }
   ],
   "CVE-2026-77318": [
