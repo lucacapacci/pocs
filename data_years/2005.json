@@ -164,8 +164,8 @@
     },
     {
       "source": "exploitdb",
-      "name": "Snort 2.4.2 - Back Orifice Pre-Preprocessor Remote (2)",
-      "description": "Snort 2.4.2 - Back Orifice Pre-Preprocessor Remote (2)",
+      "name": "Snort 2.4.2 - Back Orifice Pre-Preprocessor Remote Buffer Overflow (2)",
+      "description": "Snort 2.4.2 - Back Orifice Pre-Preprocessor Remote Buffer Overflow (2)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/linux/remote/1314.rb"
     },
     {
@@ -176,8 +176,8 @@
     },
     {
       "source": "exploitdb",
-      "name": "Snort 2.4.2 - Back Orifice Pre-Preprocessor Remote (1)",
-      "description": "Snort 2.4.2 - Back Orifice Pre-Preprocessor Remote (1)",
+      "name": "Snort 2.4.2 - Back Orifice Pre-Preprocessor Remote Buffer Overflow (1)",
+      "description": "Snort 2.4.2 - Back Orifice Pre-Preprocessor Remote Buffer Overflow (1)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/remote/1313.c"
     }
   ],
@@ -294,14 +294,14 @@
     },
     {
       "source": "exploitdb",
-      "name": "AWStats 6.0 < 6.2 - 'configdir' Remote Command Execution (1)",
-      "description": "AWStats 6.0 < 6.2 - 'configdir' Remote Command Execution (1)",
+      "name": "AWStats 6.0 < 6.2 - 'configdir' Remote Command Injection (1)",
+      "description": "AWStats 6.0 < 6.2 - 'configdir' Remote Command Injection (1)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/cgi/webapps/772.c"
     },
     {
       "source": "exploitdb",
-      "name": "AWStats 6.0 < 6.2 - 'configdir' Remote Command Execution (2)",
-      "description": "AWStats 6.0 < 6.2 - 'configdir' Remote Command Execution (2)",
+      "name": "AWStats 6.0 < 6.2 - 'configdir' Remote Command Injection (2)",
+      "description": "AWStats 6.0 < 6.2 - 'configdir' Remote Command Injection (2)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/cgi/webapps/773.pl"
     },
     {
@@ -453,6 +453,12 @@
       "name": "XML-RPC Library 1.3.0 - 'xmlrpc.php' Remote Command Execution (2)",
       "description": "XML-RPC Library 1.3.0 - 'xmlrpc.php' Remote Command Execution (2)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/1084.pl"
+    },
+    {
+      "source": "nuclei",
+      "name": "PEAR XML_RPC <= 1.3.0 - PHP Eval Injection",
+      "description": "PEAR XML_RPC 1.3.0 and earlier evaluate XML-RPC parameter names without safe quoting, allowing injected PHP expressions to execute through an exposed XML-RPC endpoint.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2005/CVE-2005-1921.yaml"
     }
   ],
   "CVE-2005-2086": [
@@ -704,8 +710,8 @@
     },
     {
       "source": "exploitdb",
-      "name": "Microsoft Windows XP/2003 - Metafile 'Escape()' Code Execution (Metasploit)",
-      "description": "Microsoft Windows XP/2003 - Metafile 'Escape()' Code Execution (Metasploit)",
+      "name": "Microsoft Windows XP/2003 - Metafile 'Escape()' Remote Code Execution (RCE) (Metasploit)",
+      "description": "Microsoft Windows XP/2003 - Metafile 'Escape()' Remote Code Execution (RCE) (Metasploit)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/remote/1391.pm"
     },
     {
@@ -3246,8 +3252,8 @@
   "CVE-2005-0681": [
     {
       "source": "exploitdb",
-      "name": "Nokia Symbian 60 - 'BlueTooth Nickname' Remote Restart",
-      "description": "Nokia Symbian 60 - 'BlueTooth Nickname' Remote Restart",
+      "name": "Nokia Symbian 60 - 'BlueTooth Nickname' Remote Denial of Service (DoS)",
+      "description": "Nokia Symbian 60 - 'BlueTooth Nickname' Remote Denial of Service (DoS)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/hardware/dos/856.c"
     }
   ],
@@ -3772,8 +3778,8 @@
     },
     {
       "source": "exploitdb",
-      "name": "ARPUS/Ce - Local Buffer Overflow (setuid)",
-      "description": "ARPUS/Ce - Local Buffer Overflow (setuid)",
+      "name": "ARPUS/Ce - 'XAPPLRESLANGPATH' Local Buffer Overflow (setuid)",
+      "description": "ARPUS/Ce - 'XAPPLRESLANGPATH' Local Buffer Overflow (setuid)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/linux/local/974.pl"
     }
   ],
@@ -4140,8 +4146,8 @@
     },
     {
       "source": "exploitdb",
-      "name": "Ipswitch IMAP Server - LOGON Remote Stack Buffer Overflow",
-      "description": "Ipswitch IMAP Server - LOGON Remote Stack Buffer Overflow",
+      "name": "Ipswitch IMAP Server - 'LOGON' Remote Stack Buffer Overflow",
+      "description": "Ipswitch IMAP Server - 'LOGON' Remote Stack Buffer Overflow",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/remote/1035.c"
     }
   ],
@@ -7702,8 +7708,8 @@
   "CVE-2005-4318": [
     {
       "source": "exploitdb",
-      "name": "Limbo 1.0.4.2 - '_SERVER[REMOTE_ADDR]' Remote Code Injection / Remote Code Execution (RCE)",
-      "description": "Limbo 1.0.4.2 - '_SERVER[REMOTE_ADDR]' Remote Code Injection / Remote Code Execution (RCE)",
+      "name": "Limbo <= 1.0.4.2 - '_SERVER[REMOTE_ADDR]' Remote Code Injection / Remote Code Execution (RCE)",
+      "description": "Limbo <= 1.0.4.2 - '_SERVER[REMOTE_ADDR]' Remote Code Injection / Remote Code Execution (RCE)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/1373.php"
     }
   ],
@@ -13128,8 +13134,8 @@
   "CVE-2005-0419": [
     {
       "source": "exploitdb",
-      "name": "3CServer 1.1 (FTP Server) - Remote Buffer Overflow",
-      "description": "3CServer 1.1 (FTP Server) - Remote Buffer Overflow",
+      "name": "3Com 3CServer 1.1 (FTP Server) - 'STAT' Authenticated Remote SEH Buffer Overflow",
+      "description": "3Com 3CServer 1.1 (FTP Server) - 'STAT' Authenticated Remote SEH Buffer Overflow",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/remote/794.c"
     }
   ],

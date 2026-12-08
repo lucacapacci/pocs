@@ -3639,6 +3639,14 @@
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-130765.yaml"
     }
   ],
+  "CVE-2026-130789": [
+    {
+      "source": "nuclei",
+      "name": "Semantic MediaWiki 7.3.0 < 7.4.0 - Missing Authorization",
+      "description": "Semantic MediaWiki 7.3.0 before 7.4.0 contains a missing authorization caused by the smwtask check-query task only requiring the wiki-wide edit right, letting unauthenticated attackers run store queries against arbitrary titles.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-130789.yaml"
+    }
+  ],
   "CVE-2026-130841": [
     {
       "source": "nuclei",
@@ -3901,6 +3909,14 @@
       "name": "Welcart e-Commerce < 2.11.32 - SQL Injection",
       "description": "Welcart e-Commerce WordPress plugin < 2.11.32 contains a SQL injection caused by improper sanitization of values from imported CSV files, letting users with Editor role and above execute arbitrary SQL commands, exploit requires Editor or higher privileges.\n",
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-16065.yaml"
+    }
+  ],
+  "CVE-2026-16262": [
+    {
+      "source": "nuclei",
+      "name": "Estatik Real Estate Plugin < 4.3.3 - Authentication Bypass via Login CSRF (Missing OAuth State)",
+      "description": "The Estatik Real Estate Plugin for WordPress is vulnerable to Authentication Bypass via Login\nCSRF in all versions up to and including 4.3.2. The OAuth social login callback\n(Es_Auth::social_login() in class-auth-init.php:233) processes any GET request to\n/?auth_network=facebook-login-buttons&code=VALUE without validating a state parameter or\nverifying the code belongs to the current session. An attacker who registers on the target\nsite via Facebook OAuth can capture their own authorization code, deliver it to a victim\nvia a crafted link, and trigger wp_set_auth_cookie() with the attacker's user ID in the\nvictim's browser \u2014 logging the victim into the attacker's account silently. All subsequent\nvictim activity (saved properties, inquiry forms, search preferences) is visible to the attacker.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-16262.yaml"
     }
   ],
   "CVE-2026-16268": [
@@ -7501,6 +7517,14 @@
       "name": "WordPress FluentCRM <= 2.9.87 - Unauthenticated Blind SSRF",
       "description": "FluentCRM WordPress plugin <= 2.9.87 contains a blind server-side request forgery caused by improper validation of the 'SubscribeURL' parameter, letting unauthenticated attackers make arbitrary web requests, exploit requires unconfigured SES bounce handling key.\n",
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-7798.yaml"
+    }
+  ],
+  "CVE-2026-78006": [
+    {
+      "source": "nuclei",
+      "name": "The Events Calendar \u2264 6.17.4 - PHP Object Injection to RCE",
+      "description": "The Events Calendar WordPress plugin \u2264 6.17.4 contains an unauthenticated PHP Object Injection vulnerability exploitable via WordPress event comments when comments are enabled.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-78006.yaml"
     }
   ],
   "CVE-2026-80099": [

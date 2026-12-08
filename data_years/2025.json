@@ -973,6 +973,20 @@
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2025/CVE-2025-59528.yaml"
     }
   ],
+  "CVE-2025-8110": [
+    {
+      "source": "metasploit",
+      "name": "Gogs Git Repository Symlink .git/config Overwrite RCE (CVE-2025-8110)",
+      "description": "This module exploits CVE-2025-8110, an authenticated Remote Code Execution\n          vulnerability in Gogs git service. An authenticated attacker can:\n\n          1. Create a repository and push a symbolic link that points to .git/config\n          of another repository.\n          2. Use the Gogs API to overwrite the target config file through the symlink.\n          3. Inject a malicious sshCommand directive into .git/config.\n          4. Trigger execution when Gogs performs a Git operation that invokes SSH\n          transport, resulting in arbitrary command execution on the server.\n\n          This vulnerability affects Gogs <= 0.13.3 and stems from a path traversal\n          flaw in the content API that does not validate symlink targets before writing.",
+      "file": "https://raw.githubusercontent.com/rapid7/metasploit-framework/refs/heads/master/modules/exploits/multi/http/gogs_git_symlink_rce.rb"
+    },
+    {
+      "source": "nuclei",
+      "name": "Gogs <= 0.13.3 - Remote Code Execution",
+      "description": "Gogs self-hosted Git service versions 0.13.3 and earlier contain a critical symlink bypass vulnerability that circumvents the fix for CVE-2024-55947. Authenticated users can exploit improper symbolic link handling in the PutContents API to overwrite files outside the repository by committing a symlink pointing to sensitive targets, leading to remote code execution. As of December 2025, this remains an unpatched zero-day with active exploitation ongoing. Approximately 1,400 exposed Gogs instances exist, with over 700 showing signs of compromise. The vulnerability stems from the API writing to file paths without checking if targets are symlinks pointing outside the repository. Gogs maintainers are working on a fix.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2025/CVE-2025-8110.yaml"
+    }
+  ],
   "CVE-2025-50286": [
     {
       "source": "metasploit",
@@ -4233,6 +4247,14 @@
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2025/CVE-2025-15503.yaml"
     }
   ],
+  "CVE-2025-15521": [
+    {
+      "source": "nuclei",
+      "name": "The Academy LMS WordPress Plugin - Privilege Escalation",
+      "description": "The Academy LMS WordPress plugin <= 3.5.0 contains a privilege escalation vulnerability caused by improper user identity validation and reliance on a publicly-exposed nonce, letting unauthenticated attackers take over accounts by changing passwords.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2025/CVE-2025-15521.yaml"
+    }
+  ],
   "CVE-2025-1562": [
     {
       "source": "nuclei",
@@ -6479,14 +6501,6 @@
       "name": "Ditty < 3.1.58 - Server-Side Request Forgery",
       "description": "The plugin lacks authorization and authentication for requests to its displayItems endpoint, allowing unauthenticated visitors to make requests to arbitrary URLs. v3.1.57 attempted to fix the issue with a nonce check, however any authenticated users, such as subscriber can retrieve it.\n",
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2025/CVE-2025-8085.yaml"
-    }
-  ],
-  "CVE-2025-8110": [
-    {
-      "source": "nuclei",
-      "name": "Gogs <= 0.13.3 - Remote Code Execution",
-      "description": "Gogs self-hosted Git service versions 0.13.3 and earlier contain a critical symlink bypass vulnerability that circumvents the fix for CVE-2024-55947. Authenticated users can exploit improper symbolic link handling in the PutContents API to overwrite files outside the repository by committing a symlink pointing to sensitive targets, leading to remote code execution. As of December 2025, this remains an unpatched zero-day with active exploitation ongoing. Approximately 1,400 exposed Gogs instances exist, with over 700 showing signs of compromise. The vulnerability stems from the API writing to file paths without checking if targets are symlinks pointing outside the repository. Gogs maintainers are working on a fix.\n",
-      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2025/CVE-2025-8110.yaml"
     }
   ],
   "CVE-2025-8266": [
