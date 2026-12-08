@@ -752,8 +752,8 @@
     },
     {
       "source": "exploitdb",
-      "name": "Cisco Prime Infrastructure - Unauthenticated Remote Code Execution (RCE) (Metasploit)",
-      "description": "Cisco Prime Infrastructure - Unauthenticated Remote Code Execution (RCE) (Metasploit)",
+      "name": "Cisco Prime Infrastructure - Unauthenticated Arbitrary File Upload / Privilege Escalation / Remote Code Execution (RCE) (Metasploit)",
+      "description": "Cisco Prime Infrastructure - Unauthenticated Arbitrary File Upload / Privilege Escalation / Remote Code Execution (RCE) (Metasploit)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/remote/45555.rb"
     }
   ],
@@ -1668,21 +1668,21 @@
     },
     {
       "source": "exploitdb",
-      "name": "phpMyAdmin 4.8.1 - 'target' Authenticated Local File Inclusion (LFI) (1)",
-      "description": "phpMyAdmin 4.8.1 - 'target' Authenticated Local File Inclusion (LFI) (1)",
+      "name": "phpMyAdmin 4.8.1 - 'target' Authenticated Local File Inclusion (LFI) / Remote Code Execution (RCE)",
+      "description": "phpMyAdmin 4.8.1 - 'target' Authenticated Local File Inclusion (LFI) / Remote Code Execution (RCE)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/50457.py"
+    },
+    {
+      "source": "exploitdb",
+      "name": "phpMyAdmin 4.8.1 - 'target' Authenticated Local File Inclusion (LFI) / Remote Code Execution (RCE) (1)",
+      "description": "phpMyAdmin 4.8.1 - 'target' Authenticated Local File Inclusion (LFI) / Remote Code Execution (RCE) (1)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/44924.txt"
     },
     {
       "source": "exploitdb",
-      "name": "phpMyAdmin 4.8.1 - 'target' Authenticated Local File Inclusion (LFI) (2)",
-      "description": "phpMyAdmin 4.8.1 - 'target' Authenticated Local File Inclusion (LFI) (2)",
+      "name": "phpMyAdmin 4.8.1 - 'target' Authenticated Local File Inclusion (LFI) / Remote Code Execution (RCE) (2)",
+      "description": "phpMyAdmin 4.8.1 - 'target' Authenticated Local File Inclusion (LFI) / Remote Code Execution (RCE) (2)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/44928.txt"
-    },
-    {
-      "source": "exploitdb",
-      "name": "phpMyAdmin 4.8.1 - 'target' Authenticated Local File Inclusion (LFI) / Remote Code Execution (RCE)",
-      "description": "phpMyAdmin 4.8.1 - 'target' Authenticated Local File Inclusion (LFI) / Remote Code Execution (RCE)",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/50457.py"
     },
     {
       "source": "nuclei",
@@ -2006,8 +2006,8 @@
     },
     {
       "source": "exploitdb",
-      "name": "Blueimp's jQuery File Upload 9.22.0 - Arbitrary File Upload",
-      "description": "Blueimp's jQuery File Upload 9.22.0 - Arbitrary File Upload",
+      "name": "Blueimp's jQuery File Upload <= 9.22.0 - Arbitrary File Upload / Remote Code Execution (RCE)",
+      "description": "Blueimp's jQuery File Upload <= 9.22.0 - Arbitrary File Upload / Remote Code Execution (RCE)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/46182.c"
     },
     {
@@ -4390,8 +4390,8 @@
   "CVE-2018-6443": [
     {
       "source": "exploitdb",
-      "name": "Brocade Network Advisor 14.4.1 - Unauthenticated Remote Code Execution (RCE)",
-      "description": "Brocade Network Advisor 14.4.1 - Unauthenticated Remote Code Execution (RCE)",
+      "name": "Brocade Network Advisor 14.4.1 - Unauthenticated Hard-coded Credentials / Remote Code Execution (RCE)",
+      "description": "Brocade Network Advisor 14.4.1 - Unauthenticated Hard-coded Credentials / Remote Code Execution (RCE)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/java/webapps/46887.java"
     }
   ],
@@ -4500,8 +4500,8 @@
   "CVE-2018-8716": [
     {
       "source": "exploitdb",
-      "name": "WSO2 Carbon/WSO2 Dashboard Server 5.3.0 - Stored Cross-Site Scripting (XSS)",
-      "description": "WSO2 Carbon/WSO2 Dashboard Server 5.3.0 - Stored Cross-Site Scripting (XSS)",
+      "name": "WSO2 Carbon/WSO2 Dashboard Server 5.3.0 - Multiple Stored Cross-Site Scripting (XSS)",
+      "description": "WSO2 Carbon/WSO2 Dashboard Server 5.3.0 - Multiple Stored Cross-Site Scripting (XSS)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/java/webapps/44531.txt"
     }
   ],
@@ -4551,20 +4551,6 @@
       "name": "H2 Database 1.4.197 - Information Disclosure",
       "description": "H2 Database 1.4.197 - Information Disclosure",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/jsp/webapps/45105.py"
-    }
-  ],
-  "CVE-2018-5430": [
-    {
-      "source": "exploitdb",
-      "name": "JasperReports - Authenticated File Read",
-      "description": "JasperReports - Authenticated File Read",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/jsp/webapps/44623.txt"
-    },
-    {
-      "source": "nuclei",
-      "name": "TIBCO JasperReports Server <= 6.4.2 - Authenticated Local File Inclusion",
-      "description": "TIBCO JasperReports Server and JasperReports Server Community Edition through 6.4.2 are vulnerable to a directory traversal in their Spring Web Flows. The `page` parameter of `flow.html` is resolved to a JSP view without path sanitisation, and a trailing `;` suppresses the `.jsp` suffix the application appends. Any authenticated user, regardless of role, can read arbitrary files inside the web application such as `WEB-INF/web.xml`.\n",
-      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2018/CVE-2018-5430.yaml"
     }
   ],
   "CVE-2018-15740": [
@@ -4675,6 +4661,20 @@
       "name": "SearchBlox 8.6.7 - '/searchblox/api/rest/status' Unauthenticated Out-of-Band XML External Entity (XXE)",
       "description": "SearchBlox 8.6.7 - '/searchblox/api/rest/status' Unauthenticated Out-of-Band XML External Entity (XXE)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/jsp/webapps/44827.txt"
+    }
+  ],
+  "CVE-2018-5430": [
+    {
+      "source": "exploitdb",
+      "name": "TIBCO JasperReports - 'page' Authenticated Directory Traversal / Local File Inclusion (LFI)",
+      "description": "TIBCO JasperReports - 'page' Authenticated Directory Traversal / Local File Inclusion (LFI)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/jsp/webapps/44623.txt"
+    },
+    {
+      "source": "nuclei",
+      "name": "TIBCO JasperReports Server <= 6.4.2 - Authenticated Local File Inclusion",
+      "description": "TIBCO JasperReports Server and JasperReports Server Community Edition through 6.4.2 are vulnerable to a directory traversal in their Spring Web Flows. The `page` parameter of `flow.html` is resolved to a JSP view without path sanitisation, and a trailing `;` suppresses the `.jsp` suffix the application appends. Any authenticated user, regardless of role, can read arbitrary files inside the web application such as `WEB-INF/web.xml`.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2018/CVE-2018-5430.yaml"
     }
   ],
   "CVE-2018-6563": [
@@ -4938,24 +4938,24 @@
   "CVE-2018-13458": [
     {
       "source": "exploitdb",
-      "name": "Nagios Core <= 4.4.1 - Denial of Service (DoS)",
-      "description": "Nagios Core <= 4.4.1 - Denial of Service (DoS)",
+      "name": "Nagios Core <= 4.4.1 - 'qh_core'/'qh_help'/'qh_echo' Multiple NULL Pointer Dereferences",
+      "description": "Nagios Core <= 4.4.1 - 'qh_core'/'qh_help'/'qh_echo' Multiple NULL Pointer Dereferences",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/linux/dos/45082.txt"
     }
   ],
   "CVE-2018-13457": [
     {
       "source": "exploitdb",
-      "name": "Nagios Core <= 4.4.1 - Denial of Service (DoS)",
-      "description": "Nagios Core <= 4.4.1 - Denial of Service (DoS)",
+      "name": "Nagios Core <= 4.4.1 - 'qh_core'/'qh_help'/'qh_echo' Multiple NULL Pointer Dereferences",
+      "description": "Nagios Core <= 4.4.1 - 'qh_core'/'qh_help'/'qh_echo' Multiple NULL Pointer Dereferences",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/linux/dos/45082.txt"
     }
   ],
   "CVE-2018-13441": [
     {
       "source": "exploitdb",
-      "name": "Nagios Core <= 4.4.1 - Denial of Service (DoS)",
-      "description": "Nagios Core <= 4.4.1 - Denial of Service (DoS)",
+      "name": "Nagios Core <= 4.4.1 - 'qh_core'/'qh_help'/'qh_echo' Multiple NULL Pointer Dereferences",
+      "description": "Nagios Core <= 4.4.1 - 'qh_core'/'qh_help'/'qh_echo' Multiple NULL Pointer Dereferences",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/linux/dos/45082.txt"
     }
   ],
@@ -5162,14 +5162,14 @@
   "CVE-2018-17182": [
     {
       "source": "exploitdb",
-      "name": "Linux Kernel - VMA Use-After-Free (UAF) via Buggy 'vmacache_flush_all()' Fastpath Local Privilege Escalation (LPE)",
-      "description": "Linux Kernel - VMA Use-After-Free (UAF) via Buggy 'vmacache_flush_all()' Fastpath Local Privilege Escalation (LPE)",
+      "name": "Linux Kernel - 'vmacache_flush_all()' VMA Use-After-Free (UAF) / Local Privilege Escalation (LPE)",
+      "description": "Linux Kernel - 'vmacache_flush_all()' VMA Use-After-Free (UAF) / Local Privilege Escalation (LPE)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/linux/local/45497.txt"
     },
     {
       "source": "exploitdb",
-      "name": "Linux Kernel - VMA Use-After-Free (UAF) via Buggy 'vmacache_flush_all()' Fastpath Local Privilege Escalation (LPE)",
-      "description": "Linux Kernel - VMA Use-After-Free (UAF) via Buggy 'vmacache_flush_all()' Fastpath Local Privilege Escalation (LPE)",
+      "name": "Linux Kernel - 'vmacache_flush_all()' VMA Use-After-Free (UAF) / Local Privilege Escalation (LPE)",
+      "description": "Linux Kernel - 'vmacache_flush_all()' VMA Use-After-Free (UAF) / Local Privilege Escalation (LPE)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/linux/local/45497.txt"
     }
   ],
@@ -5612,8 +5612,8 @@
   "CVE-2018-4090": [
     {
       "source": "exploitdb",
-      "name": "Apple macOS < 10.13.3 - 'sysctl_vfs_generic_conf' Stack Leak Through Struct Padding",
-      "description": "Apple macOS < 10.13.3 - 'sysctl_vfs_generic_conf' Stack Leak Through Struct Padding",
+      "name": "Apple macOS < 10.13.3 - 'sysctl_vfs_generic_conf' Kernel Stack Information Disclosure",
+      "description": "Apple macOS < 10.13.3 - 'sysctl_vfs_generic_conf' Kernel Stack Information Disclosure",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/macos/dos/43923.c"
     }
   ],
@@ -5974,8 +5974,8 @@
   "CVE-2018-12584": [
     {
       "source": "exploitdb",
-      "name": "reSIProcate 1.10.2 - Heap Buffer Overflow",
-      "description": "reSIProcate 1.10.2 - Heap Buffer Overflow",
+      "name": "reSIProcate <= 1.10.2 - 'ConnectionBase::preparseNewBytes' Heap Buffer Overflow",
+      "description": "reSIProcate <= 1.10.2 - 'ConnectionBase::preparseNewBytes' Heap Buffer Overflow",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/dos/45174.txt"
     }
   ],
@@ -7482,14 +7482,14 @@
   "CVE-2018-7602": [
     {
       "source": "exploitdb",
-      "name": "Drupal < 7.58 - 'Drupalgeddon3' Authenticated Remote Code (Metasploit)",
-      "description": "Drupal < 7.58 - 'Drupalgeddon3' Authenticated Remote Code (Metasploit)",
+      "name": "Drupal < 7.58 - 'Drupalgeddon3' Authenticated Remote Code Execution (RCE) (Metasploit)",
+      "description": "Drupal < 7.58 - 'Drupalgeddon3' Authenticated Remote Code Execution (RCE) (Metasploit)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/44557.rb"
     },
     {
       "source": "exploitdb",
-      "name": "Drupal < 7.58 - 'Drupalgeddon3' Authenticated Remote Code (Metasploit)",
-      "description": "Drupal < 7.58 - 'Drupalgeddon3' Authenticated Remote Code (Metasploit)",
+      "name": "Drupal < 7.58 - 'Drupalgeddon3' Authenticated Remote Code Execution (RCE) (Metasploit)",
+      "description": "Drupal < 7.58 - 'Drupalgeddon3' Authenticated Remote Code Execution (RCE) (Metasploit)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/44557.rb"
     },
     {
@@ -9405,6 +9405,30 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/45801.txt"
     }
   ],
+  "CVE-2018-15142": [
+    {
+      "source": "exploitdb",
+      "name": "OpenEMR 5.0.1.3 - 'import_template.php' Authenticated Arbitrary File Read / Arbitrary File Write / Arbitrary File Deletion",
+      "description": "OpenEMR 5.0.1.3 - 'import_template.php' Authenticated Arbitrary File Read / Arbitrary File Write / Arbitrary File Deletion",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/45202.txt"
+    }
+  ],
+  "CVE-2018-15141": [
+    {
+      "source": "exploitdb",
+      "name": "OpenEMR 5.0.1.3 - 'import_template.php' Authenticated Arbitrary File Read / Arbitrary File Write / Arbitrary File Deletion",
+      "description": "OpenEMR 5.0.1.3 - 'import_template.php' Authenticated Arbitrary File Read / Arbitrary File Write / Arbitrary File Deletion",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/45202.txt"
+    }
+  ],
+  "CVE-2018-15140": [
+    {
+      "source": "exploitdb",
+      "name": "OpenEMR 5.0.1.3 - 'import_template.php' Authenticated Arbitrary File Read / Arbitrary File Write / Arbitrary File Deletion",
+      "description": "OpenEMR 5.0.1.3 - 'import_template.php' Authenticated Arbitrary File Read / Arbitrary File Write / Arbitrary File Deletion",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/45202.txt"
+    }
+  ],
   "CVE-2018-15139": [
     {
       "source": "exploitdb",
@@ -9417,30 +9441,6 @@
       "name": "OpenEMR 5.0.1.3 - 'manage_site_files' Authenticated Remote Code Execution (RCE) (2)",
       "description": "OpenEMR 5.0.1.3 - 'manage_site_files' Authenticated Remote Code Execution (RCE) (2)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/50122.rb"
-    }
-  ],
-  "CVE-2018-15142": [
-    {
-      "source": "exploitdb",
-      "name": "OpenEMR 5.0.1.3 - Authenticated Arbitrary File Actions",
-      "description": "OpenEMR 5.0.1.3 - Authenticated Arbitrary File Actions",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/45202.txt"
-    }
-  ],
-  "CVE-2018-15141": [
-    {
-      "source": "exploitdb",
-      "name": "OpenEMR 5.0.1.3 - Authenticated Arbitrary File Actions",
-      "description": "OpenEMR 5.0.1.3 - Authenticated Arbitrary File Actions",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/45202.txt"
-    }
-  ],
-  "CVE-2018-15140": [
-    {
-      "source": "exploitdb",
-      "name": "OpenEMR 5.0.1.3 - Authenticated Arbitrary File Actions",
-      "description": "OpenEMR 5.0.1.3 - Authenticated Arbitrary File Actions",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/45202.txt"
     }
   ],
   "CVE-2018-15152": [
@@ -10104,8 +10104,8 @@
   "CVE-2018-12519": [
     {
       "source": "exploitdb",
-      "name": "ShopNx 1 - Arbitrary File Upload",
-      "description": "ShopNx 1 - Arbitrary File Upload",
+      "name": "ShopNx 1 - 'Avatar' Authenticated Arbitrary File Upload",
+      "description": "ShopNx 1 - 'Avatar' Authenticated Arbitrary File Upload",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/44978.txt"
     }
   ],
@@ -11302,8 +11302,8 @@
   "CVE-2018-20782": [
     {
       "source": "exploitdb",
-      "name": "WordPress Plugin WooCommerce GloBee Payment Gateway <= 1.1.1 - GloBee (cryptocurrency) Payment Gateway 1.1.1 - Payment Bypass / Unauthorized Order Status Spoofing",
-      "description": "WordPress Plugin WooCommerce GloBee Payment Gateway <= 1.1.1 - GloBee (cryptocurrency) Payment Gateway 1.1.1 - Payment Bypass / Unauthorized Order Status Spoofing",
+      "name": "WordPress Plugin WooCommerce GloBee Payment Gateway <= 1.1.1 - 'ipn_callback()' Unauthenticated Payment Bypass / Unauthorized Order Status Spoofing",
+      "description": "WordPress Plugin WooCommerce GloBee Payment Gateway <= 1.1.1 - 'ipn_callback()' Unauthenticated Payment Bypass / Unauthorized Order Status Spoofing",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/46414.php"
     }
   ],
@@ -11988,8 +11988,8 @@
   "CVE-2018-0770": [
     {
       "source": "exploitdb",
-      "name": "Microsoft Edge Chakra JIT - 'GlobOpt::OptTagChecks' Must Consider IsLoopPrePass Properly (2)",
-      "description": "Microsoft Edge Chakra JIT - 'GlobOpt::OptTagChecks' Must Consider IsLoopPrePass Properly (2)",
+      "name": "Microsoft Edge Chakra JIT - 'GlobOpt::OptTagChecks' Type Confusion (2)",
+      "description": "Microsoft Edge Chakra JIT - 'GlobOpt::OptTagChecks' Type Confusion (2)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/dos/44075.txt"
     }
   ],
@@ -12808,14 +12808,14 @@
   "CVE-2018-5410": [
     {
       "source": "exploitdb",
-      "name": "Dokany 1.2.0.1000 - Stack-Based Buffer Overflow Local Privilege Escalation (LPE)",
-      "description": "Dokany 1.2.0.1000 - Stack-Based Buffer Overflow Local Privilege Escalation (LPE)",
+      "name": "Dokany 1.2.0.1000 - 'dokan1.sys' Stack Buffer Overflow / Local Privilege Escalation (LPE)",
+      "description": "Dokany 1.2.0.1000 - 'dokan1.sys' Stack Buffer Overflow / Local Privilege Escalation (LPE)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/local/46155.c"
     },
     {
       "source": "exploitdb",
-      "name": "Dokany 1.2.0.1000 - Stack-Based Buffer Overflow Local Privilege Escalation (LPE)",
-      "description": "Dokany 1.2.0.1000 - Stack-Based Buffer Overflow Local Privilege Escalation (LPE)",
+      "name": "Dokany 1.2.0.1000 - 'dokan1.sys' Stack Buffer Overflow / Local Privilege Escalation (LPE)",
+      "description": "Dokany 1.2.0.1000 - 'dokan1.sys' Stack Buffer Overflow / Local Privilege Escalation (LPE)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/local/46155.c"
     }
   ],
@@ -12888,8 +12888,8 @@
     },
     {
       "source": "exploitdb",
-      "name": "System Shield 5.0.0.136 - Local Privilege Escalation (LPE)",
-      "description": "System Shield 5.0.0.136 - Local Privilege Escalation (LPE)",
+      "name": "iolo System Shield 5.0.0.136 - 'amp.sys' Arbitrary Write / Local Privilege Escalation (LPE)",
+      "description": "iolo System Shield 5.0.0.136 - 'amp.sys' Arbitrary Write / Local Privilege Escalation (LPE)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/local/43929.c"
     }
   ],
@@ -12909,20 +12909,20 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/local/46093.txt"
     }
   ],
+  "CVE-2018-6606": [
+    {
+      "source": "exploitdb",
+      "name": "MalwareFox AntiMalware 2.74.0.150 - 'zam64.sys' Local Privilege Escalation (LPE)",
+      "description": "MalwareFox AntiMalware 2.74.0.150 - 'zam64.sys' Local Privilege Escalation (LPE)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/local/43987.c"
+    }
+  ],
   "CVE-2018-6593": [
     {
       "source": "exploitdb",
       "name": "MalwareFox AntiMalware 2.74.0.150 - 'ZAM_MiniFilter_CommPort' Local Privilege Escalation (LPE)",
       "description": "MalwareFox AntiMalware 2.74.0.150 - 'ZAM_MiniFilter_CommPort' Local Privilege Escalation (LPE)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/local/43973.c"
-    }
-  ],
-  "CVE-2018-6606": [
-    {
-      "source": "exploitdb",
-      "name": "MalwareFox AntiMalware 2.74.0.150 - Local Privilege Escalation (LPE)",
-      "description": "MalwareFox AntiMalware 2.74.0.150 - Local Privilege Escalation (LPE)",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/local/43987.c"
     }
   ],
   "CVE-2018-6757": [
@@ -13338,8 +13338,8 @@
   "CVE-2018-5262": [
     {
       "source": "exploitdb",
-      "name": "DiskBoss Enterprise <= 8.8.16 - Remote Buffer Overflow",
-      "description": "DiskBoss Enterprise <= 8.8.16 - Remote Buffer Overflow",
+      "name": "DiskBoss Enterprise <= 8.8.16 - Unauthenticated Remote Buffer Overflow",
+      "description": "DiskBoss Enterprise <= 8.8.16 - Unauthenticated Remote Buffer Overflow",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/remote/43478.py"
     }
   ],
@@ -13990,14 +13990,14 @@
   "CVE-2018-25265": [
     {
       "source": "exploitdb",
-      "name": "Lizardsystems LanSpy 2.0.1.159 - SEH Egghunter Buffer Overflow",
-      "description": "Lizardsystems LanSpy 2.0.1.159 - SEH Egghunter Buffer Overflow",
+      "name": "Lizardsystems LanSpy 2.0.1.159 - Local SEH Egghunter Buffer Overflow",
+      "description": "Lizardsystems LanSpy 2.0.1.159 - Local SEH Egghunter Buffer Overflow",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows_x86/local/46018.py"
     },
     {
       "source": "exploitdb",
-      "name": "Lizardsystems LanSpy 2.0.1.159 - SEH Egghunter Buffer Overflow",
-      "description": "Lizardsystems LanSpy 2.0.1.159 - SEH Egghunter Buffer Overflow",
+      "name": "Lizardsystems LanSpy 2.0.1.159 - Local SEH Egghunter Buffer Overflow",
+      "description": "Lizardsystems LanSpy 2.0.1.159 - Local SEH Egghunter Buffer Overflow",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows_x86/local/46018.py"
     }
   ],

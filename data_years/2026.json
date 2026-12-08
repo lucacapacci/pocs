@@ -2775,6 +2775,14 @@
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-109367.yaml"
     }
   ],
+  "CVE-2026-109586": [
+    {
+      "source": "nuclei",
+      "name": "WP STAGING - Authorization Bypass",
+      "description": "WP STAGING WordPress plugin <= 4.17.0 contains an authorization bypass caused by improper REST URL detection in showLoginForm(), letting unauthenticated attackers access staging site content by appending an empty rest_route parameter, exploit requires staging site login gate active.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-109586.yaml"
+    }
+  ],
   "CVE-2026-109619": [
     {
       "source": "nuclei",
@@ -3719,6 +3727,14 @@
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-1357.yaml"
     }
   ],
+  "CVE-2026-136113": [
+    {
+      "source": "nuclei",
+      "name": "Hello Clever Gateway for WooCommerce <= 1.8.4 - SQL Injection",
+      "description": "Hello Clever Gateway for WooCommerce through 1.8.4 interpolates the unauthenticated categories REST API search parameter into an SQL query without parameterization.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-136113.yaml"
+    }
+  ],
   "CVE-2026-136716": [
     {
       "source": "nuclei",
@@ -4029,6 +4045,14 @@
       "name": "Tutor LMS < 4.0.6 - Unauthenticated Arbitrary PHP Function Invocation",
       "description": "Tutor LMS WordPress plugin < 4.0.6 contains a template injection caused by insufficient prevention of request data overwriting internal variables during template rendering, letting unauthenticated attackers invoke arbitrary zero-argument PHP functions and receive their output.\n",
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-19092.yaml"
+    }
+  ],
+  "CVE-2026-19264": [
+    {
+      "source": "nuclei",
+      "name": "Postiz < 2.22.1 - Unauthenticated Arbitrary File Read",
+      "description": "Postiz before 2.22.1 is vulnerable to unauthenticated arbitrary file read via the `/uploads` media-serving route. URL-encoded path separators survive Next.js route matching and are decoded only once they reach the handler, which joins the user-supplied path onto the local upload directory without normalization (apps/frontend/src/app/(app)/api/uploads/[[...path]]/route.ts). An unauthenticated attacker can traverse out of the upload directory and read arbitrary files from the host when STORAGE_PROVIDER is set to `local` (the default shipped in .env.example).\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-19264.yaml"
     }
   ],
   "CVE-2026-19478": [
@@ -7466,7 +7490,7 @@
   "CVE-2026-77806": [
     {
       "source": "nuclei",
-      "name": "SPIP < 4.4.22 - Unauthenticated RCE",
+      "name": "SPIP < 4.4.21 - Unauthenticated RCE",
       "description": "SPIP < 4.4.21 contains a remote code execution caused by mishandling of the X-Spip-Filtre HTTP request header in analyse_resultat_skel, letting unauthenticated remote attackers execute arbitrary code.\n",
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-77806.yaml"
     }
@@ -7485,6 +7509,14 @@
       "name": "Newfold WordPress Plugins - Unauthenticated Admin Bypass via Empty HMAC Secret",
       "description": "Newfold Digital WordPress plugins bundling wp-module-data <=2.9.4 allow unauthenticated attackers to forge a valid Bearer token and gain WordPress administrator access. The authenticate() method (hooked on rest_authentication_errors) computes: token = sha256(sha256(wp_json_encode({method,url,body,timestamp})) + sha256(strrev(get_auth_token()))) On sites not connected to Hiive, get_auth_token() returns false; PHP coerces strrev(false) to strrev('') = '', so the HMAC salt collapses to the public constant sha256('') = e3b0c44... All other inputs are attacker-controlled, enabling offline token forgery without any secret knowledge.\n",
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-80099.yaml"
+    }
+  ],
+  "CVE-2026-80325": [
+    {
+      "source": "nuclei",
+      "name": "PingIDM - Incorrect Permission Assignment",
+      "description": "Incorrect Permission Assignment for Critical Resource vulnerability in PingIDM allows an authenticated user to use policy object validation to execute arbitrary scripts on the IDM server. This could allow a user to gain unauthorized control over the application.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-80325.yaml"
     }
   ],
   "CVE-2026-8037": [

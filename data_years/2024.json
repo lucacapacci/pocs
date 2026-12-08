@@ -5313,6 +5313,14 @@
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2024/CVE-2024-31982.yaml"
     }
   ],
+  "CVE-2024-32005": [
+    {
+      "source": "nuclei",
+      "name": "NiceGUI < 1.4.21 - Local File Inclusion",
+      "description": "NiceGUI contains a file inclusion caused by unsanitized resource file requests in the leaflet component, letting attackers read arbitrary files on the backend filesystem, exploit requires access to the leaflet website.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2024/CVE-2024-32005.yaml"
+    }
+  ],
   "CVE-2024-32114": [
     {
       "source": "nuclei",
@@ -5471,6 +5479,14 @@
       "name": "Lobe Chat <= v0.150.5 - Server-Side Request Forgery",
       "description": "Lobe Chat is a chatbot framework that supports speech synthesis, multimodal, and extensible Function Call plugin system. Prior to 0.150.6, lobe-chat had an unauthorized Server-Side Request Forgery vulnerability in the /api/proxy endpoint. An attacker can construct malicious requests to cause Server-Side Request Forgery without logging in, attack intranet services, and leak sensitive information.\n",
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2024/CVE-2024-32964.yaml"
+    }
+  ],
+  "CVE-2024-32982": [
+    {
+      "source": "nuclei",
+      "name": "Litestar - Static Files Path Traversal",
+      "description": "The static file router in Litestar 2.0.0 before 2.6.4, 2.7.x before 2.7.2 and 2.8.x before 2.8.3, and in Starlite 1.37.0 before 1.51.16, validates the requested path with commonpath() before resolving ../ sequences. An unauthenticated attacker can read files outside the static directory, such as /etc/passwd.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2024/CVE-2024-32982.yaml"
     }
   ],
   "CVE-2024-3300": [
@@ -6775,6 +6791,14 @@
       "name": "SiYuan 3.1.11 - SQL Injection via searchHistory",
       "description": "Siyuan 3.1.11 contains a sql_injection caused by unsanitized input in the notebook parameter of /searchHistory, letting attackers execute arbitrary SQL commands, exploit requires sending crafted input.\n",
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2024/CVE-2024-53504.yaml"
+    }
+  ],
+  "CVE-2024-53507": [
+    {
+      "source": "nuclei",
+      "name": "SiYuan 3.1.11 - SQL Injection",
+      "description": "Siyuan 3.1.11 contains a sql_injection caused by unsanitized input in /getHistoryItems, letting attackers execute arbitrary SQL commands, exploit requires crafted input.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2024/CVE-2024-53507.yaml"
     }
   ],
   "CVE-2024-53704": [
