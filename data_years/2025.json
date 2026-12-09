@@ -83,6 +83,20 @@
       "file": "https://raw.githubusercontent.com/rapid7/metasploit-framework/refs/heads/master/modules/auxiliary/gather/crushftp_authbypass_cve_2025_2825.rb"
     }
   ],
+  "CVE-2025-57231": [
+    {
+      "source": "metasploit",
+      "name": "Docmost Arbitrary File Read (CVE-2025-57231)",
+      "description": "This module exploits an arbitrary file read vulnerability in Docmost versions from 0.2.1 to 0.21.0.\n          Docmost does not validate file paths sent to the /api/attachments/img/avatar endpoint. This endpoint is publicly accessible without any authentication.\n          This allows unauthenticated attackers to access the vulnerable endpoint directly and read arbitrary files on the server.\n\n          The vulnerability has been patched in version 0.22.0.",
+      "file": "https://raw.githubusercontent.com/rapid7/metasploit-framework/refs/heads/master/modules/auxiliary/gather/docmost_fileread_cve_2025_57231.rb"
+    },
+    {
+      "source": "nuclei",
+      "name": "Docmost 0.2.1-0.21.0 - Arbitrary File Read",
+      "description": "Docmost v0.21.0 contains a path traversal caused by improper handling of avatar attachments, letting unauthenticated attackers disclose local files via a POST request on a public URL.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2025/CVE-2025-57231.yaml"
+    }
+  ],
   "CVE-2025-66039": [
     {
       "source": "metasploit",
@@ -2382,8 +2396,8 @@
   "CVE-2025-10666": [
     {
       "source": "exploitdb",
-      "name": "D-Link DIR-825 Rev.B 2.10 - 'countdown_time' Stack Buffer Overflow (PoC)",
-      "description": "D-Link DIR-825 Rev.B 2.10 - 'countdown_time' Stack Buffer Overflow (PoC)",
+      "name": "D-Link DIR-825 Rev.B 2.10 - 'countdown_time' Stack Buffer Overflow Crash (PoC)",
+      "description": "D-Link DIR-825 Rev.B 2.10 - 'countdown_time' Stack Buffer Overflow Crash (PoC)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/hardware/52469.py"
     }
   ],
@@ -4053,6 +4067,14 @@
       "name": "WP Directory Kit <= 1.4.3 - Unauthenticated SQL Injection",
       "description": "The WP Directory Kit plugin for WordPress is vulnerable to SQL Injection via the 'columns_search' parameter of the select_2_ajax() function in all versions up to, and including, 1.4.3 due to insufficient escaping on the user supplied parameter and lack of sufficient preparation on the existing SQL query. This makes it possible for unauthenticated attackers to append additional SQL queries into already existing queries that can be used to extract sensitive information from the database.\n",
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2025/CVE-2025-13138.yaml"
+    }
+  ],
+  "CVE-2025-13206": [
+    {
+      "source": "nuclei",
+      "name": "GiveWP <= 4.13.0 - Donor Name Stored Cross-Site Scripting",
+      "description": "The GiveWP donation plugin for WordPress through 4.13.0 is vulnerable to stored Cross-Site Scripting via the donor name. An unauthenticated attacker can submit a donation with a crafted first name that breaks out of the single-quoted avatar img \"alt\" attribute rendered by the [give_donor_wall] shortcode (the Gravatar avatar branch of templates/shortcode-donor-wall.php). The donor name is only tag-stripped, not attribute-escaped, so a value such as \"x' onload='alert(document.domain)\" executes for every visitor of the donor wall. Avatars must be enabled and the donor email must resolve to a valid Gravatar.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2025/CVE-2025-13206.yaml"
     }
   ],
   "CVE-2025-1323": [
@@ -5919,14 +5941,6 @@
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2025/CVE-2025-5701.yaml"
     }
   ],
-  "CVE-2025-57231": [
-    {
-      "source": "nuclei",
-      "name": "Docmost 0.2.1-0.21.0 - Arbitrary File Read",
-      "description": "Docmost v0.21.0 contains a path traversal caused by improper handling of avatar attachments, letting unauthenticated attackers disclose local files via a POST request on a public URL.\n",
-      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2025/CVE-2025-57231.yaml"
-    }
-  ],
   "CVE-2025-57618": [
     {
       "source": "nuclei",
@@ -6565,14 +6579,6 @@
       "name": "Featured Image from URL (FIFU) <= 5.2.7 - Unauthenticated Information Exposure via Log File",
       "description": "The Featured Image from URL (FIFU) plugin for WordPress is vulnerable to Sensitive Information Exposure in all versions up to, and including, 5.2.7 through publicly exposed log files. This makes it possible for unauthenticated attackers to view potentially sensitive information contained in the exposed log files.\n",
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2025/CVE-2025-9985.yaml"
-    }
-  ],
-  "CVE-2025-13206": [
-    {
-      "source": "nuclei",
-      "name": "GiveWP <= 4.13.0 - Donor Name Stored Cross-Site Scripting",
-      "description": "The GiveWP donation plugin for WordPress through 4.13.0 is vulnerable to stored Cross-Site Scripting via the donor name. An unauthenticated attacker can submit a donation with a crafted first name that breaks out of the single-quoted avatar img \"alt\" attribute rendered by the [give_donor_wall] shortcode (the Gravatar avatar branch of templates/shortcode-donor-wall.php). The donor name is only tag-stripped, not attribute-escaped, so a value such as \"x' onload='alert(document.domain)\" executes for every visitor of the donor wall. Avatars must be enabled and the donor email must resolve to a valid Gravatar.\n",
-      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2025-13206.yaml"
     }
   ],
   "CVE-2025-25256": [

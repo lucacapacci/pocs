@@ -7550,6 +7550,73 @@
       }
     ]
   },
+  "auxiliary_admin/ldap/kerberloss": {
+    "name": "KerberLoss Active Directory SPN Confusion",
+    "fullname": "auxiliary/admin/ldap/kerberloss",
+    "aliases": [],
+    "rank": 300,
+    "disclosure_date": "2026-03-10",
+    "type": "auxiliary",
+    "author": [
+      "Shai Laron",
+      "Elliot Belt",
+      "adilalperenciftci"
+    ],
+    "description": "This module audits for and exercises the KerberLoss service principal name (SPN)\n          comparison inconsistency in Active Directory. A user with permission to write the\n          servicePrincipalName attribute of another account can add an SPN containing a\n          comparison-ignorable Unicode character. On affected domain controllers, a request\n          for the visually identical SPN can resolve to the modified account or become\n          ambiguous, enabling service impersonation or authentication downgrade conditions.\n\n          The AUDIT action is read-only. CHECK uses a random, non-service probe SPN and removes\n          it in an ensure block. HIJACK adds the selected value and leaves it in place only when\n          LDAP resolution is effective. CLEANUP removes that exact value. LDAP resolution alone\n          does not prove that a Kerberos service ticket can be decrypted by the target account.",
+    "references": [
+      "CVE-2026-25177",
+      "URL-https://www.semperis.com/blog/identity-crisis-novel-vulnerabilities-leading-to-kerberos-downgrade-dos-and-full-domain-takeover/",
+      "URL-https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-25177",
+      "URL-https://felixbillieres.github.io/posts/kerberloss-cve-2026-25177/"
+    ],
+    "platform": "",
+    "arch": "",
+    "rport": 389,
+    "autofilter_ports": [],
+    "autofilter_services": [],
+    "targets": null,
+    "mod_time": "2026-11-10 01:49:38 +0000",
+    "path": "/modules/auxiliary/admin/ldap/kerberloss.rb",
+    "is_install_path": true,
+    "ref_name": "admin/ldap/kerberloss",
+    "check": false,
+    "post_auth": false,
+    "default_credential": false,
+    "notes": {
+      "Stability": [
+        "crash-safe"
+      ],
+      "Reliability": [
+        "repeatable-session"
+      ],
+      "SideEffects": [
+        "ioc-in-logs",
+        "config-changes"
+      ]
+    },
+    "session_types": [
+      "ldap"
+    ],
+    "needs_cleanup": false,
+    "actions": [
+      {
+        "name": "AUDIT",
+        "description": "Read the target SPNs and current owners of the requested SPN"
+      },
+      {
+        "name": "CHECK",
+        "description": "Use and remove a random probe SPN to test comparison behavior"
+      },
+      {
+        "name": "CLEANUP",
+        "description": "Remove the exact hidden-character SPN from the target account"
+      },
+      {
+        "name": "HIJACK",
+        "description": "Add a hidden-character SPN to the target account"
+      }
+    ]
+  },
   "auxiliary_admin/ldap/ldap_object_attribute": {
     "name": "LDAP Update Object",
     "fullname": "auxiliary/admin/ldap/ldap_object_attribute",
@@ -22928,6 +22995,63 @@
       ],
       "SideEffects": [
         "unknown-side-effects"
+      ]
+    },
+    "session_types": false,
+    "needs_cleanup": false,
+    "actions": []
+  },
+  "auxiliary_gather/docmost_fileread_cve_2025_57231": {
+    "name": "Docmost Arbitrary File Read (CVE-2025-57231)",
+    "fullname": "auxiliary/gather/docmost_fileread_cve_2025_57231",
+    "aliases": [],
+    "rank": 300,
+    "disclosure_date": "2025-07-28",
+    "type": "auxiliary",
+    "author": [
+      "Balachandar Gowrisankar"
+    ],
+    "description": "This module exploits an arbitrary file read vulnerability in Docmost versions from 0.2.1 to 0.21.0.\n          Docmost does not validate file paths sent to the /api/attachments/img/avatar endpoint. This endpoint is publicly accessible without any authentication.\n          This allows unauthenticated attackers to access the vulnerable endpoint directly and read arbitrary files on the server.\n\n          The vulnerability has been patched in version 0.22.0.",
+    "references": [
+      "CVE-2025-57231",
+      "GHSA-59m3-fj8c-996g",
+      "URL-https://www.artresilia.com/docmost-v0-21-0-cve-2025-57231-unauthenticated-file-path-traversal"
+    ],
+    "platform": "",
+    "arch": "",
+    "rport": 3000,
+    "autofilter_ports": [
+      80,
+      8080,
+      443,
+      8000,
+      8888,
+      8880,
+      8008,
+      3000,
+      8443
+    ],
+    "autofilter_services": [
+      "http",
+      "https"
+    ],
+    "targets": null,
+    "mod_time": "2026-12-08 15:40:19 +0000",
+    "path": "/modules/auxiliary/gather/docmost_fileread_cve_2025_57231.rb",
+    "is_install_path": true,
+    "ref_name": "gather/docmost_fileread_cve_2025_57231",
+    "check": false,
+    "post_auth": false,
+    "default_credential": false,
+    "notes": {
+      "Reliability": [
+        "repeatable-session"
+      ],
+      "Stability": [
+        "crash-safe"
+      ],
+      "SideEffects": [
+        "ioc-in-logs"
       ]
     },
     "session_types": false,
@@ -47427,6 +47551,63 @@
         "ioc-in-logs"
       ],
       "Reliability": []
+    },
+    "session_types": false,
+    "needs_cleanup": false,
+    "actions": []
+  },
+  "auxiliary_scanner/http/vllm_anthropic_info_leak": {
+    "name": "vLLM Anthropic Router Heap-Address Information Leak Scanner",
+    "fullname": "auxiliary/scanner/http/vllm_anthropic_info_leak",
+    "aliases": [],
+    "rank": 300,
+    "disclosure_date": "2026-06-11",
+    "type": "auxiliary",
+    "author": [
+      "Kenneth LaCroix"
+    ],
+    "description": "This module detects vLLM servers affected by CVE-2026-54236, an\n          incomplete fix for CVE-2026-22778. The original fix added\n          sanitize_message to the OpenAI router's exception handlers so a\n          malformed image no longer leaks the Pillow BytesIO object repr\n          (\"<_io.BytesIO object at 0x...>\", a live heap address). However the\n          Anthropic-compatible router (/v1/messages, added in early 2026) and the\n          speech-to-text endpoints echo str(exc) directly, so the same malformed\n          image still leaks the heap address verbatim through those paths. The\n          leak weakens ASLR and is the entry primitive of the CVE-2026-22778 RCE\n          chain. All versions up to and including 0.23.0 are affected; no fixed\n          release was available at disclosure.\n\n          The module auto-detects the served model via /v1/models and sends a\n          single benign request to /v1/messages containing a deliberately\n          malformed base64 image. A leaked \"0x\" heap address is reported\n          vulnerable; a sanitized message or an absent endpoint is reported safe.\n          The probe never reaches the downstream heap-overflow code path.",
+    "references": [
+      "CVE-2026-54236",
+      "CVE-2026-22778",
+      "GHSA-hgg8-fqqc-vfmw",
+      "URL-https://advisories.gitlab.com/pypi/vllm/CVE-2026-54236/",
+      "URL-https://github.com/vllm-project/vllm/pull/45119"
+    ],
+    "platform": "",
+    "arch": "",
+    "rport": 8000,
+    "autofilter_ports": [
+      80,
+      8080,
+      443,
+      8000,
+      8888,
+      8880,
+      8008,
+      3000,
+      8443
+    ],
+    "autofilter_services": [
+      "http",
+      "https"
+    ],
+    "targets": null,
+    "mod_time": "2026-12-08 12:54:33 +0000",
+    "path": "/modules/auxiliary/scanner/http/vllm_anthropic_info_leak.rb",
+    "is_install_path": true,
+    "ref_name": "scanner/http/vllm_anthropic_info_leak",
+    "check": true,
+    "post_auth": false,
+    "default_credential": false,
+    "notes": {
+      "Stability": [
+        "crash-safe"
+      ],
+      "Reliability": [],
+      "SideEffects": [
+        "ioc-in-logs"
+      ]
     },
     "session_types": false,
     "needs_cleanup": false,
@@ -326691,6 +326872,52 @@
     "ref_name": "osx/gather/safari_lastsession",
     "check": false,
     "post_auth": false,
+    "default_credential": false,
+    "notes": {
+      "Stability": [
+        "crash-safe"
+      ],
+      "SideEffects": [],
+      "Reliability": []
+    },
+    "session_types": [
+      "meterpreter",
+      "shell"
+    ],
+    "needs_cleanup": null,
+    "actions": []
+  },
+  "post_osx/gather/terminal_save_state": {
+    "name": "macOS Terminal/iTerm2 Saved State Recovery",
+    "fullname": "post/osx/gather/terminal_save_state",
+    "aliases": [],
+    "rank": 300,
+    "disclosure_date": null,
+    "type": "post",
+    "author": [
+      "h00die",
+      "willmcginnis",
+      "Willi Ballenthin <willi.ballenthin@gmail.com>",
+      "kshitij Kumar <kshitij.kumar@crowdstrike.com>"
+    ],
+    "description": "This module enumerates the saved state files for the Terminal and iTerm2\n          applications on macOS 10.7-14, and Terminal's daemon container saved\n          state on macOS 15 and later (requires Full Disk Access).\n          These files are encrypted with AES-128-CBC, but\n          the key is stored in plaintext in the accompanying windows.plist file.\n          The decrypted files contain a copy of what was sent to and from the\n          terminal, which may include sensitive information.\n\n          Tested against macOS 11.7.11 and 10.15.3.",
+    "references": [
+      "URL-https://www.crowdstrike.com/en-us/blog/reconstructing-command-line-activity-on-macos/",
+      "URL-https://gist.github.com/williballenthin/ab23abd5eec5bf5a272bfcfb2342ec04",
+      "ATT&CK-T1552.003"
+    ],
+    "platform": "OSX",
+    "arch": "",
+    "rport": null,
+    "autofilter_ports": null,
+    "autofilter_services": null,
+    "targets": null,
+    "mod_time": "2026-11-04 18:11:58 +0000",
+    "path": "/modules/post/osx/gather/terminal_save_state.rb",
+    "is_install_path": true,
+    "ref_name": "osx/gather/terminal_save_state",
+    "check": false,
+    "post_auth": true,
     "default_credential": false,
     "notes": {
       "Stability": [

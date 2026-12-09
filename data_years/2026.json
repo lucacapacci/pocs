@@ -21,6 +21,14 @@
       "file": "https://raw.githubusercontent.com/rapid7/metasploit-framework/refs/heads/master/modules/auxiliary/admin/http/zimbra_email_impersonation.rb"
     }
   ],
+  "CVE-2026-25177": [
+    {
+      "source": "metasploit",
+      "name": "KerberLoss Active Directory SPN Confusion",
+      "description": "This module audits for and exercises the KerberLoss service principal name (SPN)\n          comparison inconsistency in Active Directory. A user with permission to write the\n          servicePrincipalName attribute of another account can add an SPN containing a\n          comparison-ignorable Unicode character. On affected domain controllers, a request\n          for the visually identical SPN can resolve to the modified account or become\n          ambiguous, enabling service impersonation or authentication downgrade conditions.\n\n          The AUDIT action is read-only. CHECK uses a random, non-service probe SPN and removes\n          it in an ensure block. HIJACK adds the selected value and leaves it in place only when\n          LDAP resolution is effective. CLEANUP removes that exact value. LDAP resolution alone\n          does not prove that a Kerberos service ticket can be decrypted by the target account.",
+      "file": "https://raw.githubusercontent.com/rapid7/metasploit-framework/refs/heads/master/modules/auxiliary/admin/ldap/kerberloss.rb"
+    }
+  ],
   "CVE-2026-20127": [
     {
       "source": "metasploit",
@@ -237,7 +245,27 @@
       "file": "https://raw.githubusercontent.com/rapid7/metasploit-framework/refs/heads/master/modules/auxiliary/scanner/http/panos_cve_2026_0265.rb"
     }
   ],
+  "CVE-2026-54236": [
+    {
+      "source": "metasploit",
+      "name": "vLLM Anthropic Router Heap-Address Information Leak Scanner",
+      "description": "This module detects vLLM servers affected by CVE-2026-54236, an\n          incomplete fix for CVE-2026-22778. The original fix added\n          sanitize_message to the OpenAI router's exception handlers so a\n          malformed image no longer leaks the Pillow BytesIO object repr\n          (\"<_io.BytesIO object at 0x...>\", a live heap address). However the\n          Anthropic-compatible router (/v1/messages, added in early 2026) and the\n          speech-to-text endpoints echo str(exc) directly, so the same malformed\n          image still leaks the heap address verbatim through those paths. The\n          leak weakens ASLR and is the entry primitive of the CVE-2026-22778 RCE\n          chain. All versions up to and including 0.23.0 are affected; no fixed\n          release was available at disclosure.\n\n          The module auto-detects the served model via /v1/models and sends a\n          single benign request to /v1/messages containing a deliberately\n          malformed base64 image. A leaked \"0x\" heap address is reported\n          vulnerable; a sanitized message or an absent endpoint is reported safe.\n          The probe never reaches the downstream heap-overflow code path.",
+      "file": "https://raw.githubusercontent.com/rapid7/metasploit-framework/refs/heads/master/modules/auxiliary/scanner/http/vllm_anthropic_info_leak.rb"
+    },
+    {
+      "source": "nuclei",
+      "name": "vLLM <= 0.23.0 - Anthropic Router Heap Address Information Leak",
+      "description": "vLLM <= 0.23.0 incompletely fixes CVE-2026-22778. The original fix added sanitize_message to the OpenAI router but the Anthropic-compatible router (/v1/messages) echoes str(exc) directly.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-54236.yaml"
+    }
+  ],
   "CVE-2026-22778": [
+    {
+      "source": "metasploit",
+      "name": "vLLM Anthropic Router Heap-Address Information Leak Scanner",
+      "description": "This module detects vLLM servers affected by CVE-2026-54236, an\n          incomplete fix for CVE-2026-22778. The original fix added\n          sanitize_message to the OpenAI router's exception handlers so a\n          malformed image no longer leaks the Pillow BytesIO object repr\n          (\"<_io.BytesIO object at 0x...>\", a live heap address). However the\n          Anthropic-compatible router (/v1/messages, added in early 2026) and the\n          speech-to-text endpoints echo str(exc) directly, so the same malformed\n          image still leaks the heap address verbatim through those paths. The\n          leak weakens ASLR and is the entry primitive of the CVE-2026-22778 RCE\n          chain. All versions up to and including 0.23.0 are affected; no fixed\n          release was available at disclosure.\n\n          The module auto-detects the served model via /v1/models and sends a\n          single benign request to /v1/messages containing a deliberately\n          malformed base64 image. A leaked \"0x\" heap address is reported\n          vulnerable; a sanitized message or an absent endpoint is reported safe.\n          The probe never reaches the downstream heap-overflow code path.",
+      "file": "https://raw.githubusercontent.com/rapid7/metasploit-framework/refs/heads/master/modules/auxiliary/scanner/http/vllm_anthropic_info_leak.rb"
+    },
     {
       "source": "metasploit",
       "name": "vLLM Multimodal Heap-Address Information Leak Scanner",
@@ -1632,8 +1660,8 @@
   "CVE-2026-35330": [
     {
       "source": "exploitdb",
-      "name": "strongSwan 5.9.13 - 'parse_attributes()' Unauthenticated libsimaka EAP-SIM/AKA Heap Buffer Overflow (PoC)",
-      "description": "strongSwan 5.9.13 - 'parse_attributes()' Unauthenticated libsimaka EAP-SIM/AKA Heap Buffer Overflow (PoC)",
+      "name": "strongSwan 5.9.13 - 'parse_attributes()' Unauthenticated libsimaka EAP-SIM/AKA Heap Buffer Overflow Crash (PoC)",
+      "description": "strongSwan 5.9.13 - 'parse_attributes()' Unauthenticated libsimaka EAP-SIM/AKA Heap Buffer Overflow Crash (PoC)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/remote/52587.c"
     }
   ],
@@ -2453,14 +2481,6 @@
       "name": "Notepad++ 8.9.6 - 'commandLineInterpreter' Arbitrary Code Execution",
       "description": "Notepad++ 8.9.6 - 'commandLineInterpreter' Arbitrary Code Execution",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/remote/52606.py"
-    }
-  ],
-  "CVE-2026-65600": [
-    {
-      "source": "nuclei",
-      "name": "Traefik - Authentication Bypass - Version Detection",
-      "description": "Traefik versions <= v2.11.51, >= v3.0.0 <= v3.6.22, and >= v3.7.0 <= v3.7.6 contain an authentication bypass via path traversal in the ReplacePathRegex middleware (CVE-2026-65600). This template passively identifies vulnerable versions by reading the version reported on the Traefik API (/api/version), which is exposed when the dashboard/API is reachable (e.g. api.insecure=true or the api@internal service routed without auth).\n",
-      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2024/CVE-2026-65600.yaml"
     }
   ],
   "CVE-2026-0545": [
@@ -6527,14 +6547,6 @@
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-54157.yaml"
     }
   ],
-  "CVE-2026-54236": [
-    {
-      "source": "nuclei",
-      "name": "vLLM <= 0.23.0 - Anthropic Router Heap Address Information Leak",
-      "description": "vLLM <= 0.23.0 incompletely fixes CVE-2026-22778. The original fix added sanitize_message to the OpenAI router but the Anthropic-compatible router (/v1/messages) echoes str(exc) directly.\n",
-      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-54236.yaml"
-    }
-  ],
   "CVE-2026-5430": [
     {
       "source": "nuclei",
@@ -7173,6 +7185,14 @@
       "name": "FormCraft3 <= 3.9.15 - Server-Side Request Forgery",
       "description": "Unauthenticated Server Side Request Forgery (SSRF) in FormCraft <= 3.9.15 versions.\n",
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-65442.yaml"
+    }
+  ],
+  "CVE-2026-65600": [
+    {
+      "source": "nuclei",
+      "name": "Traefik - Authentication Bypass - Version Detection",
+      "description": "Traefik versions <= v2.11.51, >= v3.0.0 <= v3.6.22, and >= v3.7.0 <= v3.7.6 contain an authentication bypass via path traversal in the ReplacePathRegex middleware (CVE-2026-65600). This template passively identifies vulnerable versions by reading the version reported on the Traefik API (/api/version), which is exposed when the dashboard/API is reachable (e.g. api.insecure=true or the api@internal service routed without auth).\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-65600.yaml"
     }
   ],
   "CVE-2026-65694": [
