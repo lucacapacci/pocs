@@ -1692,8 +1692,8 @@
   "CVE-2026-23918": [
     {
       "source": "exploitdb",
-      "name": "Apache HTTP Server 2.4.66 - 'mod_http2' Double-Free Denial of Service (DoS)",
-      "description": "Apache HTTP Server 2.4.66 - 'mod_http2' Double-Free Denial of Service (DoS)",
+      "name": "Apache HTTP Server 2.4.66 - 'mod_http2' Double Free Crash (PoC)",
+      "description": "Apache HTTP Server 2.4.66 - 'mod_http2' Double Free Crash (PoC)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/webapps/52577.py"
     }
   ],
@@ -2875,6 +2875,14 @@
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-1115.yaml"
     }
   ],
+  "CVE-2026-111925": [
+    {
+      "source": "nuclei",
+      "name": "Mopidy < 4.0.5 - Unauthenticated Path Traversal via JSON-RPC library.lookup",
+      "description": "Mopidy before 4.0.5 does not enforce the configured file/media_dirs boundary in the unauthenticated core.library.lookup JSON-RPC method. This template checks that /etc cannot be browsed as an allowed media directory but that an out-of-sandbox lookup still returns a Track; a Track response alone does not prove the file exists or disclose its contents.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-111925.yaml"
+    }
+  ],
   "CVE-2026-112244": [
     {
       "source": "nuclei",
@@ -3801,6 +3809,14 @@
       "name": "WordPress Slider Future <= 1.0.5 - Unauthenticated Arbitrary File Upload",
       "description": "Slider Future WordPress plugin <= 1.0.5 contains an unrestricted file upload vulnerability caused by missing file type validation in 'slider_future_handle_image_upload', letting unauthenticated attackers upload arbitrary files, exploit requires no authentication.\n",
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-1405.yaml"
+    }
+  ],
+  "CVE-2026-142748": [
+    {
+      "source": "nuclei",
+      "name": "Pre-Authentication Remote Code Execution in Microsoft IIS and ASP.NET Framework (NemesIIS)",
+      "description": ".NET Framework contains a code injection vulnerability caused by improper control of code generation, letting unauthorized attackers execute code remotely, exploit requires network access.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-142748.yaml"
     }
   ],
   "CVE-2026-14483": [
@@ -7323,6 +7339,14 @@
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-72529.yaml"
     }
   ],
+  "CVE-2026-72530": [
+    {
+      "source": "nuclei",
+      "name": "TrueConf - Remote Code Execution (Passive)",
+      "description": "TrueConf server 5.3.X to 5.3.9, 5.4.X to 5.4.9, 5.5.X to 5.5.5, and earlier contains a remote code execution caused by a specially crafted script breaking out of the isolated environment, letting remote unauthorized attackers execute arbitrary code on the host system, exploit requires network access via port 4307/TCP.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-72530.yaml"
+    }
+  ],
   "CVE-2026-72788": [
     {
       "source": "nuclei",
@@ -7921,6 +7945,14 @@
       "name": "Theme My Login <= 7.2.1 - Privilege Escalation",
       "description": "Theme My Login (TML) <= 7.2.1 for WordPress is vulnerable to unauthenticated account takeover on multisite installations. The multisite-only filter tml_ms_filter_pre_insert_user_data(), hooked on wp_pre_insert_user_data, hashes and injects $_POST['user_pass1'] into the user record whenever the tml_user_passwords network option is enabled, WITHOUT checking the $update flag. During a lost password request (wp-login.php?action=lostpassword -> retrieve_password() -> wp_update_user()), this filter fires on the EXISTING target user, overwriting their password with an attacker-chosen value. An unauthenticated attacker can therefore take over any account, including a network administrator, by sending user_pass1 in the lost-password POST. Fixed in 7.2.2 (changeset 3696081 / commit 06b76231) by adding the $update guard and only applying the password during activation.\n",
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-89079.yaml"
+    }
+  ],
+  "CVE-2026-89324": [
+    {
+      "source": "nuclei",
+      "name": "Basel Post Types - Authentication Bypass",
+      "description": "Basel Post Types WordPress plugin <= 1.18 contains an authentication bypass caused by a missing-quotes error in SECURE_AUTH_SALT check in BASEL_Auth::get_config(), letting unauthenticated attackers forge Opauth callbacks to authenticate as any user, exploit requires WooCommerce active and configured Basel social-login provider.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-89324.yaml"
     }
   ],
   "CVE-2026-9062": [
