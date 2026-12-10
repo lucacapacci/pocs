@@ -3355,6 +3355,14 @@
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-123044.yaml"
     }
   ],
+  "CVE-2026-123135": [
+    {
+      "source": "nuclei",
+      "name": "Dify Sandbox - Shipped Default API Key",
+      "description": "Dify through 1.18.0 and 2.0.0-beta.2 ships a public default sandbox API key, allowing access to the code execution endpoint when the sandbox is exposed.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-123135.yaml"
+    }
+  ],
   "CVE-2026-123270": [
     {
       "source": "nuclei",
@@ -3673,6 +3681,14 @@
       "name": "Semantic MediaWiki 7.3.0 < 7.4.0 - Missing Authorization",
       "description": "Semantic MediaWiki 7.3.0 before 7.4.0 contains a missing authorization caused by the smwtask check-query task only requiring the wiki-wide edit right, letting unauthenticated attackers run store queries against arbitrary titles.\n",
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-130789.yaml"
+    }
+  ],
+  "CVE-2026-130796": [
+    {
+      "source": "nuclei",
+      "name": "Flowise 3.1.3 - 3.1.4 - MCP Server Token Disclosure",
+      "description": "Flowise 3.1.3 through 3.1.4 contains an information disclosure vulnerability that allows unauthenticated attackers to read MCP server bearer tokens via the GET /api/v1/public-chatflows/:id handler. The leaked mcpServerConfig token can be used on the POST /api/v1/mcp/:chatflowId route to invoke chatflows.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-130796.yaml"
     }
   ],
   "CVE-2026-130841": [
@@ -7715,6 +7731,14 @@
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-82901.yaml"
     }
   ],
+  "CVE-2026-83560": [
+    {
+      "source": "nuclei",
+      "name": "New User Approve < 3.2.10 - Unauthenticated User Data Exposure",
+      "description": "New User Approve < 3.2.10 does not properly verify authentication on its nua-zapier REST API routes when no Zapier API key has been configured (the default). The routes compare the supplied api_key against the stored option with a strict comparison, so sending a JSON boolean false matches the missing option and lets unauthenticated attackers retrieve the id, username, email address and registration date of registered users.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-83560.yaml"
+    }
+  ],
   "CVE-2026-8383": [
     {
       "source": "nuclei",
@@ -7745,6 +7769,14 @@
       "name": "WordPress Gravity Forms Plugin <=3.1.0.4 - Unauthenticated Arbitrary File Upload",
       "description": "Gravity Forms WordPress plugin version 3.1.0.4 and earlier contains an unauthenticated arbitrary file upload vulnerability caused by bypassing extension validation in hidden file upload fields. Unauthenticated attackers can upload any file type including PHP when a form has a File Upload field configured with Hidden visibility. The bypass works because the server-side extension validation is skipped for fields with gfield_visibility_hidden CSS class.\n",
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-84434.yaml"
+    }
+  ],
+  "CVE-2026-8505": [
+    {
+      "source": "nuclei",
+      "name": "Langflow 1.0.0 - 1.10.0 - Webhook Authentication Bypass",
+      "description": "Langflow OSS 1.0.0 through 1.10.0 contains an authentication bypass in its webhook authentication logic. API key validation is skipped when the WEBHOOK_AUTH_ENABLE setting is False, allowing an unauthenticated remote attacker who knows a flow's UUID to trigger execution of that flow as if they were its owner.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-8505.yaml"
     }
   ],
   "CVE-2026-85097": [
