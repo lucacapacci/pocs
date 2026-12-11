@@ -3454,8 +3454,8 @@
   "CVE-2024-38063": [
     {
       "source": "exploitdb",
-      "name": "Microsoft Windows TCP/IP - Remote Code Execution (RCE) Checker and Denial of Service (DoS)",
-      "description": "Microsoft Windows TCP/IP - Remote Code Execution (RCE) Checker and Denial of Service (DoS)",
+      "name": "Microsoft Windows TCP/IP - Remote Code Execution (RCE) Checker and Memory Corruption Crash (PoC)",
+      "description": "Microsoft Windows TCP/IP - Remote Code Execution (RCE) Checker and Memory Corruption Crash (PoC)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/dos/52075.py"
     }
   ],
@@ -6391,6 +6391,14 @@
       "name": "SafeGuard for Privileged Passwords < 7.5.2 - Authentication Bypass",
       "description": "One Identity Safeguard for Privileged Passwords before 7.5.2 allows unauthorized access because of an issue related to cookies. This only affects virtual appliance installations (VMware or HyperV). The fixed versions are 7.0.5.1 LTS, 7.4.2, and 7.5.2.\n",
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2024/CVE-2024-45488.yaml"
+    }
+  ],
+  "CVE-2024-45506": [
+    {
+      "source": "nuclei",
+      "name": "HAProxy - Denial of Service",
+      "description": "HAProxy 2.9.x before 2.9.10, 3.0.x before 3.0.4, and 3.1.x through 3.1-dev6 contain a denial of service caused by an issue in HTTP/2 zero-copy forwarding (h2_send loop), letting remote attackers cause service disruption exploit requires specific HTTP/2 conditions.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2024/CVE-2024-45506.yaml"
     }
   ],
   "CVE-2024-45507": [

@@ -3674,8 +3674,8 @@
   "CVE-2013-7108": [
     {
       "source": "exploitdb",
-      "name": "Icinga - cgi/config.c process_cgivars Function Off-by-One Read Remote Denial of Service (DoS)",
-      "description": "Icinga - cgi/config.c process_cgivars Function Off-by-One Read Remote Denial of Service (DoS)",
+      "name": "Icinga - cgi/config.c process_cgivars Function Remote Off-by-One Read Crash (PoC)",
+      "description": "Icinga - cgi/config.c process_cgivars Function Remote Off-by-One Read Crash (PoC)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/cgi/dos/38882.txt"
     }
   ],
@@ -8078,24 +8078,56 @@
   "CVE-2013-3120": [
     {
       "source": "exploitdb",
-      "name": "Microsoft Internet Explorer 10 - MSHTML 'CEdit\u00adAdorner::Detach' Use-After-Free (UAF) (MS13-047)",
-      "description": "Microsoft Internet Explorer 10 - MSHTML 'CEdit\u00adAdorner::Detach' Use-After-Free (UAF) (MS13-047)",
+      "name": "Microsoft Internet Explorer 10 - 'MS13-047' MSHTML 'CEdit\u00adAdorner::Detach' Use-After-Free (UAF) Crash (PoC)",
+      "description": "Microsoft Internet Explorer 10 - 'MS13-047' MSHTML 'CEdit\u00adAdorner::Detach' Use-After-Free (UAF) Crash (PoC)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/dos/40844.txt"
     }
   ],
   "CVE-2013-0019": [
     {
       "source": "exploitdb",
-      "name": "Microsoft Internet Explorer 9 - 'CDoc::Execute'\u00adScript\u00adUri Use-After-Free (UAF) (MS13-009)",
-      "description": "Microsoft Internet Explorer 9 - 'CDoc::Execute'\u00adScript\u00adUri Use-After-Free (UAF) (MS13-009)",
+      "name": "Microsoft Internet Explorer 9 - 'MS13-009' 'CDoc::Execute'\u00adScript\u00adUri Use-After-Free (UAF) Crash (PoC)",
+      "description": "Microsoft Internet Explorer 9 - 'MS13-009' 'CDoc::Execute'\u00adScript\u00adUri Use-After-Free (UAF) Crash (PoC)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/dos/40879.txt"
+    }
+  ],
+  "CVE-2013-0090": [
+    {
+      "source": "exploitdb",
+      "name": "Microsoft Internet Explorer 9 - 'MS13-021' IEFRAME 'CView::Ensure'\u00adSize Use-After-Free (UAF) Crash (PoC)",
+      "description": "Microsoft Internet Explorer 9 - 'MS13-021' IEFRAME 'CView::Ensure'\u00adSize Use-After-Free (UAF) Crash (PoC)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/dos/40935.html"
+    }
+  ],
+  "CVE-2013-1309": [
+    {
+      "source": "exploitdb",
+      "name": "Microsoft Internet Explorer 9 - 'MS13-037' MSHTML 'CDispNode::InsertSiblingNode' Use-After-Free (UAF) Crash (PoC) (1)",
+      "description": "Microsoft Internet Explorer 9 - 'MS13-037' MSHTML 'CDispNode::InsertSiblingNode' Use-After-Free (UAF) Crash (PoC) (1)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/dos/40893.html"
+    }
+  ],
+  "CVE-2013-1306": [
+    {
+      "source": "exploitdb",
+      "name": "Microsoft Internet Explorer 9 - 'MS13-037' MSHTML 'CDispNode::InsertSiblingNode' Use-After-Free (UAF) Crash (PoC) (2)",
+      "description": "Microsoft Internet Explorer 9 - 'MS13-037' MSHTML 'CDispNode::InsertSiblingNode' Use-After-Free (UAF) Crash (PoC) (2)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/dos/40894.txt"
+    }
+  ],
+  "CVE-2013-3111": [
+    {
+      "source": "exploitdb",
+      "name": "Microsoft Internet Explorer 9 - 'MS13-047' IEFRAME CSelection\u00adInteract\u00adButton\u00ad'Behavior::_Update'\u00adButton\u00adLocation Use-After-Free (UAF) Crash (PoC)",
+      "description": "Microsoft Internet Explorer 9 - 'MS13-047' IEFRAME CSelection\u00adInteract\u00adButton\u00ad'Behavior::_Update'\u00adButton\u00adLocation Use-After-Free (UAF) Crash (PoC)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/dos/40907.html"
     }
   ],
   "CVE-2013-3143": [
     {
       "source": "exploitdb",
-      "name": "Microsoft Internet Explorer 9 - IEFRAME 'CMarkup::Remove'\u00adPointer\u00adPos Use-After-Free (UAF) (MS13-055)",
-      "description": "Microsoft Internet Explorer 9 - IEFRAME 'CMarkup::Remove'\u00adPointer\u00adPos Use-After-Free (UAF) (MS13-055)",
+      "name": "Microsoft Internet Explorer 9 - 'MS13-055' IEFRAME 'CMarkup::Remove'\u00adPointer\u00adPos Use-After-Free (UAF) Crash (PoC)",
+      "description": "Microsoft Internet Explorer 9 - 'MS13-055' IEFRAME 'CMarkup::Remove'\u00adPointer\u00adPos Use-After-Free (UAF) Crash (PoC)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/dos/40923.html"
     },
     {
@@ -8103,38 +8135,6 @@
       "name": "Microsoft Internet Explorer 8 - CAnchorElement Use-After-Free (UAF) (MS13-055) (Metasploit)",
       "description": "Microsoft Internet Explorer 8 - CAnchorElement Use-After-Free (UAF) (MS13-055) (Metasploit)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/remote/28187.rb"
-    }
-  ],
-  "CVE-2013-0090": [
-    {
-      "source": "exploitdb",
-      "name": "Microsoft Internet Explorer 9 - IEFRAME 'CView::Ensure'\u00adSize Use-After-Free (UAF) (MS13-021)",
-      "description": "Microsoft Internet Explorer 9 - IEFRAME 'CView::Ensure'\u00adSize Use-After-Free (UAF) (MS13-021)",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/dos/40935.html"
-    }
-  ],
-  "CVE-2013-3111": [
-    {
-      "source": "exploitdb",
-      "name": "Microsoft Internet Explorer 9 - IEFRAME CSelection\u00adInteract\u00adButton\u00ad'Behavior::_Update'\u00adButton\u00adLocation Use-After-Free (UAF) (MS13-047)",
-      "description": "Microsoft Internet Explorer 9 - IEFRAME CSelection\u00adInteract\u00adButton\u00ad'Behavior::_Update'\u00adButton\u00adLocation Use-After-Free (UAF) (MS13-047)",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/dos/40907.html"
-    }
-  ],
-  "CVE-2013-1309": [
-    {
-      "source": "exploitdb",
-      "name": "Microsoft Internet Explorer 9 - MSHTML 'CDispNode::InsertSiblingNode' Use-After-Free (UAF) (MS13-037) (1)",
-      "description": "Microsoft Internet Explorer 9 - MSHTML 'CDispNode::InsertSiblingNode' Use-After-Free (UAF) (MS13-037) (1)",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/dos/40893.html"
-    }
-  ],
-  "CVE-2013-1306": [
-    {
-      "source": "exploitdb",
-      "name": "Microsoft Internet Explorer 9 - MSHTML 'CDispNode::InsertSiblingNode' Use-After-Free (UAF) (MS13-037) (2)",
-      "description": "Microsoft Internet Explorer 9 - MSHTML 'CDispNode::InsertSiblingNode' Use-After-Free (UAF) (MS13-037) (2)",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/dos/40894.txt"
     }
   ],
   "CVE-2013-3661": [
@@ -8278,8 +8278,8 @@
   "CVE-2013-1592": [
     {
       "source": "exploitdb",
-      "name": "SAP NetWeaver Message Server - '_MsJ2EE_AddStatistics' Memory Corruption / 'WRITE_C' Denial of Service (DoS)",
-      "description": "SAP NetWeaver Message Server - '_MsJ2EE_AddStatistics' Memory Corruption / 'WRITE_C' Denial of Service (DoS)",
+      "name": "SAP NetWeaver Message Server - '_MsJ2EE_AddStatistics' Memory Corruption Crash / 'WRITE_C' Denial of Service (DoS) (PoC)",
+      "description": "SAP NetWeaver Message Server - '_MsJ2EE_AddStatistics' Memory Corruption Crash / 'WRITE_C' Denial of Service (DoS) (PoC)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/dos/24511.txt"
     }
   ],
