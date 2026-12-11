@@ -122,9 +122,9 @@
     },
     {
       "source": "exploitdb",
-      "name": "MyBulletinBoard (MyBB) 1.1.5 - 'CLIENT-IP' SQL Injection (SQLi)",
-      "description": "MyBulletinBoard (MyBB) 1.1.5 - 'CLIENT-IP' SQL Injection (SQLi)",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/2012.php"
+      "name": "PHP Hash Table Collision - Denial of Service (DoS)",
+      "description": "PHP Hash Table Collision - Denial of Service (DoS)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/dos/18305.py"
     }
   ],
   "CVE-2011-5035": [
@@ -133,12 +133,6 @@
       "name": "Hashtable Collisions",
       "description": "This module uses a denial-of-service (DoS) condition appearing in a variety of\n          programming languages. This vulnerability occurs when storing multiple values\n          in a hash table and all values have the same hash value. This can cause a web server\n          parsing the POST parameters issued with a request into a hash table to consume\n          hours of CPU with a single HTTP request.\n\n          Currently, only the hash functions for PHP and Java are implemented.\n          This module was tested with PHP + httpd, Tomcat, Glassfish and Geronimo.\n          It also generates a random payload to bypass some IDS signatures.",
       "file": "https://raw.githubusercontent.com/rapid7/metasploit-framework/refs/heads/master/modules/auxiliary/dos/http/hashcollision_dos.rb"
-    },
-    {
-      "source": "exploitdb",
-      "name": "MyBulletinBoard (MyBB) 1.1.5 - 'CLIENT-IP' SQL Injection (SQLi)",
-      "description": "MyBulletinBoard (MyBB) 1.1.5 - 'CLIENT-IP' SQL Injection (SQLi)",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/2012.php"
     }
   ],
   "CVE-2011-4885": [
@@ -159,12 +153,6 @@
       "name": "PHP Hash Table Collision - Denial of Service (DoS)",
       "description": "PHP Hash Table Collision - Denial of Service (DoS)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/dos/18305.py"
-    },
-    {
-      "source": "exploitdb",
-      "name": "MyBulletinBoard (MyBB) 1.1.5 - 'CLIENT-IP' SQL Injection (SQLi)",
-      "description": "MyBulletinBoard (MyBB) 1.1.5 - 'CLIENT-IP' SQL Injection (SQLi)",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/2012.php"
     }
   ],
   "CVE-2011-4858": [
@@ -176,9 +164,9 @@
     },
     {
       "source": "exploitdb",
-      "name": "MyBulletinBoard (MyBB) 1.1.5 - 'CLIENT-IP' SQL Injection (SQLi)",
-      "description": "MyBulletinBoard (MyBB) 1.1.5 - 'CLIENT-IP' SQL Injection (SQLi)",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/2012.php"
+      "name": "PHP Hash Table Collision - Denial of Service (DoS)",
+      "description": "PHP Hash Table Collision - Denial of Service (DoS)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/dos/18305.py"
     }
   ],
   "CVE-2011-4971": [
@@ -817,6 +805,12 @@
       "name": "Snortreport nmap.php/nbtscan.php Remote Command Execution",
       "description": "This module exploits an arbitrary command execution vulnerability in\n          nmap.php and nbtscan.php scripts.",
       "file": "https://raw.githubusercontent.com/rapid7/metasploit-framework/refs/heads/master/modules/exploits/multi/http/snortreport_exec.rb"
+    },
+    {
+      "source": "exploitdb",
+      "name": "Snortreport - 'nmap.php'/'nbtscan.php' Remote Command Injection (Metasploit)",
+      "description": "Snortreport - 'nmap.php'/'nbtscan.php' Remote Command Injection (Metasploit)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/17947.rb"
     }
   ],
   "CVE-2011-4642": [
@@ -873,6 +867,12 @@
       "name": "Apache Struts - 'ParametersInterceptor' Remote Code Execution (RCE) (Metasploit)",
       "description": "Apache Struts - 'ParametersInterceptor' Remote Code Execution (RCE) (Metasploit)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/jsp/remote/24874.rb"
+    },
+    {
+      "source": "exploitdb",
+      "name": "Shopizer 1.1.5 - Multiple Vulnerabilities",
+      "description": "Shopizer 1.1.5 - Multiple Vulnerabilities",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/34062.txt"
     }
   ],
   "CVE-2011-10013": [
@@ -1357,6 +1357,12 @@
       "name": "Real Networks Arcade Games StubbyUtil.ProcessMgr ActiveX Arbitrary Code Execution",
       "description": "This module exploits a vulnerability in Real Networks Arcade Game's ActiveX control. The \"exec\"\n          function found in InstallerDlg.dll (v2.6.0.445) allows remote attackers to run arbitrary commands\n          on the victim machine.",
       "file": "https://raw.githubusercontent.com/rapid7/metasploit-framework/refs/heads/master/modules/exploits/windows/browser/real_arcade_installerdlg.rb"
+    },
+    {
+      "source": "exploitdb",
+      "name": "RealNetworks Arcade Games - StubbyUtil.ProcessMgr ActiveX Arbitrary Code Execution (Metasploit)",
+      "description": "RealNetworks Arcade Games - StubbyUtil.ProcessMgr ActiveX Arbitrary Code Execution (Metasploit)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/remote/17149.rb"
     },
     {
       "source": "exploitdb",
@@ -2707,6 +2713,14 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/android/remote/38310.c"
     }
   ],
+  "CVE-2011-1352": [
+    {
+      "source": "exploitdb",
+      "name": "Google Android <= 2.3.5 - PowerVR SGX Driver Information Disclosure",
+      "description": "Google Android <= 2.3.5 - PowerVR SGX Driver Information Disclosure",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/android/remote/38310.c"
+    }
+  ],
   "CVE-2011-1427": [
     {
       "source": "exploitdb",
@@ -3973,44 +3987,6 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/dos/36070.txt"
     }
   ],
-  "CVE-2011-4275": [
-    {
-      "source": "exploitdb",
-      "name": "Open Flash Chart 2 - 'ofc_upload_image.php' Arbitrary File Upload / Remote Code Execution (RCE) (Metasploit)",
-      "description": "Open Flash Chart 2 - 'ofc_upload_image.php' Arbitrary File Upload / Remote Code Execution (RCE) (Metasploit)",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/remote/29210.rb"
-    },
-    {
-      "source": "exploitdb",
-      "name": "OpenEMR - Arbitrary '.PHP' File Upload (Metasploit)",
-      "description": "OpenEMR - Arbitrary '.PHP' File Upload (Metasploit)",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/remote/24529.rb"
-    },
-    {
-      "source": "exploitdb",
-      "name": "Joomla! Component com_civicrm 4.2.2 - 'ofc_upload_image.php' Arbitrary File Upload / Remote Code Execution (RCE)",
-      "description": "Joomla! Component com_civicrm 4.2.2 - 'ofc_upload_image.php' Arbitrary File Upload / Remote Code Execution (RCE)",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/24969.php"
-    },
-    {
-      "source": "exploitdb",
-      "name": "OpenEMR 4.1.1 - 'ofc_upload_image.php' Unauthenticated Arbitrary File Upload / Remote Code Execution (RCE)",
-      "description": "OpenEMR 4.1.1 - 'ofc_upload_image.php' Unauthenticated Arbitrary File Upload / Remote Code Execution (RCE)",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/24492.php"
-    },
-    {
-      "source": "exploitdb",
-      "name": "Piwik Open Flash Chart - 'ofc_upload_image.php' Arbitrary File Upload / Remote Code Execution (RCE)",
-      "description": "Piwik Open Flash Chart - 'ofc_upload_image.php' Arbitrary File Upload / Remote Code Execution (RCE)",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/10532.txt"
-    },
-    {
-      "source": "exploitdb",
-      "name": "ZonPHP 2.25 - 'ofc_upload_image.php' Arbitrary File Upload / Remote Code Execution (RCE)",
-      "description": "ZonPHP 2.25 - 'ofc_upload_image.php' Arbitrary File Upload / Remote Code Execution (RCE)",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/29091.php"
-    }
-  ],
   "CVE-2011-1398": [
     {
       "source": "exploitdb",
@@ -4897,6 +4873,14 @@
       "name": "OpenEMR 4.0.0 - Local File Inclusion (LFI) / Arbitrary Database Creation / Reflected Cross-Site Scripting (XSS)",
       "description": "OpenEMR 4.0.0 - Local File Inclusion (LFI) / Arbitrary Database Creation / Reflected Cross-Site Scripting (XSS)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/17118.txt"
+    }
+  ],
+  "CVE-2011-1086": [
+    {
+      "source": "exploitdb",
+      "name": "OpenFiler - 'device' Cross-Site Scripting (XSS)",
+      "description": "OpenFiler - 'device' Cross-Site Scripting (XSS)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/35125.txt"
     }
   ],
   "CVE-2011-5259": [
@@ -6143,64 +6127,20 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/15945.txt"
     }
   ],
-  "CVE-2011-4222": [
-    {
-      "source": "exploitdb",
-      "name": "Able2Doc and Able2Doc Professional 6.0 - Memory Corruption Crash (PoC)",
-      "description": "Able2Doc and Able2Doc Professional 6.0 - Memory Corruption Crash (PoC)",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/dos/19393.py"
-    },
-    {
-      "source": "exploitdb",
-      "name": "Able2Extract and Able2Extract Server 6.0 - Memory Corruption Crash (PoC)",
-      "description": "Able2Extract and Able2Extract Server 6.0 - Memory Corruption Crash (PoC)",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/dos/19392.py"
-    },
-    {
-      "source": "exploitdb",
-      "name": "Slimpdf Reader 1.0 - Memory Corruption Crash (PoC)",
-      "description": "Slimpdf Reader 1.0 - Memory Corruption Crash (PoC)",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/dos/19391.py"
-    }
-  ],
   "CVE-2011-4221": [
     {
       "source": "exploitdb",
       "name": "Able2Doc and Able2Doc Professional 6.0 - Memory Corruption Crash (PoC)",
       "description": "Able2Doc and Able2Doc Professional 6.0 - Memory Corruption Crash (PoC)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/dos/19393.py"
-    },
-    {
-      "source": "exploitdb",
-      "name": "Able2Extract and Able2Extract Server 6.0 - Memory Corruption Crash (PoC)",
-      "description": "Able2Extract and Able2Extract Server 6.0 - Memory Corruption Crash (PoC)",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/dos/19392.py"
-    },
-    {
-      "source": "exploitdb",
-      "name": "Slimpdf Reader 1.0 - Memory Corruption Crash (PoC)",
-      "description": "Slimpdf Reader 1.0 - Memory Corruption Crash (PoC)",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/dos/19391.py"
     }
   ],
-  "CVE-2011-4220": [
-    {
-      "source": "exploitdb",
-      "name": "Able2Doc and Able2Doc Professional 6.0 - Memory Corruption Crash (PoC)",
-      "description": "Able2Doc and Able2Doc Professional 6.0 - Memory Corruption Crash (PoC)",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/dos/19393.py"
-    },
+  "CVE-2011-4222": [
     {
       "source": "exploitdb",
       "name": "Able2Extract and Able2Extract Server 6.0 - Memory Corruption Crash (PoC)",
       "description": "Able2Extract and Able2Extract Server 6.0 - Memory Corruption Crash (PoC)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/dos/19392.py"
-    },
-    {
-      "source": "exploitdb",
-      "name": "Slimpdf Reader 1.0 - Memory Corruption Crash (PoC)",
-      "description": "Slimpdf Reader 1.0 - Memory Corruption Crash (PoC)",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/dos/19391.py"
     }
   ],
   "CVE-2011-0614": [
@@ -6351,6 +6291,22 @@
       "name": "HP Data Protector 6.20 - EXEC_CMD Buffer Overflow Crash (PoC)",
       "description": "HP Data Protector 6.20 - EXEC_CMD Buffer Overflow Crash (PoC)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/dos/17461.txt"
+    }
+  ],
+  "CVE-2011-1514": [
+    {
+      "source": "exploitdb",
+      "name": "HP Data Protector 6.20 - Remote Stack Buffer Overflow Crash / Null Pointer Dereference / Denial of Service (DoS) (PoC)",
+      "description": "HP Data Protector 6.20 - Remote Stack Buffer Overflow Crash / Null Pointer Dereference / Denial of Service (DoS) (PoC)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/dos/17458.txt"
+    }
+  ],
+  "CVE-2011-1515": [
+    {
+      "source": "exploitdb",
+      "name": "HP Data Protector 6.20 - Remote Stack Buffer Overflow Crash / Null Pointer Dereference / Denial of Service (DoS) (PoC)",
+      "description": "HP Data Protector 6.20 - Remote Stack Buffer Overflow Crash / Null Pointer Dereference / Denial of Service (DoS) (PoC)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/dos/17458.txt"
     }
   ],
   "CVE-2011-4162": [
@@ -6749,7 +6705,7 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/dos/17843.txt"
     }
   ],
-  "CVE-2011-1516": [
+  "CVE-2011-1517": [
     {
       "source": "exploitdb",
       "name": "SAP NetWeaver Dispatcher - Multiple Vulnerabilities",
@@ -6841,6 +6797,14 @@
       "name": "Simple HTTPd 1.42 - 'PUT' Remote Buffer Overflow",
       "description": "Simple HTTPd 1.42 - 'PUT' Remote Buffer Overflow",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/remote/17669.py"
+    }
+  ],
+  "CVE-2011-4220": [
+    {
+      "source": "exploitdb",
+      "name": "Slimpdf Reader 1.0 - Memory Corruption Crash (PoC)",
+      "description": "Slimpdf Reader 1.0 - Memory Corruption Crash (PoC)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/dos/19391.py"
     }
   ],
   "CVE-2011-2194": [

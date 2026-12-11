@@ -387,6 +387,12 @@
       "name": "RIPS Scanner Directory Traversal",
       "description": "This module exploits a directory traversal vulnerability in the RIPS Scanner v0.54,\n          allowing to read arbitrary files with the web server privileges.",
       "file": "https://raw.githubusercontent.com/rapid7/metasploit-framework/refs/heads/master/modules/auxiliary/scanner/http/rips_traversal.rb"
+    },
+    {
+      "source": "exploitdb",
+      "name": "RIPS <= 0.53 - 'file' Multiple Directory Traversals",
+      "description": "RIPS <= 0.53 - 'file' Multiple Directory Traversals",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/18660.txt"
     }
   ],
   "CVE-2025-34098": [
@@ -569,6 +575,12 @@
       "name": "D-Link Cookie Command Execution",
       "description": "This module exploits an anonymous remote upload and code execution vulnerability on different\n          D-Link devices. The vulnerability is a command injection in the cookie handling process of the\n          lighttpd web server when handling specially crafted cookie values. This module has been\n          successfully tested on D-Link DSP-W110A1_FW105B01 in emulated environment.",
       "file": "https://raw.githubusercontent.com/rapid7/metasploit-framework/refs/heads/master/modules/exploits/linux/http/dlink_dspw110_cookie_noauth_exec.rb"
+    },
+    {
+      "source": "exploitdb",
+      "name": "D-Link Devices - Cookie Command Execution (Metasploit)",
+      "description": "D-Link Devices - Cookie Command Execution (Metasploit)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/hardware/remote/37628.rb"
     }
   ],
   "CVE-2025-0655": [
@@ -685,6 +697,12 @@
       "name": "op5 v7.1.9 Configuration Command Execution",
       "description": "op5 an open source network monitoring software.\n          The configuration page in version 7.1.9 and below\n          allows the ability to test a system command, which\n          can be abused to run arbitrary code as an unpriv user.",
       "file": "https://raw.githubusercontent.com/rapid7/metasploit-framework/refs/heads/master/modules/exploits/linux/http/op5_config_exec.rb"
+    },
+    {
+      "source": "exploitdb",
+      "name": "op5 Monitor 7.1.9 - 'cmd_str' Cross-Site Request Forgery (CSRF) / Remote Command Execution",
+      "description": "op5 Monitor 7.1.9 - 'cmd_str' Cross-Site Request Forgery (CSRF) / Remote Command Execution",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/39676.txt"
     }
   ],
   "CVE-2025-5306": [
@@ -919,6 +937,12 @@
       "name": "BuilderEngine Arbitrary File Upload Vulnerability and execution",
       "description": "This module exploits a vulnerability found in BuilderEngine 3.5.0\n          via elFinder 2.0. The jquery-file-upload plugin can be abused to upload a malicious\n          file, which would result in arbitrary remote code execution under the context of\n          the web server.",
       "file": "https://raw.githubusercontent.com/rapid7/metasploit-framework/refs/heads/master/modules/exploits/multi/http/builderengine_upload_exec.rb"
+    },
+    {
+      "source": "exploitdb",
+      "name": "BuilderEngine 3.5.0 - 'files[]' Unauthenticated Arbitrary File Upload / Remote Code Execution (RCE)",
+      "description": "BuilderEngine 3.5.0 - 'files[]' Unauthenticated Arbitrary File Upload / Remote Code Execution (RCE)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/40390.html"
     }
   ],
   "CVE-2025-24367": [
@@ -1077,6 +1101,12 @@
       "name": "Ivanti EPMM Authentication Bypass for Expression Language Remote Code Execution",
       "description": "This module exploits an unauthenticated remote code execution exploit chain for Ivanti EPMM,\n          tracked as CVE-2025-4427 and CVE-2025-4428. An authentication flaw permits unauthenticated\n          access to an administrator web API endpoint, which allows for code execution via expression\n          language injection. This module executes in the context of the 'tomcat' user. This module\n          should also work on many versions of MobileIron Core (rebranded as Ivanti EPMM).",
       "file": "https://raw.githubusercontent.com/rapid7/metasploit-framework/refs/heads/master/modules/exploits/multi/http/ivanti_epmm_rce_cve_2025_4427_4428.rb"
+    },
+    {
+      "source": "exploitdb",
+      "name": "Ivanti Endpoint Manager Mobile 12.5.0.0 - Authentication Bypass / Remote Code Execution (RCE)",
+      "description": "Ivanti Endpoint Manager Mobile 12.5.0.0 - Authentication Bypass / Remote Code Execution (RCE)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/remote/52421.py"
     }
   ],
   "CVE-2025-3248": [
@@ -1219,6 +1249,12 @@
       "name": "ProcessMaker Plugin Upload",
       "description": "This module will generate and upload a plugin to ProcessMaker\n          resulting in execution of PHP code as the web server user.\n\n          Credentials for a valid user account with Administrator roles\n          is required to run this module.\n\n          This module has been tested successfully on ProcessMaker versions\n          1.6-4276, 2.0.23, 3.0 RC 1, 3.2.0, 3.2.1 on Windows 7 SP 1;\n          and version 3.2.0 on Debian Linux 8.",
       "file": "https://raw.githubusercontent.com/rapid7/metasploit-framework/refs/heads/master/modules/exploits/multi/http/processmaker_plugin_upload.rb"
+    },
+    {
+      "source": "exploitdb",
+      "name": "ProcessMaker - Authenticated Plugin Upload Remote Code Execution (RCE) (Metasploit)",
+      "description": "ProcessMaker - Authenticated Plugin Upload Remote Code Execution (RCE) (Metasploit)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/44399.rb"
     }
   ],
   "CVE-2025-24293": [
@@ -1697,6 +1733,12 @@
       "file": "https://raw.githubusercontent.com/rapid7/metasploit-framework/refs/heads/master/modules/exploits/unix/webapp/sugarcrm_rest_unserialize_exec.rb"
     },
     {
+      "source": "exploitdb",
+      "name": "SugarCRM CE <= 6.5.23 - REST PHP Object Injection (Metasploit)",
+      "description": "SugarCRM CE <= 6.5.23 - REST PHP Object Injection (Metasploit)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/remote/40344.rb"
+    },
+    {
       "source": "nuclei",
       "name": "SugarCRM - Unauthenticated Remote Code Execution via PHP Object Injection",
       "description": "A PHP object injection vulnerability exists in SugarCRM versions prior to 6.5.24, 6.7.13, 7.5.2.5, 7.6.2.2, and 7.7.1.0 due to improper validation of PHP serialized input in the SugarRestSerialize.php script. The vulnerable code fails to sanitize the rest_data parameter before passing it to the unserialize() function. This allows an unauthenticated attacker to submit crafted serialized data containing malicious object declarations, resulting in arbitrary code execution within the application context. Although SugarCRM released a prior fix in advisory sugarcrm-sa-2016-001, the patch was incomplete and failed to address some vectors.\n",
@@ -1945,6 +1987,12 @@
       "name": "NSClient++ 0.5.2.35 - ExternalScripts Authenticated Remote Code Execution",
       "description": "This module allows an attacker with knowledge of the admin password of NSClient++\n          to start a privilege shell.\n          For this module to work, both web interface of NSClient++ and `ExternalScripts` feature\n          should be enabled.",
       "file": "https://raw.githubusercontent.com/rapid7/metasploit-framework/refs/heads/master/modules/exploits/windows/http/nscp_authenticated_rce.rb"
+    },
+    {
+      "source": "exploitdb",
+      "name": "NSClient++ 0.5.2.35 - Authenticated Remote Code Execution (RCE)",
+      "description": "NSClient++ 0.5.2.35 - Authenticated Remote Code Execution (RCE)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/json/webapps/48360.py"
     }
   ],
   "CVE-2025-34101": [
@@ -2073,6 +2121,18 @@
       "name": "NSClient++ 0.5.2.35 - Privilege escalation",
       "description": "This module allows an attacker with an unprivileged windows account to gain admin access on windows system and start a shell.\n          For this module to work, both the NSClient++ web interface  and `ExternalScripts` features must be enabled.\n          You must also know where the NSClient config file is, as it is used to read the admin password which is stored in clear text.",
       "file": "https://raw.githubusercontent.com/rapid7/metasploit-framework/refs/heads/master/modules/exploits/windows/local/nscp_pe.rb"
+    },
+    {
+      "source": "exploitdb",
+      "name": "NSClient++ 0.5.2.35 - Credential Disclosure / Local Privilege Escalation (LPE)",
+      "description": "NSClient++ 0.5.2.35 - Credential Disclosure / Local Privilege Escalation (LPE)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/local/46802.txt"
+    },
+    {
+      "source": "exploitdb",
+      "name": "NSClient++ 0.5.2.35 - Credential Disclosure / Local Privilege Escalation (LPE)",
+      "description": "NSClient++ 0.5.2.35 - Credential Disclosure / Local Privilege Escalation (LPE)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/local/46802.txt"
     }
   ],
   "CVE-2025-34109": [
@@ -2103,6 +2163,18 @@
       "name": "Achat Unicode SEH Buffer Overflow",
       "description": "This module exploits a Unicode SEH buffer overflow in Achat. By\n          sending a crafted message to the default port 9256/UDP, it's possible to overwrite the\n          SEH handler. Even when the exploit is reliable, it depends on timing since there are\n          two threads overflowing the stack in the same time. This module has been tested on\n          Achat v0.150 running on Windows XP SP3 and Windows 7.",
       "file": "https://raw.githubusercontent.com/rapid7/metasploit-framework/refs/heads/master/modules/exploits/windows/misc/achat_bof.rb"
+    },
+    {
+      "source": "exploitdb",
+      "name": "Achat 0.150 beta7 - Remote Buffer Overflow",
+      "description": "Achat 0.150 beta7 - Remote Buffer Overflow",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/remote/36025.py"
+    },
+    {
+      "source": "exploitdb",
+      "name": "Achat 0.150 beta7 - Remote Buffer Overflow (Metasploit)",
+      "description": "Achat 0.150 beta7 - Remote Buffer Overflow (Metasploit)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/remote/36056.rb"
     }
   ],
   "CVE-2025-34049": [
@@ -2121,12 +2193,42 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/aspx/webapps/52290.py"
     }
   ],
+  "CVE-2025-2748": [
+    {
+      "source": "exploitdb",
+      "name": "Kentico Xperience 13.0.178 - Cross-Site Scripting (XSS)",
+      "description": "Kentico Xperience 13.0.178 - Cross-Site Scripting (XSS)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/aspx/webapps/52290.py"
+    },
+    {
+      "source": "nuclei",
+      "name": "Kentico Xperience CMS - Unauthenticated Stored XSS",
+      "description": "The Kentico Xperience application does not fully validate or filter files uploaded via the multiple-file upload functionality, which allows for stored XSS.This issue affects Kentico Xperience through 13.0.178.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2025/CVE-2025-2748.yaml"
+    }
+  ],
   "CVE-2025-40677": [
     {
       "source": "exploitdb",
       "name": "Summar Employee Portal 3.98.0 - Authenticated SQL Injection (SQLi)",
       "description": "Summar Employee Portal 3.98.0 - Authenticated SQL Injection (SQLi)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/aspx/webapps/52462.txt"
+    }
+  ],
+  "CVE-2025-71317": [
+    {
+      "source": "exploitdb",
+      "name": "Netman 204 - Remote Command without Authentication",
+      "description": "Netman 204 - Remote Command without Authentication",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/cgi/hardware/52183.txt"
+    }
+  ],
+  "CVE-2025-71318": [
+    {
+      "source": "exploitdb",
+      "name": "Netman 204 - Remote Command without Authentication",
+      "description": "Netman 204 - Remote Command without Authentication",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/cgi/hardware/52183.txt"
     }
   ],
   "CVE-2025-34033": [
@@ -2167,14 +2269,6 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/cgi/remote/52404.c"
     }
   ],
-  "CVE-2025-34050": [
-    {
-      "source": "exploitdb",
-      "name": "AVTECH IP Camera/NVR/DVR Devices - Multiple Vulnerabilities",
-      "description": "AVTECH IP Camera/NVR/DVR Devices - Multiple Vulnerabilities",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/cgi/webapps/40500.py"
-    }
-  ],
   "CVE-2025-34053": [
     {
       "source": "exploitdb",
@@ -2208,14 +2302,6 @@
     }
   ],
   "CVE-2025-34065": [
-    {
-      "source": "exploitdb",
-      "name": "AVTECH IP Camera/NVR/DVR Devices - Multiple Vulnerabilities",
-      "description": "AVTECH IP Camera/NVR/DVR Devices - Multiple Vulnerabilities",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/cgi/webapps/40500.py"
-    }
-  ],
-  "CVE-2025-34066": [
     {
       "source": "exploitdb",
       "name": "AVTECH IP Camera/NVR/DVR Devices - Multiple Vulnerabilities",
@@ -2273,6 +2359,14 @@
       "name": "Aztech DSL5005EN Router - 'sysAccess.asp' Unauthenticated Admin Password Change",
       "description": "Aztech DSL5005EN Router - 'sysAccess.asp' Unauthenticated Admin Password Change",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/hardware/remote/52093.py"
+    }
+  ],
+  "CVE-2025-25038": [
+    {
+      "source": "exploitdb",
+      "name": "MiniDVBLinux <= 5.4 - 'file' Remote Root Command Injection",
+      "description": "MiniDVBLinux <= 5.4 - 'file' Remote Root Command Injection",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/hardware/remote/51096.py"
     }
   ],
   "CVE-2025-34036": [
@@ -2665,6 +2759,14 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/remote/52353.py"
     }
   ],
+  "CVE-2025-47227": [
+    {
+      "source": "exploitdb",
+      "name": "ScriptCase 9.12.006 (23) - Remote Command Execution (RCE)",
+      "description": "ScriptCase 9.12.006 (23) - Remote Command Execution (RCE)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/remote/52353.py"
+    }
+  ],
   "CVE-2025-8191": [
     {
       "source": "exploitdb",
@@ -2929,6 +3031,22 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/webapps/52476.txt"
     }
   ],
+  "CVE-2025-57692": [
+    {
+      "source": "exploitdb",
+      "name": "Piranha CMS 12.0 - 'Text Block' Authenticated Stored Cross-Site Scripting (XSS)",
+      "description": "Piranha CMS 12.0 - 'Text Block' Authenticated Stored Cross-Site Scripting (XSS)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/webapps/52471.txt"
+    }
+  ],
+  "CVE-2025-50251": [
+    {
+      "source": "exploitdb",
+      "name": "Plane 0.23.1 - 'email' Server-Side Request Forgery (SSRF)",
+      "description": "Plane 0.23.1 - 'email' Server-Side Request Forgery (SSRF)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/webapps/52211.txt"
+    }
+  ],
   "CVE-2025-70336": [
     {
       "source": "exploitdb",
@@ -3054,6 +3172,14 @@
     }
   ],
   "CVE-2025-62639": [
+    {
+      "source": "exploitdb",
+      "name": "Xibo CMS 4.3.0 - Authenticated Remote Code Execution (RCE) via Server-Side Template Injection (SSTI)",
+      "description": "Xibo CMS 4.3.0 - Authenticated Remote Code Execution (RCE) via Server-Side Template Injection (SSTI)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/webapps/52516.py"
+    }
+  ],
+  "CVE-2025-62369": [
     {
       "source": "exploitdb",
       "name": "Xibo CMS 4.3.0 - Authenticated Remote Code Execution (RCE) via Server-Side Template Injection (SSTI)",
@@ -3195,6 +3321,14 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/52314.txt"
     }
   ],
+  "CVE-2025-66574": [
+    {
+      "source": "exploitdb",
+      "name": "Compass Plus TranzAxis 3.2.41.10.26 - Authenticated Stored Cross-Site Scripting (XSS)",
+      "description": "Compass Plus TranzAxis 3.2.41.10.26 - Authenticated Stored Cross-Site Scripting (XSS)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/52086.txt"
+    }
+  ],
   "CVE-2025-71179": [
     {
       "source": "exploitdb",
@@ -3249,6 +3383,14 @@
       "name": "JUX Real Estate 3.4.0 - SQL Injection (SQLi)",
       "description": "JUX Real Estate 3.4.0 - SQL Injection (SQLi)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/52089.txt"
+    }
+  ],
+  "CVE-2025-34504": [
+    {
+      "source": "exploitdb",
+      "name": "KodExplorer 4.52 - 'link' Open Redirect",
+      "description": "KodExplorer 4.52 - 'link' Open Redirect",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/52245.txt"
     }
   ],
   "CVE-2025-9140": [
@@ -3403,12 +3545,34 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/52398.c"
     }
   ],
+  "CVE-2025-34030": [
+    {
+      "source": "exploitdb",
+      "name": "Sar2HTML 3.2.1 - Remote Command Execution",
+      "description": "Sar2HTML 3.2.1 - Remote Command Execution",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/47204.txt"
+    },
+    {
+      "source": "nuclei",
+      "name": "sar2html <=3.2.2 Plot Parameter - Remote Code Execution",
+      "description": "sar2html version 3.2.2 and prior contains an OS command injection vulnerability in the plot parameter of index.php. A remote, unauthenticated attacker can append shell metacharacters to the plot parameter and execute arbitrary operating system commands.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2025/CVE-2025-34030.yaml"
+    }
+  ],
   "CVE-2025-34022": [
     {
       "source": "exploitdb",
       "name": "Selea Targa IP OCR-ANPR Camera - Unauthenticated Directory Traversal File Disclosure",
       "description": "Selea Targa IP OCR-ANPR Camera - Unauthenticated Directory Traversal File Disclosure",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/49456.txt"
+    }
+  ],
+  "CVE-2025-46001": [
+    {
+      "source": "exploitdb",
+      "name": "SIMOGEO FileManager 2.3.0 - Directory Traversal / Arbitrary File Upload",
+      "description": "SIMOGEO FileManager 2.3.0 - Directory Traversal / Arbitrary File Upload",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/38895.txt"
     }
   ],
   "CVE-2025-66571": [
@@ -3507,6 +3671,20 @@
       "name": "Frappe ERPNext 14.82.1 - Account Takeover via Cross-Site Request Forgery (CSRF)",
       "description": "Frappe ERPNext 14.82.1 - Account Takeover via Cross-Site Request Forgery (CSRF)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/python/webapps/52283.txt"
+    }
+  ],
+  "CVE-2025-34499": [
+    {
+      "source": "exploitdb",
+      "name": "AnyDesk 7.0.15 - Unquoted Service Path",
+      "description": "AnyDesk 7.0.15 - Unquoted Service Path",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/local/51968.txt"
+    },
+    {
+      "source": "exploitdb",
+      "name": "AnyDesk 9.0.1 - Unquoted Service Path",
+      "description": "AnyDesk 9.0.1 - Unquoted Service Path",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/local/52258.txt"
     }
   ],
   "CVE-2025-71326": [
@@ -3679,6 +3857,14 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/local/52512.cpp"
     }
   ],
+  "CVE-2025-66575": [
+    {
+      "source": "exploitdb",
+      "name": "VeeVPN 1.6.1 - Unquoted Service Path",
+      "description": "VeeVPN 1.6.1 - Unquoted Service Path",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/local/52088.txt"
+    }
+  ],
   "CVE-2025-26264": [
     {
       "source": "exploitdb",
@@ -3704,6 +3890,14 @@
     }
   ],
   "CVE-2025-47171": [
+    {
+      "source": "exploitdb",
+      "name": "Microsoft Outlook - Remote Code Execution (RCE)",
+      "description": "Microsoft Outlook - Remote Code Execution (RCE)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/remote/52356.txt"
+    }
+  ],
+  "CVE-2025-47176": [
     {
       "source": "exploitdb",
       "name": "Microsoft Outlook - Remote Code Execution (RCE)",
@@ -4669,14 +4863,6 @@
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2025/CVE-2025-2747.yaml"
     }
   ],
-  "CVE-2025-2748": [
-    {
-      "source": "nuclei",
-      "name": "Kentico Xperience CMS - Unauthenticated Stored XSS",
-      "description": "The Kentico Xperience application does not fully validate or filter files uploaded via the multiple-file upload functionality, which allows for stored XSS.This issue affects Kentico Xperience through 13.0.178.\n",
-      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2025/CVE-2025-2748.yaml"
-    }
-  ],
   "CVE-2025-27505": [
     {
       "source": "nuclei",
@@ -4971,14 +5157,6 @@
       "name": "Commvault - SSRF via /commandcenter/deployWebpackage.do",
       "description": "A path traversal vulnerability in Commvault Command Center Innovation Release allows an unauthenticated actor to upload ZIP files, which, when expanded by the target server, result in Remote Code Execution. This issue affects Command Center Innovation Release: 11.38.\n",
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2025/CVE-2025-34028.yaml"
-    }
-  ],
-  "CVE-2025-34030": [
-    {
-      "source": "nuclei",
-      "name": "sar2html <=3.2.2 Plot Parameter - Remote Code Execution",
-      "description": "sar2html version 3.2.2 and prior contains an OS command injection vulnerability in the plot parameter of index.php. A remote, unauthenticated attacker can append shell metacharacters to the plot parameter and execute arbitrary operating system commands.\n",
-      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2025/CVE-2025-34030.yaml"
     }
   ],
   "CVE-2025-34038": [

@@ -1337,12 +1337,6 @@
       "name": "Mozilla Firefox < 17.0.1 - Flash Privileged Code Injection (Metasploit)",
       "description": "Mozilla Firefox < 17.0.1 - Flash Privileged Code Injection (Metasploit)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/local/41683.rb"
-    },
-    {
-      "source": "exploitdb",
-      "name": "GIT 1.8.5.6/1.9.5/2.0.5/2.1.4/2.2.1 & Mercurial < 3.2.3 - Multiple Vulnerabilities (Metasploit)",
-      "description": "GIT 1.8.5.6/1.9.5/2.0.5/2.1.4/2.2.1 & Mercurial < 3.2.3 - Multiple Vulnerabilities (Metasploit)",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/remote/41684.rb"
     }
   ],
   "CVE-2013-0757": [
@@ -1357,12 +1351,6 @@
       "name": "Mozilla Firefox < 17.0.1 - Flash Privileged Code Injection (Metasploit)",
       "description": "Mozilla Firefox < 17.0.1 - Flash Privileged Code Injection (Metasploit)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/local/41683.rb"
-    },
-    {
-      "source": "exploitdb",
-      "name": "GIT 1.8.5.6/1.9.5/2.0.5/2.1.4/2.2.1 & Mercurial < 3.2.3 - Multiple Vulnerabilities (Metasploit)",
-      "description": "GIT 1.8.5.6/1.9.5/2.0.5/2.1.4/2.2.1 & Mercurial < 3.2.3 - Multiple Vulnerabilities (Metasploit)",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/remote/41684.rb"
     }
   ],
   "CVE-2013-1488": [
@@ -1720,8 +1708,8 @@
     },
     {
       "source": "exploitdb",
-      "name": "phpMyAdmin 3.5.8/4.0.0-RC2 - Remote Code Execution (RCE) / Local File Inclusion (LFI) / '$GLOBALS' Array Overwrite",
-      "description": "phpMyAdmin 3.5.8/4.0.0-RC2 - Remote Code Execution (RCE) / Local File Inclusion (LFI) / '$GLOBALS' Array Overwrite",
+      "name": "phpMyAdmin 3.5.8/4.0.0-RC2 - Remote Code Execution (RCE)",
+      "description": "phpMyAdmin 3.5.8/4.0.0-RC2 - Remote Code Execution (RCE)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/25003.txt"
     }
   ],
@@ -1881,6 +1869,12 @@
       "name": "vTiger CRM SOAP AddEmailAttachment Arbitrary File Upload",
       "description": "vTiger CRM allows a user to bypass authentication when requesting SOAP services.\n          In addition, arbitrary file upload is possible through the AddEmailAttachment SOAP\n          service. By combining both vulnerabilities an attacker can upload and execute PHP\n          code. This module has been tested successfully on vTiger CRM v5.4.0 over Ubuntu\n          10.04 and Windows 2003 SP2.",
       "file": "https://raw.githubusercontent.com/rapid7/metasploit-framework/refs/heads/master/modules/exploits/multi/http/vtiger_soap_upload.rb"
+    },
+    {
+      "source": "exploitdb",
+      "name": "Vtiger CRM 5.4.0 SOAP - 'AddEmailAttachment' Authentication Bypass / Arbitrary File Upload / Remote Code Execution (RCE) (Metasploit)",
+      "description": "Vtiger CRM 5.4.0 SOAP - 'AddEmailAttachment' Authentication Bypass / Arbitrary File Upload / Remote Code Execution (RCE) (Metasploit)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/remote/30787.rb"
     },
     {
       "source": "exploitdb",
@@ -2727,6 +2721,12 @@
       "name": "Synactis PDF In-The-Box ConnectToSynactic Stack Buffer Overflow",
       "description": "This module exploits a vulnerability found in Synactis' PDF In-The-Box ActiveX\n          component, specifically PDF_IN_1.ocx.  When a long string of data is given\n          to the ConnectToSynactis function, which is meant to be used for the ldCmdLine\n          argument of a WinExec call, a strcpy routine can end up overwriting a TRegistry\n          class pointer saved on the stack, resulting in arbitrary code execution under the\n          context of the user.\n\n          Also note that since the WinExec function is used to call the default browser,\n          you must be aware that: 1) The default must be Internet Explorer, and 2) when the\n          exploit runs, another browser will pop up.\n\n          Synactis PDF In-The-Box is also used by other software such as Logic Print 2013,\n          which is how the vulnerability was found and publicly disclosed.",
       "file": "https://raw.githubusercontent.com/rapid7/metasploit-framework/refs/heads/master/modules/exploits/windows/browser/synactis_connecttosynactis_bof.rb"
+    },
+    {
+      "source": "exploitdb",
+      "name": "Logic Print 2013 - 'ConnectToSynactis' vTable Overwrite Stack Buffer Overflow",
+      "description": "Logic Print 2013 - 'ConnectToSynactis' vTable Overwrite Stack Buffer Overflow",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/remote/25835.html"
     }
   ],
   "CVE-2013-2827": [
@@ -3747,6 +3747,20 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/cgi/remote/33741.txt"
     }
   ],
+  "CVE-2013-5755": [
+    {
+      "source": "exploitdb",
+      "name": "Yealink VoIP Phone SIP-T38G - Remote Command Execution",
+      "description": "Yealink VoIP Phone SIP-T38G - Remote Command Execution",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/cgi/remote/33741.txt"
+    },
+    {
+      "source": "exploitdb",
+      "name": "Yealink VoIP Phone SIP-T38G - Default Credentials",
+      "description": "Yealink VoIP Phone SIP-T38G - Default Credentials",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/hardware/remote/33739.txt"
+    }
+  ],
   "CVE-2013-3691": [
     {
       "source": "exploitdb",
@@ -3827,6 +3841,14 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/cgi/webapps/30062.py"
     }
   ],
+  "CVE-2013-5946": [
+    {
+      "source": "exploitdb",
+      "name": "D-Link DSR Router Series - SQL Injection (SQLi) Authentication Bypass / Remote Command Execution",
+      "description": "D-Link DSR Router Series - SQL Injection (SQLi) Authentication Bypass / Remote Command Execution",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/cgi/webapps/30062.py"
+    }
+  ],
   "CVE-2013-7248": [
     {
       "source": "exploitdb",
@@ -3874,24 +3896,24 @@
   "CVE-2013-20007": [
     {
       "source": "exploitdb",
-      "name": "Linksys WAG200G - OS Command Injection / Insecure Password Change / Stored Cross-Site Scripting (XSS)",
-      "description": "Linksys WAG200G - OS Command Injection / Insecure Password Change / Stored Cross-Site Scripting (XSS)",
+      "name": "Linksys WAG200G - OS Command Injection / Stored Cross-Site Scripting (XSS)",
+      "description": "Linksys WAG200G - OS Command Injection / Stored Cross-Site Scripting (XSS)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/cgi/webapps/24476.txt"
     }
   ],
   "CVE-2013-20008": [
     {
       "source": "exploitdb",
-      "name": "Linksys WAG200G - OS Command Injection / Insecure Password Change / Stored Cross-Site Scripting (XSS)",
-      "description": "Linksys WAG200G - OS Command Injection / Insecure Password Change / Stored Cross-Site Scripting (XSS)",
+      "name": "Linksys WAG200G - OS Command Injection / Stored Cross-Site Scripting (XSS)",
+      "description": "Linksys WAG200G - OS Command Injection / Stored Cross-Site Scripting (XSS)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/cgi/webapps/24476.txt"
     }
   ],
   "CVE-2013-20009": [
     {
       "source": "exploitdb",
-      "name": "Linksys WAG200G - OS Command Injection / Insecure Password Change / Stored Cross-Site Scripting (XSS)",
-      "description": "Linksys WAG200G - OS Command Injection / Insecure Password Change / Stored Cross-Site Scripting (XSS)",
+      "name": "Linksys WAG200G - OS Command Injection / Stored Cross-Site Scripting (XSS)",
+      "description": "Linksys WAG200G - OS Command Injection / Stored Cross-Site Scripting (XSS)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/cgi/webapps/24476.txt"
     }
   ],
@@ -4247,14 +4269,6 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/hardware/remote/25987.txt"
     }
   ],
-  "CVE-2013-5755": [
-    {
-      "source": "exploitdb",
-      "name": "Yealink VoIP Phone SIP-T38G - Default Credentials",
-      "description": "Yealink VoIP Phone SIP-T38G - Default Credentials",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/hardware/remote/33739.txt"
-    }
-  ],
   "CVE-2013-5620": [
     {
       "source": "exploitdb",
@@ -4294,38 +4308,6 @@
     }
   ],
   "CVE-2013-2684": [
-    {
-      "source": "exploitdb",
-      "name": "Cisco Linksys E4200 - Multiple Vulnerabilities",
-      "description": "Cisco Linksys E4200 - Multiple Vulnerabilities",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/hardware/webapps/25292.txt"
-    }
-  ],
-  "CVE-2013-2683": [
-    {
-      "source": "exploitdb",
-      "name": "Cisco Linksys E4200 - Multiple Vulnerabilities",
-      "description": "Cisco Linksys E4200 - Multiple Vulnerabilities",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/hardware/webapps/25292.txt"
-    }
-  ],
-  "CVE-2013-2682": [
-    {
-      "source": "exploitdb",
-      "name": "Cisco Linksys E4200 - Multiple Vulnerabilities",
-      "description": "Cisco Linksys E4200 - Multiple Vulnerabilities",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/hardware/webapps/25292.txt"
-    }
-  ],
-  "CVE-2013-2681": [
-    {
-      "source": "exploitdb",
-      "name": "Cisco Linksys E4200 - Multiple Vulnerabilities",
-      "description": "Cisco Linksys E4200 - Multiple Vulnerabilities",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/hardware/webapps/25292.txt"
-    }
-  ],
-  "CVE-2013-2680": [
     {
       "source": "exploitdb",
       "name": "Cisco Linksys E4200 - Multiple Vulnerabilities",
@@ -4436,22 +4418,6 @@
     }
   ],
   "CVE-2013-3615": [
-    {
-      "source": "exploitdb",
-      "name": "Dahua DVR 2.608.0000.0/2.608.GV00.0 - Authentication Bypass (Metasploit)",
-      "description": "Dahua DVR 2.608.0000.0/2.608.GV00.0 - Authentication Bypass (Metasploit)",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/hardware/webapps/29673.txt"
-    }
-  ],
-  "CVE-2013-3614": [
-    {
-      "source": "exploitdb",
-      "name": "Dahua DVR 2.608.0000.0/2.608.GV00.0 - Authentication Bypass (Metasploit)",
-      "description": "Dahua DVR 2.608.0000.0/2.608.GV00.0 - Authentication Bypass (Metasploit)",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/hardware/webapps/29673.txt"
-    }
-  ],
-  "CVE-2013-3613": [
     {
       "source": "exploitdb",
       "name": "Dahua DVR 2.608.0000.0/2.608.GV00.0 - Authentication Bypass (Metasploit)",
@@ -4601,6 +4567,22 @@
       "name": "Netgear ProSafe - Information Disclosure",
       "description": "Netgear ProSafe - Information Disclosure",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/hardware/webapps/27774.py"
+    }
+  ],
+  "CVE-2013-3316": [
+    {
+      "source": "exploitdb",
+      "name": "Netgear WNR1000 - Authentication Bypass",
+      "description": "Netgear WNR1000 - Authentication Bypass",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/hardware/webapps/24916.txt"
+    }
+  ],
+  "CVE-2013-3317": [
+    {
+      "source": "exploitdb",
+      "name": "Netgear WNR1000 - Authentication Bypass",
+      "description": "Netgear WNR1000 - Authentication Bypass",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/hardware/webapps/24916.txt"
     }
   ],
   "CVE-2013-5030": [
@@ -4965,23 +4947,7 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/java/webapps/38461.txt"
     }
   ],
-  "CVE-2013-1651": [
-    {
-      "source": "exploitdb",
-      "name": "Open-Xchange Server 6 - Multiple Vulnerabilities",
-      "description": "Open-Xchange Server 6 - Multiple Vulnerabilities",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/java/webapps/24791.txt"
-    }
-  ],
   "CVE-2013-1650": [
-    {
-      "source": "exploitdb",
-      "name": "Open-Xchange Server 6 - Multiple Vulnerabilities",
-      "description": "Open-Xchange Server 6 - Multiple Vulnerabilities",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/java/webapps/24791.txt"
-    }
-  ],
-  "CVE-2013-1649": [
     {
       "source": "exploitdb",
       "name": "Open-Xchange Server 6 - Multiple Vulnerabilities",
@@ -6263,14 +6229,6 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/30396.txt"
     }
   ],
-  "CVE-2013-6883": [
-    {
-      "source": "exploitdb",
-      "name": "Ditto Forensic FieldStation 2013Oct15a - Multiple Vulnerabilities",
-      "description": "Ditto Forensic FieldStation 2013Oct15a - Multiple Vulnerabilities",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/30396.txt"
-    }
-  ],
   "CVE-2013-6341": [
     {
       "source": "exploitdb",
@@ -6320,6 +6278,14 @@
     }
   ],
   "CVE-2013-3294": [
+    {
+      "source": "exploitdb",
+      "name": "Exponent CMS 2.2.0 Beta 3 - SQL Injection (SQLi) / Local File Inclusion (LFI)",
+      "description": "Exponent CMS 2.2.0 Beta 3 - SQL Injection (SQLi) / Local File Inclusion (LFI)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/25518.txt"
+    }
+  ],
+  "CVE-2013-3295": [
     {
       "source": "exploitdb",
       "name": "Exponent CMS 2.2.0 Beta 3 - SQL Injection (SQLi) / Local File Inclusion (LFI)",
@@ -6459,7 +6425,23 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/29519.txt"
     }
   ],
+  "CVE-2013-6365": [
+    {
+      "source": "exploitdb",
+      "name": "Horde Groupware Web Mail Edition 5.1.2 - 'edit.php'/'search.php' Cross-Site Request Forgery (CSRF) / 'vbook_name' Cross-Site Scripting (XSS)",
+      "description": "Horde Groupware Web Mail Edition 5.1.2 - 'edit.php'/'search.php' Cross-Site Request Forgery (CSRF) / 'vbook_name' Cross-Site Scripting (XSS)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/29519.txt"
+    }
+  ],
   "CVE-2013-7139": [
+    {
+      "source": "exploitdb",
+      "name": "Horizon QCMS 4.0 - Directory Traversal / SQL Injection (SQLi)",
+      "description": "Horizon QCMS 4.0 - Directory Traversal / SQL Injection (SQLi)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/30917.txt"
+    }
+  ],
+  "CVE-2013-7138": [
     {
       "source": "exploitdb",
       "name": "Horizon QCMS 4.0 - Directory Traversal / SQL Injection (SQLi)",
@@ -6851,14 +6833,6 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/29326.txt"
     }
   ],
-  "CVE-2013-5123": [
-    {
-      "source": "exploitdb",
-      "name": "phlyLabs phlyMail Lite 4.03.04 - 'go' Open Redirect",
-      "description": "phlyLabs phlyMail Lite 4.03.04 - 'go' Open Redirect",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/24086.txt"
-    }
-  ],
   "CVE-2013-4266": [
     {
       "source": "exploitdb",
@@ -7002,24 +6976,24 @@
   "CVE-2013-3241": [
     {
       "source": "exploitdb",
-      "name": "phpMyAdmin 3.5.8/4.0.0-RC2 - Remote Code Execution (RCE) / Local File Inclusion (LFI) / '$GLOBALS' Array Overwrite",
-      "description": "phpMyAdmin 3.5.8/4.0.0-RC2 - Remote Code Execution (RCE) / Local File Inclusion (LFI) / '$GLOBALS' Array Overwrite",
+      "name": "phpMyAdmin 3.5.8/4.0.0-RC2 - Remote Code Execution (RCE)",
+      "description": "phpMyAdmin 3.5.8/4.0.0-RC2 - Remote Code Execution (RCE)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/25003.txt"
     }
   ],
   "CVE-2013-3240": [
     {
       "source": "exploitdb",
-      "name": "phpMyAdmin 3.5.8/4.0.0-RC2 - Remote Code Execution (RCE) / Local File Inclusion (LFI) / '$GLOBALS' Array Overwrite",
-      "description": "phpMyAdmin 3.5.8/4.0.0-RC2 - Remote Code Execution (RCE) / Local File Inclusion (LFI) / '$GLOBALS' Array Overwrite",
+      "name": "phpMyAdmin 3.5.8/4.0.0-RC2 - Remote Code Execution (RCE)",
+      "description": "phpMyAdmin 3.5.8/4.0.0-RC2 - Remote Code Execution (RCE)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/25003.txt"
     }
   ],
   "CVE-2013-3239": [
     {
       "source": "exploitdb",
-      "name": "phpMyAdmin 3.5.8/4.0.0-RC2 - Remote Code Execution (RCE) / Local File Inclusion (LFI) / '$GLOBALS' Array Overwrite",
-      "description": "phpMyAdmin 3.5.8/4.0.0-RC2 - Remote Code Execution (RCE) / Local File Inclusion (LFI) / '$GLOBALS' Array Overwrite",
+      "name": "phpMyAdmin 3.5.8/4.0.0-RC2 - Remote Code Execution (RCE)",
+      "description": "phpMyAdmin 3.5.8/4.0.0-RC2 - Remote Code Execution (RCE)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/25003.txt"
     }
   ],
@@ -7045,14 +7019,6 @@
       "name": "phpVms Virtual Airline Administration 2.1.934/2.1.935 - SQL Injection (SQLi)",
       "description": "phpVms Virtual Airline Administration 2.1.934/2.1.935 - SQL Injection (SQLi)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/24960.txt"
-    }
-  ],
-  "CVE-2013-1744": [
-    {
-      "source": "exploitdb",
-      "name": "PHPWCMS 1.5.4.6 - 'preg_replace' Multiple Vulnerabilities",
-      "description": "PHPWCMS 1.5.4.6 - 'preg_replace' Multiple Vulnerabilities",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/23448.php"
     }
   ],
   "CVE-2013-1469": [
@@ -7203,6 +7169,14 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/24954.txt"
     }
   ],
+  "CVE-2013-2499": [
+    {
+      "source": "exploitdb",
+      "name": "Simple HRM System 2.3 - Blind SQL Injection (SQLi) / Authentication Bypass",
+      "description": "Simple HRM System 2.3 - Blind SQL Injection (SQLi) / Authentication Bypass",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/24954.txt"
+    }
+  ],
   "CVE-2013-0192": [
     {
       "source": "exploitdb",
@@ -7220,6 +7194,14 @@
     }
   ],
   "CVE-2013-5748": [
+    {
+      "source": "exploitdb",
+      "name": "SimpleRisk 20130915-01 - Cross-Site Request Forgery (CSRF) / Stored Cross-Site Scripting (XSS)",
+      "description": "SimpleRisk 20130915-01 - Cross-Site Request Forgery (CSRF) / Stored Cross-Site Scripting (XSS)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/28656.txt"
+    }
+  ],
+  "CVE-2013-5749": [
     {
       "source": "exploitdb",
       "name": "SimpleRisk 20130915-01 - Cross-Site Request Forgery (CSRF) / Stored Cross-Site Scripting (XSS)",
@@ -7306,6 +7288,30 @@
     }
   ],
   "CVE-2013-4670": [
+    {
+      "source": "exploitdb",
+      "name": "Symantec Web Gateway 5.1.0.x - Multiple Vulnerabilities",
+      "description": "Symantec Web Gateway 5.1.0.x - Multiple Vulnerabilities",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/27136.txt"
+    }
+  ],
+  "CVE-2013-1617": [
+    {
+      "source": "exploitdb",
+      "name": "Symantec Web Gateway 5.1.0.x - Multiple Vulnerabilities",
+      "description": "Symantec Web Gateway 5.1.0.x - Multiple Vulnerabilities",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/27136.txt"
+    }
+  ],
+  "CVE-2013-4671": [
+    {
+      "source": "exploitdb",
+      "name": "Symantec Web Gateway 5.1.0.x - Multiple Vulnerabilities",
+      "description": "Symantec Web Gateway 5.1.0.x - Multiple Vulnerabilities",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/27136.txt"
+    }
+  ],
+  "CVE-2013-4672": [
     {
       "source": "exploitdb",
       "name": "Symantec Web Gateway 5.1.0.x - Multiple Vulnerabilities",
@@ -7496,24 +7502,24 @@
   "CVE-2013-6043": [
     {
       "source": "exploitdb",
-      "name": "Webuzo 2.1.3 - OS Command Injection / Reflected Cross-Site Scripting (XSS) / Username Enumeration",
-      "description": "Webuzo 2.1.3 - OS Command Injection / Reflected Cross-Site Scripting (XSS) / Username Enumeration",
+      "name": "Webuzo 2.1.3 - OS Command Injection / Reflected Cross-Site Scripting (XSS)",
+      "description": "Webuzo 2.1.3 - OS Command Injection / Reflected Cross-Site Scripting (XSS)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/31982.txt"
     }
   ],
   "CVE-2013-6042": [
     {
       "source": "exploitdb",
-      "name": "Webuzo 2.1.3 - OS Command Injection / Reflected Cross-Site Scripting (XSS) / Username Enumeration",
-      "description": "Webuzo 2.1.3 - OS Command Injection / Reflected Cross-Site Scripting (XSS) / Username Enumeration",
+      "name": "Webuzo 2.1.3 - OS Command Injection / Reflected Cross-Site Scripting (XSS)",
+      "description": "Webuzo 2.1.3 - OS Command Injection / Reflected Cross-Site Scripting (XSS)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/31982.txt"
     }
   ],
   "CVE-2013-6041": [
     {
       "source": "exploitdb",
-      "name": "Webuzo 2.1.3 - OS Command Injection / Reflected Cross-Site Scripting (XSS) / Username Enumeration",
-      "description": "Webuzo 2.1.3 - OS Command Injection / Reflected Cross-Site Scripting (XSS) / Username Enumeration",
+      "name": "Webuzo 2.1.3 - OS Command Injection / Reflected Cross-Site Scripting (XSS)",
+      "description": "Webuzo 2.1.3 - OS Command Injection / Reflected Cross-Site Scripting (XSS)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/31982.txt"
     }
   ],
@@ -7911,6 +7917,12 @@
       "name": "Xibo 1.4.2 - 'layout' HTML Injection",
       "description": "Xibo 1.4.2 - 'layout' HTML Injection",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/38745.txt"
+    },
+    {
+      "source": "exploitdb",
+      "name": "Xibo 1.4.2 - Cross-Site Request Forgery (CSRF)",
+      "description": "Xibo 1.4.2 - Cross-Site Request Forgery (CSRF)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/38746.html"
     }
   ],
   "CVE-2013-4889": [
@@ -8129,12 +8141,6 @@
       "name": "Microsoft Internet Explorer 9 - 'MS13-055' IEFRAME 'CMarkup::Remove'\u00adPointer\u00adPos Use-After-Free (UAF) Crash (PoC)",
       "description": "Microsoft Internet Explorer 9 - 'MS13-055' IEFRAME 'CMarkup::Remove'\u00adPointer\u00adPos Use-After-Free (UAF) Crash (PoC)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/dos/40923.html"
-    },
-    {
-      "source": "exploitdb",
-      "name": "Microsoft Internet Explorer 8 - CAnchorElement Use-After-Free (UAF) (MS13-055) (Metasploit)",
-      "description": "Microsoft Internet Explorer 8 - CAnchorElement Use-After-Free (UAF) (MS13-055) (Metasploit)",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/remote/28187.rb"
     }
   ],
   "CVE-2013-3661": [
@@ -8276,6 +8282,14 @@
     }
   ],
   "CVE-2013-1592": [
+    {
+      "source": "exploitdb",
+      "name": "SAP NetWeaver Message Server - '_MsJ2EE_AddStatistics' Memory Corruption Crash / 'WRITE_C' Denial of Service (DoS) (PoC)",
+      "description": "SAP NetWeaver Message Server - '_MsJ2EE_AddStatistics' Memory Corruption Crash / 'WRITE_C' Denial of Service (DoS) (PoC)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/dos/24511.txt"
+    }
+  ],
+  "CVE-2013-1593": [
     {
       "source": "exploitdb",
       "name": "SAP NetWeaver Message Server - '_MsJ2EE_AddStatistics' Memory Corruption Crash / 'WRITE_C' Denial of Service (DoS) (PoC)",
@@ -8561,6 +8575,14 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/remote/33071.txt"
     }
   ],
+  "CVE-2013-0141": [
+    {
+      "source": "exploitdb",
+      "name": "McAfee ePolicy Orchestrator 4.6.0 < 4.6.5 - 'ePowner' Multiple Vulnerabilities",
+      "description": "McAfee ePolicy Orchestrator 4.6.0 < 4.6.5 - 'ePowner' Multiple Vulnerabilities",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/remote/33071.txt"
+    }
+  ],
   "CVE-2013-1298": [
     {
       "source": "exploitdb",
@@ -8575,30 +8597,6 @@
       "name": "Microsoft Internet Explorer - textNode Use-After-Free (UAF) (MS13-037) (Metasploit)",
       "description": "Microsoft Internet Explorer - textNode Use-After-Free (UAF) (MS13-037) (Metasploit)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/remote/25999.rb"
-    }
-  ],
-  "CVE-2013-4015": [
-    {
-      "source": "exploitdb",
-      "name": "Microsoft Internet Explorer 8 - CAnchorElement Use-After-Free (UAF) (MS13-055) (Metasploit)",
-      "description": "Microsoft Internet Explorer 8 - CAnchorElement Use-After-Free (UAF) (MS13-055) (Metasploit)",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/remote/28187.rb"
-    }
-  ],
-  "CVE-2013-3846": [
-    {
-      "source": "exploitdb",
-      "name": "Microsoft Internet Explorer 8 - CAnchorElement Use-After-Free (UAF) (MS13-055) (Metasploit)",
-      "description": "Microsoft Internet Explorer 8 - CAnchorElement Use-After-Free (UAF) (MS13-055) (Metasploit)",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/remote/28187.rb"
-    }
-  ],
-  "CVE-2013-3166": [
-    {
-      "source": "exploitdb",
-      "name": "Microsoft Internet Explorer 8 - CAnchorElement Use-After-Free (UAF) (MS13-055) (Metasploit)",
-      "description": "Microsoft Internet Explorer 8 - CAnchorElement Use-After-Free (UAF) (MS13-055) (Metasploit)",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/remote/28187.rb"
     }
   ],
   "CVE-2013-3164": [
@@ -8617,14 +8615,6 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/remote/28187.rb"
     }
   ],
-  "CVE-2013-3161": [
-    {
-      "source": "exploitdb",
-      "name": "Microsoft Internet Explorer 8 - CAnchorElement Use-After-Free (UAF) (MS13-055) (Metasploit)",
-      "description": "Microsoft Internet Explorer 8 - CAnchorElement Use-After-Free (UAF) (MS13-055) (Metasploit)",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/remote/28187.rb"
-    }
-  ],
   "CVE-2013-3153": [
     {
       "source": "exploitdb",
@@ -8633,23 +8623,7 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/remote/28187.rb"
     }
   ],
-  "CVE-2013-3152": [
-    {
-      "source": "exploitdb",
-      "name": "Microsoft Internet Explorer 8 - CAnchorElement Use-After-Free (UAF) (MS13-055) (Metasploit)",
-      "description": "Microsoft Internet Explorer 8 - CAnchorElement Use-After-Free (UAF) (MS13-055) (Metasploit)",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/remote/28187.rb"
-    }
-  ],
   "CVE-2013-3151": [
-    {
-      "source": "exploitdb",
-      "name": "Microsoft Internet Explorer 8 - CAnchorElement Use-After-Free (UAF) (MS13-055) (Metasploit)",
-      "description": "Microsoft Internet Explorer 8 - CAnchorElement Use-After-Free (UAF) (MS13-055) (Metasploit)",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/remote/28187.rb"
-    }
-  ],
-  "CVE-2013-3150": [
     {
       "source": "exploitdb",
       "name": "Microsoft Internet Explorer 8 - CAnchorElement Use-After-Free (UAF) (MS13-055) (Metasploit)",
@@ -8674,22 +8648,6 @@
     }
   ],
   "CVE-2013-3147": [
-    {
-      "source": "exploitdb",
-      "name": "Microsoft Internet Explorer 8 - CAnchorElement Use-After-Free (UAF) (MS13-055) (Metasploit)",
-      "description": "Microsoft Internet Explorer 8 - CAnchorElement Use-After-Free (UAF) (MS13-055) (Metasploit)",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/remote/28187.rb"
-    }
-  ],
-  "CVE-2013-3146": [
-    {
-      "source": "exploitdb",
-      "name": "Microsoft Internet Explorer 8 - CAnchorElement Use-After-Free (UAF) (MS13-055) (Metasploit)",
-      "description": "Microsoft Internet Explorer 8 - CAnchorElement Use-After-Free (UAF) (MS13-055) (Metasploit)",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/remote/28187.rb"
-    }
-  ],
-  "CVE-2013-3145": [
     {
       "source": "exploitdb",
       "name": "Microsoft Internet Explorer 8 - CAnchorElement Use-After-Free (UAF) (MS13-055) (Metasploit)",

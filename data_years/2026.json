@@ -1643,6 +1643,14 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/remote/52683.py"
     }
   ],
+  "CVE-2026-67279": [
+    {
+      "source": "exploitdb",
+      "name": "MikroTik RouterOS 6.0.0/6.49.21/7.0.0/7.23.4/7.24/7.24.2 - Remote Code Execution (RCE)",
+      "description": "MikroTik RouterOS 6.0.0/6.49.21/7.0.0/7.23.4/7.24/7.24.2 - Remote Code Execution (RCE)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/remote/52683.py"
+    }
+  ],
   "CVE-2026-42167": [
     {
       "source": "exploitdb",
@@ -1981,6 +1989,30 @@
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-0740.yaml"
     }
   ],
+  "CVE-2026-41917": [
+    {
+      "source": "exploitdb",
+      "name": "OpenKM 6.3.12 - Multiple",
+      "description": "OpenKM 6.3.12 - Multiple",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/webapps/52520.py"
+    }
+  ],
+  "CVE-2026-42425": [
+    {
+      "source": "exploitdb",
+      "name": "OpenKM 6.3.12 - Multiple",
+      "description": "OpenKM 6.3.12 - Multiple",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/webapps/52520.py"
+    }
+  ],
+  "CVE-2026-42785": [
+    {
+      "source": "exploitdb",
+      "name": "OpenKM 6.3.12 - Multiple",
+      "description": "OpenKM 6.3.12 - Multiple",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/webapps/52520.py"
+    }
+  ],
   "CVE-2026-46368": [
     {
       "source": "exploitdb",
@@ -2047,14 +2079,6 @@
       "name": "Pulpy 0.1.1-Beta - 'validateFsPath()' Filesystem Sandbox Bypass",
       "description": "Pulpy 0.1.1-Beta - 'validateFsPath()' Filesystem Sandbox Bypass",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/webapps/52616.txt"
-    }
-  ],
-  "CVE-2026-26335": [
-    {
-      "source": "exploitdb",
-      "name": "Repetier-Server 1.4.10 - Path Traversal",
-      "description": "Repetier-Server 1.4.10 - Path Traversal",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/webapps/52540.py"
     }
   ],
   "CVE-2026-69137": [
@@ -2153,6 +2177,20 @@
       "name": "PHP2Shell (CVE-2026-109618/CVE-2026-109619) - Active Crash Detection",
       "description": "PHP uses longjmp() for out-of-memory (OOM) errors to exit the current context and abort handling of the request. Some contexts may not properly account for this scenario and leave request memory in an uninitialized state before performing an allocation. The subsequent request cleanup procedure may read or branch on this memory. Multiple OOM strategies can consistently trigger this condition and lead to remote code execution (RCE).\n",
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-109618.yaml"
+    }
+  ],
+  "CVE-2026-109619": [
+    {
+      "source": "exploitdb",
+      "name": "PHP > 5.4 - 'PHP2Shell' Remote Code Execution (RCE)",
+      "description": "PHP > 5.4 - 'PHP2Shell' Remote Code Execution (RCE)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/remote/52704.py"
+    },
+    {
+      "source": "nuclei",
+      "name": "PHP 8.2 < 8.2.35, 8.3 < 8.3.36, 8.4 < 8.4.27, 8.5 < 8.5.12 - Use-After-Free Remote Code Execution",
+      "description": "PHP 8.2 before 8.2.35, 8.3 before 8.3.36, 8.4 before 8.4.27, and 8.5 before 8.5.12 contain a use-after-free caused by request-owned global state that is not reset before the request heap is freed, letting unauthenticated attackers execute arbitrary code in a subsequent request handled by the same worker; exploitation requires a crafted request sequence and a reachable session or INI consumer.\nThis template performs a passive version check against the PHP version disclosed in the X-Powered-By or Server response header and does not send a crafted request. It follows same-origin redirects (same host and port); redirects to another origin are ignored so a third-party response cannot be attributed to the scanned host. Limitations: detection requires the version to be exposed, so hosts with expose_php=Off and no PHP version in the Server header, hosts behind a proxy or FastCGI configuration that strips these headers, and applications that override them are not detected. These headers can also be spoofed, so a match is only as trustworthy as the disclosed header. Builds that backport the fix while keeping the upstream version number (for example 8.2.34-1ubuntu1) still match, so a match reports an affected upstream version rather than confirmed exploitability. Pre-release or development builds of a fixed version (for example 8.2.35RC1) and responses that advertise conflicting versions in different headers are not matched.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-109619.yaml"
     }
   ],
   "CVE-2026-55584": [
@@ -2305,6 +2343,14 @@
       "name": "MixPHP Framework 2.2.17 - Unsafe Deserialization Remote Code Execution (RCE)",
       "description": "MixPHP Framework 2.2.17 - Unsafe Deserialization Remote Code Execution (RCE)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/52590.py"
+    }
+  ],
+  "CVE-2026-49489": [
+    {
+      "source": "exploitdb",
+      "name": "OpenCATS <= 0.9.7.4 - 'sortDirection' Authenticated SQL Injection (SQLi)",
+      "description": "OpenCATS <= 0.9.7.4 - 'sortDirection' Authenticated SQL Injection (SQLi)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/52579.py"
     }
   ],
   "CVE-2026-24849": [
@@ -2801,14 +2847,6 @@
       "name": "WP STAGING - Authorization Bypass",
       "description": "WP STAGING WordPress plugin <= 4.17.0 contains an authorization bypass caused by improper REST URL detection in showLoginForm(), letting unauthenticated attackers access staging site content by appending an empty rest_route parameter, exploit requires staging site login gate active.\n",
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-109586.yaml"
-    }
-  ],
-  "CVE-2026-109619": [
-    {
-      "source": "nuclei",
-      "name": "PHP 8.2 < 8.2.35, 8.3 < 8.3.36, 8.4 < 8.4.27, 8.5 < 8.5.12 - Use-After-Free Remote Code Execution",
-      "description": "PHP 8.2 before 8.2.35, 8.3 before 8.3.36, 8.4 before 8.4.27, and 8.5 before 8.5.12 contain a use-after-free caused by request-owned global state that is not reset before the request heap is freed, letting unauthenticated attackers execute arbitrary code in a subsequent request handled by the same worker; exploitation requires a crafted request sequence and a reachable session or INI consumer.\nThis template performs a passive version check against the PHP version disclosed in the X-Powered-By or Server response header and does not send a crafted request. It follows same-origin redirects (same host and port); redirects to another origin are ignored so a third-party response cannot be attributed to the scanned host. Limitations: detection requires the version to be exposed, so hosts with expose_php=Off and no PHP version in the Server header, hosts behind a proxy or FastCGI configuration that strips these headers, and applications that override them are not detected. These headers can also be spoofed, so a match is only as trustworthy as the disclosed header. Builds that backport the fix while keeping the upstream version number (for example 8.2.34-1ubuntu1) still match, so a match reports an affected upstream version rather than confirmed exploitability. Pre-release or development builds of a fixed version (for example 8.2.35RC1) and responses that advertise conflicting versions in different headers are not matched.\n",
-      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-109619.yaml"
     }
   ],
   "CVE-2026-109991": [
@@ -7273,6 +7311,14 @@
       "name": "Juggle <= 1.6.0 - Unauthenticated Exposed H2 Database Console",
       "description": "Juggle ships the H2 database web console enabled and reachable from\nnon-localhost by default. No application-level authentication covers\nthe /h2-console path, and the shipped default datasource credentials\n(sa/juggle) are known. An unauthenticated remote attacker can reach the\nconsole and, using the default credentials, achieve OS command\nexecution on the host via the H2 CREATE ALIAS Runtime.exec() technique.\n",
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-67208.yaml"
+    }
+  ],
+  "CVE-2026-68524": [
+    {
+      "source": "nuclei",
+      "name": "Apache OFBiz - Pre-Authentication File URI Screen Loading",
+      "description": "Apache OFBiz before 24.09.08 permits an unauthenticated JSON request body to replace the configured main decorator location with a file URI. This template checks whether Web Tools loads its own installed screen through a local file URI. It does not execute commands or prove the temporary-file exploit chain.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-68524.yaml"
     }
   ],
   "CVE-2026-6854": [

@@ -513,6 +513,12 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/linux/webapps/44498.py"
     },
     {
+      "source": "exploitdb",
+      "name": "Apache CouchDB < 2.1.0 - Privilege Escalation / Remote Code Execution (RCE)",
+      "description": "Apache CouchDB < 2.1.0 - Privilege Escalation / Remote Code Execution (RCE)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/linux/webapps/44913.py"
+    },
+    {
       "source": "nuclei",
       "name": "Apache CouchDB 1.7.0 / 2.x < 2.1.1 - Remote Privilege Escalation",
       "description": "Due to differences in the Erlang-based JSON parser and JavaScript-based JSON parser, it is possible in Apache CouchDB before 1.7.0 and 2.x before 2.1.1 to submit _users documents with duplicate keysfor 'roles' used for access control within the database, including the special case '_admin' role, that denotes administrative users. In combination with CVE-2017-12636 (Remote Code Execution), this can be used to give non-admin users access to arbitrary shell commands on the server as the database system user. The JSON parser differences result in behavior that if two 'roles' keys are available in the JSON, the second one will be used for authorizing the document write, but the first 'roles' key is used for subsequent authorization for the newly created user. By design, users can not assign themselves roles. The vulnerability allows non-admin users to give themselves admin privileges.",
@@ -566,8 +572,8 @@
     },
     {
       "source": "exploitdb",
-      "name": "dnaLIMS DNA Sequencing - Directory Traversal / Session Hijacking / Cross-Site Scripting (XSS)",
-      "description": "dnaLIMS DNA Sequencing - Directory Traversal / Session Hijacking / Cross-Site Scripting (XSS)",
+      "name": "dnaLIMS DNA Sequencing - Session Hijacking / Cross-Site Scripting (XSS)",
+      "description": "dnaLIMS DNA Sequencing - Session Hijacking / Cross-Site Scripting (XSS)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/cgi/webapps/41578.txt"
     }
   ],
@@ -697,6 +703,12 @@
       "name": "Kodi 17.0 Local File Inclusion Vulnerability",
       "description": "This module exploits a directory traversal flaw found in Kodi before 17.1.",
       "file": "https://raw.githubusercontent.com/rapid7/metasploit-framework/refs/heads/master/modules/auxiliary/scanner/http/kodi_traversal.rb"
+    },
+    {
+      "source": "exploitdb",
+      "name": "Kodi 17.1 - Directory Traversal",
+      "description": "Kodi 17.1 - Directory Traversal",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/linux/webapps/41312.txt"
     },
     {
       "source": "nuclei",
@@ -1087,6 +1099,12 @@
       "name": "DC/OS Marathon UI Docker Exploit",
       "description": "Utilizing the DCOS Cluster's Marathon UI, an attacker can create\n          a docker container with the '/' path mounted with read/write\n          permissions on the host server that is running the docker container.\n          As the docker container executes command as uid 0 it is honored\n          by the host operating system allowing the attacker to edit/create\n          files owed by root. This exploit abuses this to creates a cron job\n          in the '/etc/cron.d/' path of the host server.\n\n          *Notes: The docker image must be a valid docker image from\n          hub.docker.com. Furthermore the docker container will only\n          deploy if there are resources available in the DC/OS cluster.",
       "file": "https://raw.githubusercontent.com/rapid7/metasploit-framework/refs/heads/master/modules/exploits/linux/http/dcos_marathon.rb"
+    },
+    {
+      "source": "exploitdb",
+      "name": "DC/OS Marathon UI - Docker Container Remote Code Execution (RCE) (Metasploit)",
+      "description": "DC/OS Marathon UI - Docker Container Remote Code Execution (RCE) (Metasploit)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/python/remote/42134.rb"
     }
   ],
   "CVE-2017-14706": [
@@ -1106,8 +1124,8 @@
     },
     {
       "source": "exploitdb",
-      "name": "dnaLIMS DNA Sequencing - Directory Traversal / Session Hijacking / Cross-Site Scripting (XSS)",
-      "description": "dnaLIMS DNA Sequencing - Directory Traversal / Session Hijacking / Cross-Site Scripting (XSS)",
+      "name": "dnaLIMS DNA Sequencing - Session Hijacking / Cross-Site Scripting (XSS)",
+      "description": "dnaLIMS DNA Sequencing - Session Hijacking / Cross-Site Scripting (XSS)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/cgi/webapps/41578.txt"
     }
   ],
@@ -1151,6 +1169,12 @@
       "name": "IPFire proxy.cgi RCE",
       "description": "IPFire, a free linux based open source firewall distribution,\n          version < 2.19 Update Core 110 contains a remote command execution\n          vulnerability in the ids.cgi page in the OINKCODE field.",
       "file": "https://raw.githubusercontent.com/rapid7/metasploit-framework/refs/heads/master/modules/exploits/linux/http/ipfire_oinkcode_exec.rb"
+    },
+    {
+      "source": "exploitdb",
+      "name": "IPFire 2.19 - Remote Code Execution (RCE)",
+      "description": "IPFire 2.19 - Remote Code Execution (RCE)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/cgi/webapps/42149.py"
     }
   ],
   "CVE-2017-1000353": [
@@ -1899,6 +1923,12 @@
       "name": "PlaySMS 1.4 - 'sendfromfile.php?Filename' Authenticated 'Code Execution (Metasploit)",
       "description": "PlaySMS 1.4 - 'sendfromfile.php?Filename' Authenticated 'Code Execution (Metasploit)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/remote/44599.rb"
+    },
+    {
+      "source": "exploitdb",
+      "name": "PlaySMS 1.4 - '/sendfromfile.php' Remote Code Execution (RCE) / Unrestricted File Upload",
+      "description": "PlaySMS 1.4 - '/sendfromfile.php' Remote Code Execution (RCE) / Unrestricted File Upload",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/42003.txt"
     }
   ],
   "CVE-2017-9101": [
@@ -2053,6 +2083,12 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/jsp/webapps/42966.py"
     },
     {
+      "source": "exploitdb",
+      "name": "Apache Tomcat < 9.0.1 (Beta) / < 8.5.23 / < 8.0.47 / < 7.0.8 - JSP Upload Bypass / Remote Code Execution (RCE) (1)",
+      "description": "Apache Tomcat < 9.0.1 (Beta) / < 8.5.23 / < 8.0.47 / < 7.0.8 - JSP Upload Bypass / Remote Code Execution (RCE) (1)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/webapps/42953.txt"
+    },
+    {
       "source": "nuclei",
       "name": "Apache Tomcat - Remote Code Execution",
       "description": "When running Apache Tomcat versions 9.0.0.M1 to 9.0.0, 8.5.0 to 8.5.22, 8.0.0.RC1 to 8.0.46 and 7.0.0 to 7.0.81 with HTTP PUTs enabled (e.g. via setting the readonly initialisation parameter of the Default servlet to false) it was possible to upload a JSP file to the server via a specially crafted request. This JSP could then be requested and any code it contained would be executed by the server.\n",
@@ -2107,18 +2143,6 @@
       "name": "Solaris RSH Stack Clash Privilege Escalation",
       "description": "This module exploits a vulnerability in RSH on unpatched Solaris\n          systems which allows users to gain root privileges.\n\n          The stack guard page on unpatched Solaris systems is of\n          insufficient size to prevent collisions between the stack\n          and heap memory, aka Stack Clash.\n\n          This module uploads and executes Qualys' Solaris_rsh.c exploit,\n          which exploits a vulnerability in RSH to bypass the stack guard\n          page to write to the stack and create a SUID root shell.\n\n          This module has offsets for Solaris versions 11.1 (x86) and\n          Solaris 11.3 (x86).\n\n          Exploitation will usually complete within a few minutes using\n          the default number of worker threads (10). Occasionally,\n          exploitation will fail. If the target system is vulnerable,\n          usually re-running the exploit will be successful.\n\n          This module has been tested successfully on Solaris 11.1 (x86)\n          and Solaris 11.3 (x86).",
       "file": "https://raw.githubusercontent.com/rapid7/metasploit-framework/refs/heads/master/modules/exploits/solaris/local/rsh_stack_clash_priv_esc.rb"
-    },
-    {
-      "source": "exploitdb",
-      "name": "Oracle Solaris 11.1/11.3 - 'Stack Clash' RSH Local Privilege Escalation (LPE) (Metasploit)",
-      "description": "Oracle Solaris 11.1/11.3 - 'Stack Clash' RSH Local Privilege Escalation (LPE) (Metasploit)",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/solaris/local/45625.rb"
-    },
-    {
-      "source": "exploitdb",
-      "name": "Oracle Solaris 11.1/11.3 - 'Stack Clash' RSH Local Privilege Escalation (LPE) (Metasploit)",
-      "description": "Oracle Solaris 11.1/11.3 - 'Stack Clash' RSH Local Privilege Escalation (LPE) (Metasploit)",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/solaris/local/45625.rb"
     }
   ],
   "CVE-2017-3629": [
@@ -2433,6 +2457,18 @@
       "name": "Sync Breeze Enterprise 9.5.16 - Import Command Buffer Overflow",
       "description": "This module exploits a buffer overflow in Sync Breeze Enterprise 9.5.16\n          by using the import command option to import a specially crafted xml file.",
       "file": "https://raw.githubusercontent.com/rapid7/metasploit-framework/refs/heads/master/modules/exploits/windows/fileformat/syncbreeze_xml.rb"
+    },
+    {
+      "source": "exploitdb",
+      "name": "Disk Sorter Enterprise 9.5.12 - 'Import Command' Local SEH Buffer Overflow",
+      "description": "Disk Sorter Enterprise 9.5.12 - 'Import Command' Local SEH Buffer Overflow",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/local/41771.py"
+    },
+    {
+      "source": "exploitdb",
+      "name": "DiskBoss Enterprise 7.8.16 - 'Import Command' Local Buffer Overflow",
+      "description": "DiskBoss Enterprise 7.8.16 - 'Import Command' Local Buffer Overflow",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/local/41772.py"
     },
     {
       "source": "exploitdb",
@@ -2945,6 +2981,12 @@
       "name": "SysGauge 1.5.18 SMTP Validation Buffer Overflow",
       "description": "This module will setup an SMTP server expecting a connection from SysGauge 1.5.18\n          via its SMTP server validation. The module sends a malicious response along in the\n          220 service ready response and exploits the client, resulting in an unprivileged shell.",
       "file": "https://raw.githubusercontent.com/rapid7/metasploit-framework/refs/heads/master/modules/exploits/windows/smtp/sysgauge_client_bof.rb"
+    },
+    {
+      "source": "exploitdb",
+      "name": "SysGauge 1.5.18 - SMTP Connection Verification Buffer Overflow / Remote Code Execution (RCE)",
+      "description": "SysGauge 1.5.18 - SMTP Connection Verification Buffer Overflow / Remote Code Execution (RCE)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/remote/41479.py"
     }
   ],
   "CVE-2017-14937": [
@@ -3218,16 +3260,16 @@
   "CVE-2017-6529": [
     {
       "source": "exploitdb",
-      "name": "dnaLIMS DNA Sequencing - Directory Traversal / Session Hijacking / Cross-Site Scripting (XSS)",
-      "description": "dnaLIMS DNA Sequencing - Directory Traversal / Session Hijacking / Cross-Site Scripting (XSS)",
+      "name": "dnaLIMS DNA Sequencing - Session Hijacking / Cross-Site Scripting (XSS)",
+      "description": "dnaLIMS DNA Sequencing - Session Hijacking / Cross-Site Scripting (XSS)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/cgi/webapps/41578.txt"
     }
   ],
   "CVE-2017-6528": [
     {
       "source": "exploitdb",
-      "name": "dnaLIMS DNA Sequencing - Directory Traversal / Session Hijacking / Cross-Site Scripting (XSS)",
-      "description": "dnaLIMS DNA Sequencing - Directory Traversal / Session Hijacking / Cross-Site Scripting (XSS)",
+      "name": "dnaLIMS DNA Sequencing - Session Hijacking / Cross-Site Scripting (XSS)",
+      "description": "dnaLIMS DNA Sequencing - Session Hijacking / Cross-Site Scripting (XSS)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/cgi/webapps/41578.txt"
     }
   ],
@@ -3283,6 +3325,20 @@
       "name": "Innotube ITGuard-Manager 0.0.0.1 - 'username' Unauthenticated Command Injection",
       "description": "Innotube ITGuard-Manager 0.0.0.1 - 'username' Unauthenticated Command Injection",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/cgi/webapps/43343.txt"
+    }
+  ],
+  "CVE-2017-14942": [
+    {
+      "source": "exploitdb",
+      "name": "Intelbras WRN150 - Authentication Bypass / Configuration Download",
+      "description": "Intelbras WRN150 - Authentication Bypass / Configuration Download",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/cgi/webapps/42916.txt"
+    },
+    {
+      "source": "nuclei",
+      "name": "Intelbras WRN 150 - Authentication Bypass",
+      "description": "Intelbras WRN 150 router is vulnerable to authentication bypass through cookie manipulation. An attacker can bypass authentication and download the router configuration file by manipulating the admin:language cookie.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2017/CVE-2017-14942.yaml"
     }
   ],
   "CVE-2017-16787": [
@@ -3641,6 +3697,20 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/hardware/dos/43776.py"
     }
   ],
+  "CVE-2017-7005": [
+    {
+      "source": "exploitdb",
+      "name": "Sony Playstation 4 (PS4) 5.01 < 5.05 - WebKit Code Execution (PoC)",
+      "description": "Sony Playstation 4 (PS4) 5.01 < 5.05 - WebKit Code Execution (PoC)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/hardware/dos/44197.md"
+    },
+    {
+      "source": "exploitdb",
+      "name": "WebKit JSC - 'JSGlobalObject::haveABadTime' Type Confusion Crashes (PoC)",
+      "description": "WebKit JSC - 'JSGlobalObject::haveABadTime' Type Confusion Crashes (PoC)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/dos/42188.html"
+    }
+  ],
   "CVE-2017-20222": [
     {
       "source": "exploitdb",
@@ -3821,38 +3891,6 @@
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2017/CVE-2017-8225.yaml"
     }
   ],
-  "CVE-2017-8224": [
-    {
-      "source": "exploitdb",
-      "name": "Wireless IP Camera (P2P) WIFICAM - Remote Code Execution (RCE)",
-      "description": "Wireless IP Camera (P2P) WIFICAM - Remote Code Execution (RCE)",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/hardware/remote/43142.c"
-    }
-  ],
-  "CVE-2017-8223": [
-    {
-      "source": "exploitdb",
-      "name": "Wireless IP Camera (P2P) WIFICAM - Remote Code Execution (RCE)",
-      "description": "Wireless IP Camera (P2P) WIFICAM - Remote Code Execution (RCE)",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/hardware/remote/43142.c"
-    }
-  ],
-  "CVE-2017-8222": [
-    {
-      "source": "exploitdb",
-      "name": "Wireless IP Camera (P2P) WIFICAM - Remote Code Execution (RCE)",
-      "description": "Wireless IP Camera (P2P) WIFICAM - Remote Code Execution (RCE)",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/hardware/remote/43142.c"
-    }
-  ],
-  "CVE-2017-8221": [
-    {
-      "source": "exploitdb",
-      "name": "Wireless IP Camera (P2P) WIFICAM - Remote Code Execution (RCE)",
-      "description": "Wireless IP Camera (P2P) WIFICAM - Remote Code Execution (RCE)",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/hardware/remote/43142.c"
-    }
-  ],
   "CVE-2017-9243": [
     {
       "source": "exploitdb",
@@ -3904,24 +3942,24 @@
   "CVE-2017-17739": [
     {
       "source": "exploitdb",
-      "name": "BrightSign Digital Signage - Multiple Vulnerabilities",
-      "description": "BrightSign Digital Signage - Multiple Vulnerabilities",
+      "name": "BrightSign Digital Signage - Directory Traversal",
+      "description": "BrightSign Digital Signage - Directory Traversal",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/hardware/webapps/43364.txt"
     }
   ],
   "CVE-2017-17738": [
     {
       "source": "exploitdb",
-      "name": "BrightSign Digital Signage - Multiple Vulnerabilities",
-      "description": "BrightSign Digital Signage - Multiple Vulnerabilities",
+      "name": "BrightSign Digital Signage - Directory Traversal",
+      "description": "BrightSign Digital Signage - Directory Traversal",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/hardware/webapps/43364.txt"
     }
   ],
   "CVE-2017-17737": [
     {
       "source": "exploitdb",
-      "name": "BrightSign Digital Signage - Multiple Vulnerabilities",
-      "description": "BrightSign Digital Signage - Multiple Vulnerabilities",
+      "name": "BrightSign Digital Signage - Directory Traversal",
+      "description": "BrightSign Digital Signage - Directory Traversal",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/hardware/webapps/43364.txt"
     }
   ],
@@ -4477,6 +4515,20 @@
       "name": "Spring Data REST < 2.6.9 (Ingalls SR9) / 3.0.1 (Kay SR1) - PATCH Request Remote Code Execution",
       "description": "Spring Data REST < 2.6.9 and 3.0.1, Spring Boot < 1.5.9 and 2.0 M6 contain a remote code execution caused by processing malicious PATCH requests with crafted JSON data, letting attackers execute arbitrary Java code, exploit requires sending malicious PATCH requests.\n",
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2017/CVE-2017-8046.yaml"
+    }
+  ],
+  "CVE-2017-9072": [
+    {
+      "source": "exploitdb",
+      "name": "RSA Authentication Manager 8.2.1.4.0-build1394922 / < 8.3 P1 - 'ImportTokenJob.do' XML External Entity (XXE) / Reflected Cross-Site Scripting (XSS)",
+      "description": "RSA Authentication Manager 8.2.1.4.0-build1394922 / < 8.3 P1 - 'ImportTokenJob.do' XML External Entity (XXE) / Reflected Cross-Site Scripting (XSS)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/java/webapps/44634.txt"
+    },
+    {
+      "source": "exploitdb",
+      "name": "RSA Authentication Manager 8.2.1.4.0-build1394922 / < 8.3 P1 - 'ImportTokenJob.do' XML External Entity (XXE) / Reflected Cross-Site Scripting (XSS)",
+      "description": "RSA Authentication Manager 8.2.1.4.0-build1394922 / < 8.3 P1 - 'ImportTokenJob.do' XML External Entity (XXE) / Reflected Cross-Site Scripting (XSS)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/java/webapps/44634.txt"
     }
   ],
   "CVE-2017-20220": [
@@ -5079,6 +5131,14 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/linux/dos/42399.txt"
     }
   ],
+  "CVE-2017-15185": [
+    {
+      "source": "exploitdb",
+      "name": "libvorbis 1.3.5 - Out of Memory / NULL Pointer Dereference",
+      "description": "libvorbis 1.3.5 - Out of Memory / NULL Pointer Dereference",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/linux/dos/42399.txt"
+    }
+  ],
   "CVE-2017-15649": [
     {
       "source": "exploitdb",
@@ -5189,6 +5249,14 @@
       "name": "Linux Kernel <= 4.13.1 - 'BlueBorne' BlueTooth Buffer Overflow Crash (PoC)",
       "description": "Linux Kernel <= 4.13.1 - 'BlueBorne' BlueTooth Buffer Overflow Crash (PoC)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/linux/dos/42762.txt"
+    }
+  ],
+  "CVE-2017-20226": [
+    {
+      "source": "exploitdb",
+      "name": "Mapscrn 2.03 - Local Buffer Overflow",
+      "description": "Mapscrn 2.03 - Local Buffer Overflow",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/linux/dos/42144.py"
     }
   ],
   "CVE-2017-17833": [
@@ -5467,6 +5535,14 @@
       "name": "Linux Kernel < 4.11.8 - 'mq_notify: double sock_put()' Local Privilege Escalation (LPE)",
       "description": "Linux Kernel < 4.11.8 - 'mq_notify: double sock_put()' Local Privilege Escalation (LPE)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/linux/local/45553.c"
+    }
+  ],
+  "CVE-2017-20229": [
+    {
+      "source": "exploitdb",
+      "name": "MAWK 1.3.3-17 - Local Buffer Overflow",
+      "description": "MAWK 1.3.3-17 - Local Buffer Overflow",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/linux/local/42357.py"
     }
   ],
   "CVE-2017-6970": [
@@ -6943,14 +7019,6 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/dos/42375.js"
     }
   ],
-  "CVE-2017-7005": [
-    {
-      "source": "exploitdb",
-      "name": "WebKit JSC - 'JSGlobalObject::haveABadTime' Type Confusion Crashes (PoC)",
-      "description": "WebKit JSC - 'JSGlobalObject::haveABadTime' Type Confusion Crashes (PoC)",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/dos/42188.html"
-    }
-  ],
   "CVE-2017-6980": [
     {
       "source": "exploitdb",
@@ -7161,6 +7229,14 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/42755.txt"
     }
   ],
+  "CVE-2017-12928": [
+    {
+      "source": "exploitdb",
+      "name": "Tecnovision DLX Spot - SSH Backdoor Access",
+      "description": "Tecnovision DLX Spot - SSH Backdoor Access",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/remote/42753.txt"
+    }
+  ],
   "CVE-2017-4914": [
     {
       "source": "exploitdb",
@@ -7351,6 +7427,14 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/webapps/43123.txt"
     }
   ],
+  "CVE-2017-20239": [
+    {
+      "source": "exploitdb",
+      "name": "MDwiki < 0.6.2 - Cross-Site Scripting (XSS)",
+      "description": "MDwiki < 0.6.2 - Cross-Site Scripting (XSS)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/webapps/46097.md"
+    }
+  ],
   "CVE-2017-16884": [
     {
       "source": "exploitdb",
@@ -7504,6 +7588,14 @@
     }
   ],
   "CVE-2017-1000373": [
+    {
+      "source": "exploitdb",
+      "name": "OpenBSD - 'at Stack Clash' Local Privilege Escalation (LPE)",
+      "description": "OpenBSD - 'at Stack Clash' Local Privilege Escalation (LPE)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/openbsd/local/42271.c"
+    }
+  ],
+  "CVE-2017-1000372": [
     {
       "source": "exploitdb",
       "name": "OpenBSD - 'at Stack Clash' Local Privilege Escalation (LPE)",
@@ -7859,6 +7951,46 @@
       "name": "DomainSale PHP Script 1.0 - 'id' SQL Injection (SQLi)",
       "description": "DomainSale PHP Script 1.0 - 'id' SQL Injection (SQLi)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/43235.txt"
+    }
+  ],
+  "CVE-2017-15378": [
+    {
+      "source": "exploitdb",
+      "name": "E-Sic Software livre CMS - 'cpfcnpj' SQL Injection (SQLi)",
+      "description": "E-Sic Software livre CMS - 'cpfcnpj' SQL Injection (SQLi)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/42981.txt"
+    }
+  ],
+  "CVE-2017-15381": [
+    {
+      "source": "exploitdb",
+      "name": "E-Sic Software livre CMS - 'f' SQL Injection (SQLi)",
+      "description": "E-Sic Software livre CMS - 'f' SQL Injection (SQLi)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/42982.txt"
+    }
+  ],
+  "CVE-2017-15373": [
+    {
+      "source": "exploitdb",
+      "name": "E-Sic Software livre CMS - 'q' SQL Injection (SQLi)",
+      "description": "E-Sic Software livre CMS - 'q' SQL Injection (SQLi)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/42979.txt"
+    }
+  ],
+  "CVE-2017-15379": [
+    {
+      "source": "exploitdb",
+      "name": "E-Sic Software livre CMS 1.0 - 'login'/'password' SQL Injection (SQLi) / Authentication Bypass",
+      "description": "E-Sic Software livre CMS 1.0 - 'login'/'password' SQL Injection (SQLi) / Authentication Bypass",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/42980.txt"
+    }
+  ],
+  "CVE-2017-15380": [
+    {
+      "source": "exploitdb",
+      "name": "E-Sic Software livre CMS 1.0 - Cross-Site Scripting (XSS)",
+      "description": "E-Sic Software livre CMS 1.0 - Cross-Site Scripting (XSS)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/42983.txt"
     }
   ],
   "CVE-2017-14717": [
@@ -8927,6 +9059,14 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/42043.txt"
     }
   ],
+  "CVE-2017-12760": [
+    {
+      "source": "exploitdb",
+      "name": "Mobiketa 3.5 - 'view'/'use' Authenticated SQL Injection (SQLi)",
+      "description": "Mobiketa 3.5 - 'view'/'use' Authenticated SQL Injection (SQLi)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/41283.txt"
+    }
+  ],
   "CVE-2017-14841": [
     {
       "source": "exploitdb",
@@ -9803,6 +9943,14 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/43080.txt"
     }
   ],
+  "CVE-2017-18049": [
+    {
+      "source": "exploitdb",
+      "name": "SilverStripe CMS 3.6.2 - 'First Name' Authenticated CSV Excel Macro Injection",
+      "description": "SilverStripe CMS 3.6.2 - 'First Name' Authenticated CSV Excel Macro Injection",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/43396.txt"
+    }
+  ],
   "CVE-2017-17593": [
     {
       "source": "exploitdb",
@@ -10206,6 +10354,14 @@
     }
   ],
   "CVE-2017-18601": [
+    {
+      "source": "exploitdb",
+      "name": "WordPress Plugin IBPS Online Exam 1.0 - 'id' Authenticated SQL Injection (SQLi) / Stored Cross-Site Scripting (XSS)",
+      "description": "WordPress Plugin IBPS Online Exam 1.0 - 'id' Authenticated SQL Injection (SQLi) / Stored Cross-Site Scripting (XSS)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/42351.txt"
+    }
+  ],
+  "CVE-2017-18602": [
     {
       "source": "exploitdb",
       "name": "WordPress Plugin IBPS Online Exam 1.0 - 'id' Authenticated SQL Injection (SQLi) / Stored Cross-Site Scripting (XSS)",
@@ -11889,6 +12045,14 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/dos/41945.c"
     }
   ],
+  "CVE-2017-7720": [
+    {
+      "source": "exploitdb",
+      "name": "PrivateTunnel Client 2.8 - 'password' Local SEH Buffer Overflow Crash (PoC)",
+      "description": "PrivateTunnel Client 2.8 - 'password' Local SEH Buffer Overflow Crash (PoC)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/dos/41916.py"
+    }
+  ],
   "CVE-2017-15271": [
     {
       "source": "exploitdb",
@@ -11898,6 +12062,22 @@
     }
   ],
   "CVE-2017-15270": [
+    {
+      "source": "exploitdb",
+      "name": "PSFTPd Windows FTP Server 10.0.4 Build 729 - Log Injection / Use-After-Free (UAF) Crash (PoC)",
+      "description": "PSFTPd Windows FTP Server 10.0.4 Build 729 - Log Injection / Use-After-Free (UAF) Crash (PoC)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/dos/43144.txt"
+    }
+  ],
+  "CVE-2017-15269": [
+    {
+      "source": "exploitdb",
+      "name": "PSFTPd Windows FTP Server 10.0.4 Build 729 - Log Injection / Use-After-Free (UAF) Crash (PoC)",
+      "description": "PSFTPd Windows FTP Server 10.0.4 Build 729 - Log Injection / Use-After-Free (UAF) Crash (PoC)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/dos/43144.txt"
+    }
+  ],
+  "CVE-2017-15272": [
     {
       "source": "exploitdb",
       "name": "PSFTPd Windows FTP Server 10.0.4 Build 729 - Log Injection / Use-After-Free (UAF) Crash (PoC)",
@@ -12067,6 +12247,14 @@
       "name": "Diving Log 6.0 - XML External Entity (XXE)",
       "description": "Diving Log 6.0 - XML External Entity (XXE)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/local/43187.txt"
+    }
+  ],
+  "CVE-2017-1000475": [
+    {
+      "source": "exploitdb",
+      "name": "FreeSSHd 1.3.1 - 'FreeSSHDService' Unquoted Service Path",
+      "description": "FreeSSHd 1.3.1 - 'FreeSSHDService' Unquoted Service Path",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/local/48044.txt"
     }
   ],
   "CVE-2017-6953": [
@@ -12301,6 +12489,14 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/local/43109.c"
     }
   ],
+  "CVE-2017-20225": [
+    {
+      "source": "exploitdb",
+      "name": "TiEmu <= 2.08 - Local Buffer Overflow",
+      "description": "TiEmu <= 2.08 - Local Buffer Overflow",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/local/42087.py"
+    }
+  ],
   "CVE-2017-6178": [
     {
       "source": "exploitdb",
@@ -12533,6 +12729,14 @@
       "name": "SpiceWorks 7.5 TFTP - Remote File Overwrite / Upload",
       "description": "SpiceWorks 7.5 TFTP - Remote File Overwrite / Upload",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/remote/41825.txt"
+    }
+  ],
+  "CVE-2017-17099": [
+    {
+      "source": "exploitdb",
+      "name": "SyncBreeze Enterprise 10.1.16 - Unauthenticated Remote SEH Buffer Overflow (Metasploit)",
+      "description": "SyncBreeze Enterprise 10.1.16 - Unauthenticated Remote SEH Buffer Overflow (Metasploit)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/remote/42984.rb"
     }
   ],
   "CVE-2017-14084": [
@@ -12999,14 +13203,6 @@
       "name": "Node.js <8.6.0 - Directory Traversal",
       "description": "Node.js before 8.6.0 allows remote attackers to access unintended files because a change to \"..\" handling is incompatible with the pathname validation used by unspecified community modules.",
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2017/CVE-2017-14849.yaml"
-    }
-  ],
-  "CVE-2017-14942": [
-    {
-      "source": "nuclei",
-      "name": "Intelbras WRN 150 - Authentication Bypass",
-      "description": "Intelbras WRN 150 router is vulnerable to authentication bypass through cookie manipulation. An attacker can bypass authentication and download the router configuration file by manipulating the admin:language cookie.\n",
-      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2017/CVE-2017-14942.yaml"
     }
   ],
   "CVE-2017-15363": [

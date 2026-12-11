@@ -286,6 +286,12 @@
     },
     {
       "source": "exploitdb",
+      "name": "Citrix Application Delivery Controller and Citrix Gateway - Remote Code Execution (RCE)",
+      "description": "Citrix Application Delivery Controller and Citrix Gateway - Remote Code Execution (RCE)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/webapps/47902.py"
+    },
+    {
+      "source": "exploitdb",
       "name": "Citrix Application Delivery Controller and Citrix Gateway - Remote Code Execution (RCE) (PoC)",
       "description": "Citrix Application Delivery Controller and Citrix Gateway - Remote Code Execution (RCE) (PoC)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/webapps/47901.sh"
@@ -465,6 +471,12 @@
       "name": "TVT NVMS-1000 Directory Traversal",
       "description": "This module exploits an unauthenticated directory traversal vulnerability which\n          exists in TVT network surveillance management software-1000 version 3.4.1.\n          NVMS listens by default on port 80.",
       "file": "https://raw.githubusercontent.com/rapid7/metasploit-framework/refs/heads/master/modules/auxiliary/scanner/http/tvt_nvms_traversal.rb"
+    },
+    {
+      "source": "exploitdb",
+      "name": "TVT NVMS 1000 - Directory Traversal (1)",
+      "description": "TVT NVMS 1000 - Directory Traversal (1)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/hardware/webapps/47774.txt"
     },
     {
       "source": "exploitdb",
@@ -659,6 +671,12 @@
       "name": "Cisco UCS-IMC Supervisor 2.2.0.0 - Authentication Bypass",
       "description": "Cisco UCS-IMC Supervisor 2.2.0.0 - Authentication Bypass",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/hardware/webapps/51589.py"
+    },
+    {
+      "source": "exploitdb",
+      "name": "Cisco UCS Director/Integrated Management Controller Supervisor/UCS Director Express for Big Data - Multiple Vulnerabilities",
+      "description": "Cisco UCS Director/Integrated Management Controller Supervisor/UCS Director Express for Big Data - Multiple Vulnerabilities",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/remote/47313.txt"
     }
   ],
   "CVE-2019-1936": [
@@ -667,6 +685,12 @@
       "name": "Cisco UCS Director Unauthenticated Remote Code Execution",
       "description": "The Cisco UCS Director virtual appliance contains two flaws that can be combined\n          and abused by an attacker to achieve remote code execution as root.\n          The first one, CVE-2019-1937, is an authentication bypass, that allows the\n          attacker to authenticate as an administrator.\n          The second one, CVE-2019-1936, is a command injection in a password change form,\n          that allows the attacker to inject commands that will execute as root.\n          This module combines both vulnerabilities to achieve the unauthenticated command\n          injection as root.\n          It has been tested with Cisco UCS Director virtual machines 6.6.0 and 6.7.0.\n          Note that Cisco also mentions in their advisory that their IMC Supervisor and\n          UCS Director Express are also affected by these vulnerabilities, but this module\n          was not tested with those products.",
       "file": "https://raw.githubusercontent.com/rapid7/metasploit-framework/refs/heads/master/modules/exploits/linux/http/cisco_ucs_rce.rb"
+    },
+    {
+      "source": "exploitdb",
+      "name": "Cisco UCS Director/Integrated Management Controller Supervisor/UCS Director Express for Big Data - Multiple Vulnerabilities",
+      "description": "Cisco UCS Director/Integrated Management Controller Supervisor/UCS Director Express for Big Data - Multiple Vulnerabilities",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/remote/47313.txt"
     }
   ],
   "CVE-2019-1821": [
@@ -893,6 +917,12 @@
       "name": "rConfig 3.9.3 - Authenticated Remote Code Execution (RCE)",
       "description": "rConfig 3.9.3 - Authenticated Remote Code Execution (RCE)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/47982.py"
+    },
+    {
+      "source": "exploitdb",
+      "name": "rConfig 3.9.4 - 'searchField' Unauthenticated SQL Injection (SQLi) / 'path' Command Injection / Local Privilege Escalation (LPE) / Remote Code Execution (RCE)",
+      "description": "rConfig 3.9.4 - 'searchField' Unauthenticated SQL Injection (SQLi) / 'path' Command Injection / Local Privilege Escalation (LPE) / Remote Code Execution (RCE)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/48261.py"
     }
   ],
   "CVE-2019-15107": [
@@ -1217,6 +1247,12 @@
       "name": "Cisco UCS Director default scpuser password",
       "description": "This module abuses a known default password on Cisco UCS Director. The 'scpuser'\n          has the password of 'scpuser', and allows an attacker to login to the virtual appliance\n          via SSH.\n          This module  has been tested with Cisco UCS Director virtual machines 6.6.0 and 6.7.0.\n          Note that Cisco also mentions in their advisory that their IMC Supervisor and\n          UCS Director Express are also affected by these vulnerabilities, but this module\n          was not tested with those products.",
       "file": "https://raw.githubusercontent.com/rapid7/metasploit-framework/refs/heads/master/modules/exploits/linux/ssh/cisco_ucs_scpuser.rb"
+    },
+    {
+      "source": "exploitdb",
+      "name": "Cisco UCS Director/Integrated Management Controller Supervisor/UCS Director Express for Big Data - Multiple Vulnerabilities",
+      "description": "Cisco UCS Director/Integrated Management Controller Supervisor/UCS Director Express for Big Data - Multiple Vulnerabilities",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/remote/47313.txt"
     },
     {
       "source": "exploitdb",
@@ -1825,6 +1861,12 @@
       "name": "FreeSWITCH Event Socket Command Execution",
       "description": "This module uses the FreeSWITCH event socket interface\n          to execute system commands using the `system` API command.\n\n          The event socket service is enabled by default and listens\n          on TCP port 8021 on the local network interface.\n\n          This module has been tested successfully on FreeSWITCH versions:\n\n          1.6.10-17-726448d~44bit on FreeSWITCH-Deb8-TechPreview virtual machine;\n          1.8.4~64bit on Ubuntu 19.04 (x64); and\n          1.10.1~64bit on Windows 7 SP1 (EN) (x64).",
       "file": "https://raw.githubusercontent.com/rapid7/metasploit-framework/refs/heads/master/modules/exploits/multi/misc/freeswitch_event_socket_cmd_exec.rb"
+    },
+    {
+      "source": "exploitdb",
+      "name": "FreeSWITCH - Event Socket Default Credentials / Remote Command Execution (Metasploit)",
+      "description": "FreeSWITCH - Event Socket Default Credentials / Remote Command Execution (Metasploit)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/remote/47698.rb"
     },
     {
       "source": "nuclei",
@@ -2891,6 +2933,14 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/aspx/webapps/47014.py"
     }
   ],
+  "CVE-2019-10720": [
+    {
+      "source": "exploitdb",
+      "name": "BlogEngine.NET 3.3.6/3.3.7 - 'theme' Authenticated Directory Traversal / Remote Code Execution (RCE)",
+      "description": "BlogEngine.NET 3.3.6/3.3.7 - 'theme' Authenticated Directory Traversal / Remote Code Execution (RCE)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/aspx/webapps/47011.py"
+    }
+  ],
   "CVE-2019-6714": [
     {
       "source": "exploitdb",
@@ -3137,6 +3187,38 @@
       "name": "eMerge50P 5000P 4.6.07 - Remote Code Execution (RCE)",
       "description": "eMerge50P 5000P 4.6.07 - Remote Code Execution (RCE)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/cgi/webapps/47624.sh"
+    }
+  ],
+  "CVE-2019-7266": [
+    {
+      "source": "exploitdb",
+      "name": "eMerge50P 5000P 4.6.07 - Remote Code Execution (RCE)",
+      "description": "eMerge50P 5000P 4.6.07 - Remote Code Execution (RCE)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/cgi/webapps/47624.sh"
+    }
+  ],
+  "CVE-2019-7267": [
+    {
+      "source": "exploitdb",
+      "name": "eMerge50P 5000P 4.6.07 - Remote Code Execution (RCE)",
+      "description": "eMerge50P 5000P 4.6.07 - Remote Code Execution (RCE)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/cgi/webapps/47624.sh"
+    }
+  ],
+  "CVE-2019-7268": [
+    {
+      "source": "exploitdb",
+      "name": "eMerge50P 5000P 4.6.07 - Remote Code Execution (RCE)",
+      "description": "eMerge50P 5000P 4.6.07 - Remote Code Execution (RCE)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/cgi/webapps/47624.sh"
+    }
+  ],
+  "CVE-2019-12489": [
+    {
+      "source": "exploitdb",
+      "name": "Fastweb Fastgate 0.00.81 - Remote Code Execution (RCE)",
+      "description": "Fastweb Fastgate 0.00.81 - Remote Code Execution (RCE)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/cgi/webapps/47654.py"
     }
   ],
   "CVE-2019-6275": [
@@ -4031,6 +4113,14 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/hardware/webapps/47644.py"
     }
   ],
+  "CVE-2019-7667": [
+    {
+      "source": "exploitdb",
+      "name": "FlexAir Access Control 2.3.35 - Authentication Bypass",
+      "description": "FlexAir Access Control 2.3.35 - Authentication Bypass",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/hardware/webapps/47644.py"
+    }
+  ],
   "CVE-2019-9189": [
     {
       "source": "exploitdb",
@@ -4107,6 +4197,12 @@
       "name": "Intelbras Router RF1200 1.1.3 - Cross-Site Request Forgery (CSRF)",
       "description": "Intelbras Router RF1200 1.1.3 - Cross-Site Request Forgery (CSRF)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/hardware/webapps/47738.html"
+    },
+    {
+      "source": "exploitdb",
+      "name": "Intelbras Router WRN150 1.0.18 - Cross-Site Request Forgery (CSRF)",
+      "description": "Intelbras Router WRN150 1.0.18 - Cross-Site Request Forgery (CSRF)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/hardware/webapps/47545.html"
     }
   ],
   "CVE-2019-19142": [
@@ -4151,6 +4247,14 @@
       "name": "eMerge E3 1.00-06 - Local File Inclusion",
       "description": "Linear eMerge E3-Series devices are vulnerable to local file inclusion.",
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2019/CVE-2019-7254.yaml"
+    }
+  ],
+  "CVE-2019-7259": [
+    {
+      "source": "exploitdb",
+      "name": "Linear eMerge E3 1.00-06 - Privilege Escalation",
+      "description": "Linear eMerge E3 1.00-06 - Privilege Escalation",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/hardware/webapps/47618.txt"
     }
   ],
   "CVE-2019-7273": [
@@ -4425,6 +4529,14 @@
       "name": "Jira <8.4.0 - Information Disclosure",
       "description": "Jira before 8.4.0 is susceptible to information disclosure. The /rest/api/latest/groupuserpicker resource can allow an attacker to enumerate usernames, and thereby potentially obtain sensitive information, modify data, and/or execute unauthorized operations.",
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2019/CVE-2019-8449.yaml"
+    }
+  ],
+  "CVE-2019-15979": [
+    {
+      "source": "exploitdb",
+      "name": "Cisco Data Center Network Manager 11.2 - Authentication Bypass / 'importTS' Command Injection / Remote Code Execution (RCE)",
+      "description": "Cisco Data Center Network Manager 11.2 - Authentication Bypass / 'importTS' Command Injection / Remote Code Execution (RCE)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/java/webapps/48018.py"
     }
   ],
   "CVE-2019-15984": [
@@ -5075,14 +5187,6 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/linux/dos/46743.txt"
     }
   ],
-  "CVE-2019-15793": [
-    {
-      "source": "exploitdb",
-      "name": "Ubuntu 19.10 - 'shiftfs' Refcount Underflow Crash / Type Confusion Crash (PoC)",
-      "description": "Ubuntu 19.10 - 'shiftfs' Refcount Underflow Crash / Type Confusion Crash (PoC)",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/linux/dos/47693.txt"
-    }
-  ],
   "CVE-2019-15792": [
     {
       "source": "exploitdb",
@@ -5605,12 +5709,6 @@
       "name": "Apple macOS/iOS NSKeyedUnarchiver - Use-After-Free (UAF) of ObjC Objects When Unarchiving OITSUIntDictionary Instances",
       "description": "Apple macOS/iOS NSKeyedUnarchiver - Use-After-Free (UAF) of ObjC Objects When Unarchiving OITSUIntDictionary Instances",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/dos/47189.txt"
-    },
-    {
-      "source": "exploitdb",
-      "name": "iMessage - Decoding NSSharedKeyDictionary Can read ObjC Object at Attacker Controlled Address",
-      "description": "iMessage - Decoding NSSharedKeyDictionary Can read ObjC Object at Attacker Controlled Address",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/dos/47608.txt"
     }
   ],
   "CVE-2019-8649": [
@@ -5933,6 +6031,14 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/remote/46342.py"
     }
   ],
+  "CVE-2019-9848": [
+    {
+      "source": "exploitdb",
+      "name": "LibreOffice < 6.2.6 Macro - Python Code Execution (Metasploit)",
+      "description": "LibreOffice < 6.2.6 Macro - Python Code Execution (Metasploit)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/remote/47298.rb"
+    }
+  ],
   "CVE-2019-6111": [
     {
       "source": "exploitdb",
@@ -5959,6 +6065,14 @@
       "name": "OpenSSH SCP Client - Write Arbitrary Files",
       "description": "OpenSSH SCP Client - Write Arbitrary Files",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/remote/46516.py"
+    }
+  ],
+  "CVE-2019-13131": [
+    {
+      "source": "exploitdb",
+      "name": "SuperDoctor5 - 'NRPE' Remote Code Execution (RCE)",
+      "description": "SuperDoctor5 - 'NRPE' Remote Code Execution (RCE)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/remote/47030.py"
     }
   ],
   "CVE-2019-13235": [
@@ -6047,14 +6161,6 @@
       "name": "Cerberus FTP Web Service 11 - 'svg' Stored Cross-Site Scripting (XSS)",
       "description": "Cerberus FTP Web Service 11 - 'svg' Stored Cross-Site Scripting (XSS)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/webapps/49981.txt"
-    }
-  ],
-  "CVE-2019-1978": [
-    {
-      "source": "exploitdb",
-      "name": "Citrix Application Delivery Controller and Citrix Gateway - Remote Code Execution (RCE)",
-      "description": "Citrix Application Delivery Controller and Citrix Gateway - Remote Code Execution (RCE)",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/webapps/47902.py"
     }
   ],
   "CVE-2019-25402": [
@@ -6399,6 +6505,14 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/webapps/46254.txt"
     }
   ],
+  "CVE-2019-11393": [
+    {
+      "source": "exploitdb",
+      "name": "M/Monit 3.7.2 - Privilege Escalation",
+      "description": "M/Monit 3.7.2 - Privilege Escalation",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/webapps/46404.py"
+    }
+  ],
   "CVE-2019-19245": [
     {
       "source": "exploitdb",
@@ -6501,6 +6615,14 @@
       "name": "Prinect Archive System 2015 Release 2.6 - Cross-Site Scripting (XSS)",
       "description": "Prinect Archive System 2015 Release 2.6 - Cross-Site Scripting (XSS)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/webapps/46804.txt"
+    }
+  ],
+  "CVE-2019-12890": [
+    {
+      "source": "exploitdb",
+      "name": "RedwoodHQ 2.5.5 - Authentication Bypass",
+      "description": "RedwoodHQ 2.5.5 - Authentication Bypass",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/webapps/46992.py"
     }
   ],
   "CVE-2019-13063": [
@@ -7149,6 +7271,22 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/47628.html"
     }
   ],
+  "CVE-2019-10853": [
+    {
+      "source": "exploitdb",
+      "name": "Computrols CBAS-Web 19.0.0 - Remote Code Execution (RCE)",
+      "description": "Computrols CBAS-Web 19.0.0 - Remote Code Execution (RCE)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/47627.py"
+    }
+  ],
+  "CVE-2019-10854": [
+    {
+      "source": "exploitdb",
+      "name": "Computrols CBAS-Web 19.0.0 - Remote Code Execution (RCE)",
+      "description": "Computrols CBAS-Web 19.0.0 - Remote Code Execution (RCE)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/47627.py"
+    }
+  ],
   "CVE-2019-10848": [
     {
       "source": "exploitdb",
@@ -7251,14 +7389,6 @@
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2019/CVE-2019-15811.yaml"
     }
   ],
-  "CVE-2019-11354": [
-    {
-      "source": "exploitdb",
-      "name": "dotProject 2.1.9 - 'event_id'/'project_id' Authenticated SQL Injection (SQLi)",
-      "description": "dotProject 2.1.9 - 'event_id'/'project_id' Authenticated SQL Injection (SQLi)",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/47021.txt"
-    }
-  ],
   "CVE-2019-25314": [
     {
       "source": "exploitdb",
@@ -7313,6 +7443,14 @@
       "name": "eNdonesia Portal 8.7 - SQL Injection (SQLi) / Frame Injection",
       "description": "eNdonesia Portal 8.7 - SQL Injection (SQLi) / Frame Injection",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/46559.txt"
+    }
+  ],
+  "CVE-2019-14923": [
+    {
+      "source": "exploitdb",
+      "name": "EyesOfNetwork 5.1 - 'host_list' Authenticated Remote Command Injection",
+      "description": "EyesOfNetwork 5.1 - 'host_list' Authenticated Remote Command Injection",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/47280.py"
     }
   ],
   "CVE-2019-9623": [
@@ -7455,6 +7593,14 @@
       "name": "gSOAP 2.8 - Directory Traversal",
       "description": "gSOAP 2.8 - Directory Traversal",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/47653.txt"
+    }
+  ],
+  "CVE-2019-13507": [
+    {
+      "source": "exploitdb",
+      "name": "HIDEA AZADMIN CMS 1.0 - 'cod' SQL Injection (SQLi)",
+      "description": "HIDEA AZADMIN CMS 1.0 - 'cod' SQL Injection (SQLi)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/47034.txt"
     }
   ],
   "CVE-2019-12094": [
@@ -7809,6 +7955,22 @@
       "name": "Jettweb PHP Haz\u0131r Rent A Car Sitesi Scripti V2 - 'arac_kategori_id' SQL Injection (SQLi)",
       "description": "Jettweb PHP Haz\u0131r Rent A Car Sitesi Scripti V2 - 'arac_kategori_id' SQL Injection (SQLi)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/46624.txt"
+    }
+  ],
+  "CVE-2019-16125": [
+    {
+      "source": "exploitdb",
+      "name": "Jobberbase 2.0 - 'subscribe' SQL Injection (SQLi)",
+      "description": "Jobberbase 2.0 - 'subscribe' SQL Injection (SQLi)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/47314.sh"
+    }
+  ],
+  "CVE-2019-20447": [
+    {
+      "source": "exploitdb",
+      "name": "Jobberbase 2.0 CMS - 'jobs-in' SQL Injection (SQLi)",
+      "description": "Jobberbase 2.0 CMS - 'jobs-in' SQL Injection (SQLi)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/47311.txt"
     }
   ],
   "CVE-2019-12765": [
@@ -8879,6 +9041,20 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/46644.txt"
     }
   ],
+  "CVE-2019-16123": [
+    {
+      "source": "exploitdb",
+      "name": "PilusCart 1.4.1 - 'filename' Directory Traversal",
+      "description": "PilusCart 1.4.1 - 'filename' Directory Traversal",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/47315.txt"
+    },
+    {
+      "source": "nuclei",
+      "name": "PilusCart <=1.4.1 - Local File Inclusion",
+      "description": "PilusCart versions 1.4.1 and prior suffer from a file disclosure vulnerability via local file inclusion.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2019/CVE-2019-16123.yaml"
+    }
+  ],
   "CVE-2019-25672": [
     {
       "source": "exploitdb",
@@ -8963,6 +9139,14 @@
       "name": "QNAP QTS and Photo Station 6.0.3 - Remote Command Execution",
       "description": "QNAP QTS and Photo Station 6.0.3 - Remote Command Execution",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/48531.py"
+    }
+  ],
+  "CVE-2019-19585": [
+    {
+      "source": "exploitdb",
+      "name": "rConfig 3.9.4 - 'searchField' Unauthenticated SQL Injection (SQLi) / 'path' Command Injection / Local Privilege Escalation (LPE) / Remote Code Execution (RCE)",
+      "description": "rConfig 3.9.4 - 'searchField' Unauthenticated SQL Injection (SQLi) / 'path' Command Injection / Local Privilege Escalation (LPE) / Remote Code Execution (RCE)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/48261.py"
     }
   ],
   "CVE-2019-13029": [
@@ -9109,6 +9293,20 @@
       "name": "SibSoft XFileSharing <= 2.5.1 - Arbitrary File Upload",
       "description": "SibSoft XFileSharing <= 2.5.1 - Arbitrary File Upload",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/47659.txt"
+    }
+  ],
+  "CVE-2019-18952": [
+    {
+      "source": "exploitdb",
+      "name": "SibSoft XFileSharing <= 2.5.1 - Arbitrary File Upload",
+      "description": "SibSoft XFileSharing <= 2.5.1 - Arbitrary File Upload",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/47659.txt"
+    },
+    {
+      "source": "nuclei",
+      "name": "Xfilesharing 2.5.1 - Arbitrary File Upload",
+      "description": "SibSoft Xfilesharing through 2.5.1 allows cgi-bin/up.cgi arbitrary file upload.This can be combined with CVE-2019-18951 to achieve remote code execution via a .html file, containing short codes, that is served over HTTP.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2019/CVE-2019-18952.yaml"
     }
   ],
   "CVE-2019-25575": [
@@ -9265,6 +9463,14 @@
       "name": "TemaTres 3.0 - Add Admin Cross-Site Request Forgery (CSRF)",
       "description": "TemaTres 3.0 - Add Admin Cross-Site Request Forgery (CSRF)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/47670.py"
+    }
+  ],
+  "CVE-2019-19491": [
+    {
+      "source": "exploitdb",
+      "name": "TestLink 1.9.19 - Stored Cross-Site Scripting (XSS)",
+      "description": "TestLink 1.9.19 - Stored Cross-Site Scripting (XSS)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/47702.txt"
     }
   ],
   "CVE-2019-25303": [
@@ -9617,6 +9823,14 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/47925.txt"
     }
   ],
+  "CVE-2019-20203": [
+    {
+      "source": "exploitdb",
+      "name": "WordPress Plugin Postie 1.9.40 - Stored Cross-Site Scripting (XSS)",
+      "description": "WordPress Plugin Postie 1.9.40 - Stored Cross-Site Scripting (XSS)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/47925.txt"
+    }
+  ],
   "CVE-2019-14328": [
     {
       "source": "exploitdb",
@@ -9815,6 +10029,20 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/46609.txt"
     }
   ],
+  "CVE-2019-17270": [
+    {
+      "source": "exploitdb",
+      "name": "Yachtcontrol Webapplication 1.0 - Unauthenticated Remote Code Execution (RCE)",
+      "description": "Yachtcontrol Webapplication 1.0 - Unauthenticated Remote Code Execution (RCE)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/47760.py"
+    },
+    {
+      "source": "nuclei",
+      "name": "Yachtcontrol Webapplication 1.0 - Remote Command Injection",
+      "description": "Yachtcontrol Webapplication 1.0 makes it possible to perform direct operating system commands as an unauthenticated user via the \"/pages/systemcall.php?command={COMMAND}\" page and parameter, where {COMMAND} will be executed and returning the results to the client. Affects Yachtcontrol webservers disclosed via Dutch GPRS/4G mobile IP-ranges. IP addresses vary due to DHCP client leasing of telco's.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2019/CVE-2019-17270.yaml"
+    }
+  ],
   "CVE-2019-14430": [
     {
       "source": "exploitdb",
@@ -9823,12 +10051,34 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/47294.txt"
     }
   ],
+  "CVE-2019-16124": [
+    {
+      "source": "exploitdb",
+      "name": "YouPHPTube 7.4 - 'checkConfiguration.php' Unauthenticated Remote Code Execution (RCE)",
+      "description": "YouPHPTube 7.4 - 'checkConfiguration.php' Unauthenticated Remote Code Execution (RCE)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/47326.txt"
+    }
+  ],
+  "CVE-2019-16532": [
+    {
+      "source": "exploitdb",
+      "name": "YzmCMS 5.3 - 'Host' Header Injection",
+      "description": "YzmCMS 5.3 - 'Host' Header Injection",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/47422.txt"
+    }
+  ],
   "CVE-2019-17382": [
     {
       "source": "exploitdb",
       "name": "Zabbix 3.4.7 - 'Name' Stored Cross-Site Scripting (XSS)",
       "description": "Zabbix 3.4.7 - 'Name' Stored Cross-Site Scripting (XSS)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/49729.txt"
+    },
+    {
+      "source": "exploitdb",
+      "name": "Zabbix 4.2 - Authentication Bypass",
+      "description": "Zabbix 4.2 - Authentication Bypass",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/47467.txt"
     },
     {
       "source": "nuclei",
@@ -9853,6 +10103,14 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/46603.txt"
     }
   ],
+  "CVE-2019-13072": [
+    {
+      "source": "exploitdb",
+      "name": "ZoneMinder 1.32.3 - Cross-Site Scripting (XSS)",
+      "description": "ZoneMinder 1.32.3 - Cross-Site Scripting (XSS)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/47060.txt"
+    }
+  ],
   "CVE-2019-25731": [
     {
       "source": "exploitdb",
@@ -9869,10 +10127,24 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/46454.txt"
     },
     {
+      "source": "exploitdb",
+      "name": "zzzphp CMS 1.6.1 - Cross-Site Request Forgery (CSRF) / Remote Code Execution (RCE)",
+      "description": "zzzphp CMS 1.6.1 - Cross-Site Request Forgery (CSRF) / Remote Code Execution (RCE)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/46488.txt"
+    },
+    {
       "source": "nuclei",
       "name": "ZZZCMS 1.6.1 - Remote Code Execution",
       "description": "ZZZCMS zzzphp V1.6.1 is vulnerable to remote code execution via the inc/zzz_template.php file because the parserIfLabel() function's filtering is not strict, resulting in PHP code execution as demonstrated by the if:assert substring.",
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2019/CVE-2019-9041.yaml"
+    }
+  ],
+  "CVE-2019-9182": [
+    {
+      "source": "exploitdb",
+      "name": "zzzphp CMS 1.6.1 - Cross-Site Request Forgery (CSRF) / Remote Code Execution (RCE)",
+      "description": "zzzphp CMS 1.6.1 - Cross-Site Request Forgery (CSRF) / Remote Code Execution (RCE)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/46488.txt"
     }
   ],
   "CVE-2019-19844": [
@@ -10989,6 +11261,12 @@
       "name": "Microsoft Internet Explorer 11 - 'MSHTML' VBScript Execution Policy Bypass",
       "description": "Microsoft Internet Explorer 11 - 'MSHTML' VBScript Execution Policy Bypass",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/dos/46567.html"
+    },
+    {
+      "source": "exploitdb",
+      "name": "Microsoft Internet Explorer Windows 10 1809 17763.316 - Scripting Engine Memory Corruption / Remote Code Execution (RCE)",
+      "description": "Microsoft Internet Explorer Windows 10 1809 17763.316 - Scripting Engine Memory Corruption / Remote Code Execution (RCE)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/remote/46928.html"
     }
   ],
   "CVE-2019-0667": [
@@ -11279,6 +11557,34 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/dos/47309.py"
     }
   ],
+  "CVE-2019-25564": [
+    {
+      "source": "exploitdb",
+      "name": "PCHelpWare V2 1.0.0.5 - 'Group' Buffer Overflow Crash (PoC)",
+      "description": "PCHelpWare V2 1.0.0.5 - 'Group' Buffer Overflow Crash (PoC)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/dos/46709.py"
+    },
+    {
+      "source": "exploitdb",
+      "name": "PCHelpWare V2 1.0.0.5 - 'Group' Buffer Overflow Crash (PoC)",
+      "description": "PCHelpWare V2 1.0.0.5 - 'Group' Buffer Overflow Crash (PoC)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/dos/46709.py"
+    }
+  ],
+  "CVE-2019-25563": [
+    {
+      "source": "exploitdb",
+      "name": "PCHelpWare V2 1.0.0.5 - 'SC' Buffer Overflow Crash (PoC)",
+      "description": "PCHelpWare V2 1.0.0.5 - 'SC' Buffer Overflow Crash (PoC)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/dos/46708.py"
+    },
+    {
+      "source": "exploitdb",
+      "name": "PCHelpWare V2 1.0.0.5 - 'SC' Buffer Overflow Crash (PoC)",
+      "description": "PCHelpWare V2 1.0.0.5 - 'SC' Buffer Overflow Crash (PoC)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/dos/46708.py"
+    }
+  ],
   "CVE-2019-25544": [
     {
       "source": "exploitdb",
@@ -11563,6 +11869,14 @@
       "name": "Sandboxie 5.30 - 'Programs Alerts' Buffer Overflow Crash (PoC)",
       "description": "Sandboxie 5.30 - 'Programs Alerts' Buffer Overflow Crash (PoC)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/dos/46860.py"
+    }
+  ],
+  "CVE-2019-19489": [
+    {
+      "source": "exploitdb",
+      "name": "SMPlayer 19.5.0 - Buffer Overflow Crash (PoC)",
+      "description": "SMPlayer 19.5.0 - Buffer Overflow Crash (PoC)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/dos/47709.py"
     }
   ],
   "CVE-2019-1010163": [
@@ -12231,6 +12545,14 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/local/46755.py"
     }
   ],
+  "CVE-2019-19490": [
+    {
+      "source": "exploitdb",
+      "name": "LiteManager 4.5.0 - 'ROMFUSClient.exe' Insecure File Permissions / Local Privilege Escalation (LPE)",
+      "description": "LiteManager 4.5.0 - 'ROMFUSClient.exe' Insecure File Permissions / Local Privilege Escalation (LPE)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/local/47706.txt"
+    }
+  ],
   "CVE-2019-15084": [
     {
       "source": "exploitdb",
@@ -12559,6 +12881,34 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/local/47705.txt"
     }
   ],
+  "CVE-2019-25695": [
+    {
+      "source": "exploitdb",
+      "name": "R 3.4.4 Windows XP SP3 - 'Language for menus and messages' Non-SEH Buffer Overflow",
+      "description": "R 3.4.4 Windows XP SP3 - 'Language for menus and messages' Non-SEH Buffer Overflow",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/local/46265.py"
+    },
+    {
+      "source": "exploitdb",
+      "name": "R 3.4.4 Windows XP SP3 - 'Language for menus and messages' Non-SEH Buffer Overflow",
+      "description": "R 3.4.4 Windows XP SP3 - 'Language for menus and messages' Non-SEH Buffer Overflow",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/local/46265.py"
+    }
+  ],
+  "CVE-2019-25656": [
+    {
+      "source": "exploitdb",
+      "name": "R 3.5.0 - 'Language for menus and messages' Local SEH Buffer Overflow",
+      "description": "R 3.5.0 - 'Language for menus and messages' Local SEH Buffer Overflow",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/local/46288.py"
+    },
+    {
+      "source": "exploitdb",
+      "name": "R 3.5.0 - 'Language for menus and messages' Local SEH Buffer Overflow",
+      "description": "R 3.5.0 - 'Language for menus and messages' Local SEH Buffer Overflow",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/local/46288.py"
+    }
+  ],
   "CVE-2019-25345": [
     {
       "source": "exploitdb",
@@ -12678,6 +13028,20 @@
     }
   ],
   "CVE-2019-25435": [
+    {
+      "source": "exploitdb",
+      "name": "Sricam DeviceViewer 3.12.0.1 - 'add user' Local Buffer Overflow + DEP Bypass",
+      "description": "Sricam DeviceViewer 3.12.0.1 - 'add user' Local Buffer Overflow + DEP Bypass",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/local/47477.py"
+    },
+    {
+      "source": "exploitdb",
+      "name": "Sricam DeviceViewer 3.12.0.1 - 'add user' Local Buffer Overflow + DEP Bypass",
+      "description": "Sricam DeviceViewer 3.12.0.1 - 'add user' Local Buffer Overflow + DEP Bypass",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/local/47477.py"
+    }
+  ],
+  "CVE-2019-25062": [
     {
       "source": "exploitdb",
       "name": "Sricam DeviceViewer 3.12.0.1 - 'add user' Local Buffer Overflow + DEP Bypass",
@@ -13201,6 +13565,14 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/xml/webapps/44430.txt"
     }
   ],
+  "CVE-2019-1010268": [
+    {
+      "source": "exploitdb",
+      "name": "Ladon Framework for Python <= 0.9.40 - XML External Entity (XXE) Expansion",
+      "description": "Ladon Framework for Python <= 0.9.40 - XML External Entity (XXE) Expansion",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/xml/webapps/43113.txt"
+    }
+  ],
   "CVE-2019-0192": [
     {
       "source": "nuclei",
@@ -13537,14 +13909,6 @@
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2019/CVE-2019-16097.yaml"
     }
   ],
-  "CVE-2019-16123": [
-    {
-      "source": "nuclei",
-      "name": "PilusCart <=1.4.1 - Local File Inclusion",
-      "description": "PilusCart versions 1.4.1 and prior suffer from a file disclosure vulnerability via local file inclusion.\n",
-      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2019/CVE-2019-16123.yaml"
-    }
-  ],
   "CVE-2019-16313": [
     {
       "source": "nuclei",
@@ -13657,14 +14021,6 @@
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2019/CVE-2019-17233.yaml"
     }
   ],
-  "CVE-2019-17270": [
-    {
-      "source": "nuclei",
-      "name": "Yachtcontrol Webapplication 1.0 - Remote Command Injection",
-      "description": "Yachtcontrol Webapplication 1.0 makes it possible to perform direct operating system commands as an unauthenticated user via the \"/pages/systemcall.php?command={COMMAND}\" page and parameter, where {COMMAND} will be executed and returning the results to the client. Affects Yachtcontrol webservers disclosed via Dutch GPRS/4G mobile IP-ranges. IP addresses vary due to DHCP client leasing of telco's.\n",
-      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2019/CVE-2019-17270.yaml"
-    }
-  ],
   "CVE-2019-17418": [
     {
       "source": "nuclei",
@@ -13751,14 +14107,6 @@
       "name": "Allied Telesis AT-GS950/8 - Local File Inclusion",
       "description": "Allied Telesis AT-GS950/8 until Firmware AT-S107 V.1.1.3 is susceptible to local file inclusion via its web interface.\n",
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2019/CVE-2019-18922.yaml"
-    }
-  ],
-  "CVE-2019-18952": [
-    {
-      "source": "nuclei",
-      "name": "Xfilesharing 2.5.1 - Arbitrary File Upload",
-      "description": "SibSoft Xfilesharing through 2.5.1 allows cgi-bin/up.cgi arbitrary file upload.This can be combined with CVE-2019-18951 to achieve remote code execution via a .html file, containing short codes, that is served over HTTP.\n",
-      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2019/CVE-2019-18952.yaml"
     }
   ],
   "CVE-2019-18957": [

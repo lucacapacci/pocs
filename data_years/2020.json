@@ -1095,6 +1095,12 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/48208.py"
     },
     {
+      "source": "exploitdb",
+      "name": "rConfig 3.9.4 - 'searchField' Unauthenticated SQL Injection (SQLi) / 'path' Command Injection / Local Privilege Escalation (LPE) / Remote Code Execution (RCE)",
+      "description": "rConfig 3.9.4 - 'searchField' Unauthenticated SQL Injection (SQLi) / 'path' Command Injection / Local Privilege Escalation (LPE) / Remote Code Execution (RCE)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/48261.py"
+    },
+    {
       "source": "nuclei",
       "name": "rConfig 3.9 - SQL Injection",
       "description": "An issue was discovered in rConfig through 3.9.4. The web interface is prone to a SQL injection via the commands.inc.php searchColumn parameter.\n",
@@ -1199,6 +1205,12 @@
       "name": "Trend Micro Web Security (Virtual Appliance) Remote Code Execution",
       "description": "This module exploits multiple vulnerabilities together in order to achive a remote code execution.\n          Unauthenticated users can execute a terminal command under the context of the root user.\n\n          The specific flaw exists within the LogSettingHandler class of administrator interface software.\n          When parsing the mount_device parameter, the process does not properly validate a user-supplied string\n          before using it to execute a system call. An attacker can leverage this vulnerability to execute code in\n          the context of root. But authentication is required to exploit this vulnerability.\n\n          Another specific flaw exist within the proxy service, which listens on port 8080 by default. Unauthenticated users\n          can exploit this vulnerability in order to communicate with internal services in the product.\n\n          Last but not least a flaw exists within the Apache Solr application, which is installed within the product.\n          When parsing the file parameter, the process does not properly validate a user-supplied path prior to using it in file operations.\n          An attacker can leverage this vulnerability to disclose information in the context of the IWSS user.\n\n          Due to combination of these vulnerabilities, unauthenticated users can execute a terminal command under the context of the root user.\n\n          Version perior to 6.5 SP2 Patch 4 (Build 1901) are affected.",
       "file": "https://raw.githubusercontent.com/rapid7/metasploit-framework/refs/heads/master/modules/exploits/linux/http/trendmicro_websecurity_exec.rb"
+    },
+    {
+      "source": "exploitdb",
+      "name": "Trend Micro Web Security Virtual Appliance 6.5 SP2 Patch 4 Build 1901 - Remote Code Execution (RCE) (Metasploit)",
+      "description": "Trend Micro Web Security Virtual Appliance 6.5 SP2 Patch 4 Build 1901 - Remote Code Execution (RCE) (Metasploit)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/webapps/48667.rb"
     }
   ],
   "CVE-2020-8605": [
@@ -1221,6 +1233,12 @@
       "name": "Trend Micro Web Security (Virtual Appliance) Remote Code Execution",
       "description": "This module exploits multiple vulnerabilities together in order to achive a remote code execution.\n          Unauthenticated users can execute a terminal command under the context of the root user.\n\n          The specific flaw exists within the LogSettingHandler class of administrator interface software.\n          When parsing the mount_device parameter, the process does not properly validate a user-supplied string\n          before using it to execute a system call. An attacker can leverage this vulnerability to execute code in\n          the context of root. But authentication is required to exploit this vulnerability.\n\n          Another specific flaw exist within the proxy service, which listens on port 8080 by default. Unauthenticated users\n          can exploit this vulnerability in order to communicate with internal services in the product.\n\n          Last but not least a flaw exists within the Apache Solr application, which is installed within the product.\n          When parsing the file parameter, the process does not properly validate a user-supplied path prior to using it in file operations.\n          An attacker can leverage this vulnerability to disclose information in the context of the IWSS user.\n\n          Due to combination of these vulnerabilities, unauthenticated users can execute a terminal command under the context of the root user.\n\n          Version perior to 6.5 SP2 Patch 4 (Build 1901) are affected.",
       "file": "https://raw.githubusercontent.com/rapid7/metasploit-framework/refs/heads/master/modules/exploits/linux/http/trendmicro_websecurity_exec.rb"
+    },
+    {
+      "source": "exploitdb",
+      "name": "Trend Micro Web Security Virtual Appliance 6.5 SP2 Patch 4 Build 1901 - Remote Code Execution (RCE) (Metasploit)",
+      "description": "Trend Micro Web Security Virtual Appliance 6.5 SP2 Patch 4 Build 1901 - Remote Code Execution (RCE) (Metasploit)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/webapps/48667.rb"
     }
   ],
   "CVE-2020-5847": [
@@ -2683,6 +2701,14 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/android/dos/47921.txt"
     }
   ],
+  "CVE-2020-22475": [
+    {
+      "source": "exploitdb",
+      "name": "Tasks 9.7.3 - Insecure Permissions",
+      "description": "Tasks 9.7.3 - Insecure Permissions",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/android/local/49563.txt"
+    }
+  ],
   "CVE-2020-27199": [
     {
       "source": "exploitdb",
@@ -2697,6 +2723,14 @@
       "name": "HelloWeb 2.0 - 'download.asp' Arbitrary File Download",
       "description": "HelloWeb 2.0 - 'download.asp' Arbitrary File Download",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/asp/webapps/48659.txt"
+    }
+  ],
+  "CVE-2020-6844": [
+    {
+      "source": "exploitdb",
+      "name": "OLK Web Store 2020 - Cross-Site Request Forgery (CSRF)",
+      "description": "OLK Web Store 2020 - Cross-Site Request Forgery (CSRF)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/asp/webapps/47960.txt"
     }
   ],
   "CVE-2020-10181": [
@@ -3190,6 +3224,12 @@
     },
     {
       "source": "exploitdb",
+      "name": "Cisco Adaptive Security Appliance Software 9.7 - Unauthenticated Arbitrary File Deletion",
+      "description": "Cisco Adaptive Security Appliance Software 9.7 - Unauthenticated Arbitrary File Deletion",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/hardware/webapps/48723.txt"
+    },
+    {
+      "source": "exploitdb",
       "name": "Cisco ASA 9.14.1.10 and FTD 6.6.0.1 - Path Traversal",
       "description": "Cisco ASA 9.14.1.10 and FTD 6.6.0.1 - Path Traversal",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/hardware/webapps/49262.py"
@@ -3407,6 +3447,46 @@
       "name": "Huawei HG630 2 Router - Authentication Bypass",
       "description": "Huawei HG630 2 Router - Authentication Bypass",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/hardware/webapps/48310.txt"
+    }
+  ],
+  "CVE-2020-11963": [
+    {
+      "source": "exploitdb",
+      "name": "IQrouter 3.3.1 Firmware - Remote Code Execution (RCE)",
+      "description": "IQrouter 3.3.1 Firmware - Remote Code Execution (RCE)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/hardware/webapps/48358.py"
+    }
+  ],
+  "CVE-2020-11964": [
+    {
+      "source": "exploitdb",
+      "name": "IQrouter 3.3.1 Firmware - Remote Code Execution (RCE)",
+      "description": "IQrouter 3.3.1 Firmware - Remote Code Execution (RCE)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/hardware/webapps/48358.py"
+    }
+  ],
+  "CVE-2020-11966": [
+    {
+      "source": "exploitdb",
+      "name": "IQrouter 3.3.1 Firmware - Remote Code Execution (RCE)",
+      "description": "IQrouter 3.3.1 Firmware - Remote Code Execution (RCE)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/hardware/webapps/48358.py"
+    }
+  ],
+  "CVE-2020-11967": [
+    {
+      "source": "exploitdb",
+      "name": "IQrouter 3.3.1 Firmware - Remote Code Execution (RCE)",
+      "description": "IQrouter 3.3.1 Firmware - Remote Code Execution (RCE)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/hardware/webapps/48358.py"
+    }
+  ],
+  "CVE-2020-11968": [
+    {
+      "source": "exploitdb",
+      "name": "IQrouter 3.3.1 Firmware - Remote Code Execution (RCE)",
+      "description": "IQrouter 3.3.1 Firmware - Remote Code Execution (RCE)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/hardware/webapps/48358.py"
     }
   ],
   "CVE-2020-23575": [
@@ -3753,6 +3833,14 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/java/webapps/48001.py"
     }
   ],
+  "CVE-2020-7959": [
+    {
+      "source": "exploitdb",
+      "name": "LabVantage 8.3 - Information Disclosure",
+      "description": "LabVantage 8.3 - Information Disclosure",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/java/webapps/48090.py"
+    }
+  ],
   "CVE-2020-11552": [
     {
       "source": "exploitdb",
@@ -3833,12 +3921,28 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/jsp/webapps/49378.txt"
     }
   ],
+  "CVE-2020-24549": [
+    {
+      "source": "exploitdb",
+      "name": "openMAINT 1.1-2.4.2 - Authenticated Arbitrary File Upload",
+      "description": "openMAINT 1.1-2.4.2 - Authenticated Arbitrary File Upload",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/jsp/webapps/48866.txt"
+    }
+  ],
   "CVE-2020-37022": [
     {
       "source": "exploitdb",
       "name": "OpenZ ERP 3.6.60 - 'inpname'/'inpdescription' Authenticated Stored Cross-Site Scripting (XSS)",
       "description": "OpenZ ERP 3.6.60 - 'inpname'/'inpdescription' Authenticated Stored Cross-Site Scripting (XSS)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/jsp/webapps/48450.txt"
+    }
+  ],
+  "CVE-2020-24841": [
+    {
+      "source": "exploitdb",
+      "name": "PNPSCADA 2.200816204020 - 'interf' Authenticated SQL Injection (SQLi)",
+      "description": "PNPSCADA 2.200816204020 - 'interf' Authenticated SQL Injection (SQLi)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/jsp/webapps/48757.txt"
     }
   ],
   "CVE-2020-37015": [
@@ -4469,6 +4573,14 @@
       "name": "OpenEDX platform Ironwood 2.5 - Remote Code Execution (RCE)",
       "description": "OpenEDX platform Ironwood 2.5 - Remote Code Execution (RCE)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/webapps/48500.txt"
+    }
+  ],
+  "CVE-2020-15929": [
+    {
+      "source": "exploitdb",
+      "name": "Ortus Solutions TestBox CFML Test Framework 4.1.0 - 'HTMLRunner.cfm' Arbitrary File Write / Remote Code Execution (RCE)",
+      "description": "Ortus Solutions TestBox CFML Test Framework 4.1.0 - 'HTMLRunner.cfm' Arbitrary File Write / Remote Code Execution (RCE)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/webapps/49077.txt"
     }
   ],
   "CVE-2020-15928": [
@@ -5175,6 +5287,22 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/49296.txt"
     }
   ],
+  "CVE-2020-5306": [
+    {
+      "source": "exploitdb",
+      "name": "Codoforum 4.8.3 - 'input_txt' Stored Cross-Site Scripting (XSS)",
+      "description": "Codoforum 4.8.3 - 'input_txt' Stored Cross-Site Scripting (XSS)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/47886.txt"
+    }
+  ],
+  "CVE-2020-5842": [
+    {
+      "source": "exploitdb",
+      "name": "Codoforum 4.8.3 - 'username' Stored Cross-Site Scripting (XSS)",
+      "description": "Codoforum 4.8.3 - 'username' Stored Cross-Site Scripting (XSS)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/47876.txt"
+    }
+  ],
   "CVE-2020-26051": [
     {
       "source": "exploitdb",
@@ -5363,6 +5491,14 @@
       "name": "EgavilanMedia Address Book 1.0 - 'login.php' Unauthenticated SQL Injection (SQLi) / Authentication Bypass",
       "description": "EgavilanMedia Address Book 1.0 - 'login.php' Unauthenticated SQL Injection (SQLi) / Authentication Bypass",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/49182.txt"
+    }
+  ],
+  "CVE-2020-36115": [
+    {
+      "source": "exploitdb",
+      "name": "EgavilanMedia PHPCRUD 1.0 - 'Full Name' Stored Cross-Site Scripting (XSS)",
+      "description": "EgavilanMedia PHPCRUD 1.0 - 'Full Name' Stored Cross-Site Scripting (XSS)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/49484.txt"
     }
   ],
   "CVE-2020-29472": [
@@ -5585,6 +5721,14 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/49264.txt"
     }
   ],
+  "CVE-2020-15253": [
+    {
+      "source": "exploitdb",
+      "name": "grocy 2.7.1 - 'name' Authenticated Stored Cross-Site Scripting (XSS)",
+      "description": "grocy 2.7.1 - 'name' Authenticated Stored Cross-Site Scripting (XSS)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/48792.txt"
+    }
+  ],
   "CVE-2020-37116": [
     {
       "source": "exploitdb",
@@ -5639,6 +5783,38 @@
       "name": "Gym Management System 1.0 - 'package'/'description' Stored Cross-Site Scripting (XSS)",
       "description": "Gym Management System 1.0 - 'package'/'description' Stored Cross-Site Scripting (XSS)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/48941.txt"
+    }
+  ],
+  "CVE-2020-22001": [
+    {
+      "source": "exploitdb",
+      "name": "HomeAutomation 3.3.2 - 'X-Forwarded-For' Authentication Bypass",
+      "description": "HomeAutomation 3.3.2 - 'X-Forwarded-For' Authentication Bypass",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/47807.txt"
+    }
+  ],
+  "CVE-2020-21989": [
+    {
+      "source": "exploitdb",
+      "name": "HomeAutomation 3.3.2 - Add Admin Cross-Site Request Forgery (CSRF)",
+      "description": "HomeAutomation 3.3.2 - Add Admin Cross-Site Request Forgery (CSRF)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/47808.txt"
+    }
+  ],
+  "CVE-2020-22000": [
+    {
+      "source": "exploitdb",
+      "name": "HomeAutomation 3.3.2 - Cross-Site Request Forgery (CSRF) / 'set_command_on' Remote Command Execution",
+      "description": "HomeAutomation 3.3.2 - Cross-Site Request Forgery (CSRF) / 'set_command_on' Remote Command Execution",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/47809.txt"
+    }
+  ],
+  "CVE-2020-21987": [
+    {
+      "source": "exploitdb",
+      "name": "HomeAutomation 3.3.2 - Stored Cross-Site Scripting (XSS)",
+      "description": "HomeAutomation 3.3.2 - Stored Cross-Site Scripting (XSS)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/47806.txt"
     }
   ],
   "CVE-2020-8866": [
@@ -5745,6 +5921,14 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/47066.py"
     }
   ],
+  "CVE-2020-37117": [
+    {
+      "source": "exploitdb",
+      "name": "jizhi CMS 1.6.7 - Authenticated Arbitrary File Download",
+      "description": "jizhi CMS 1.6.7 - Authenticated Arbitrary File Download",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/48361.txt"
+    }
+  ],
   "CVE-2020-37218": [
     {
       "source": "exploitdb",
@@ -5837,6 +6021,14 @@
       "name": "LeptonCMS 4.5.0 - 'content' Authenticated Stored Cross-Site Scripting (XSS)",
       "description": "LeptonCMS 4.5.0 - 'content' Authenticated Stored Cross-Site Scripting (XSS)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/48250.txt"
+    }
+  ],
+  "CVE-2020-23829": [
+    {
+      "source": "exploitdb",
+      "name": "LibreHealth 2.0.0 - Authenticated Arbitrary File Upload / Remote Code Execution (RCE)",
+      "description": "LibreHealth 2.0.0 - Authenticated Arbitrary File Upload / Remote Code Execution (RCE)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/48702.py"
     }
   ],
   "CVE-2020-36947": [
@@ -5964,24 +6156,24 @@
   "CVE-2020-25985": [
     {
       "source": "exploitdb",
-      "name": "MonoCMS Blog 1.0 - 'delimg' Authenticated Arbitrary File Deletion / Cross-Site Request Forgery (CSRF) / Hard-coded Credentials",
-      "description": "MonoCMS Blog 1.0 - 'delimg' Authenticated Arbitrary File Deletion / Cross-Site Request Forgery (CSRF) / Hard-coded Credentials",
+      "name": "MonoCMS Blog 1.0 - 'delimg' Authenticated Arbitrary File Deletion",
+      "description": "MonoCMS Blog 1.0 - 'delimg' Authenticated Arbitrary File Deletion",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/48848.txt"
     }
   ],
   "CVE-2020-25986": [
     {
       "source": "exploitdb",
-      "name": "MonoCMS Blog 1.0 - 'delimg' Authenticated Arbitrary File Deletion / Cross-Site Request Forgery (CSRF) / Hard-coded Credentials",
-      "description": "MonoCMS Blog 1.0 - 'delimg' Authenticated Arbitrary File Deletion / Cross-Site Request Forgery (CSRF) / Hard-coded Credentials",
+      "name": "MonoCMS Blog 1.0 - 'delimg' Authenticated Arbitrary File Deletion",
+      "description": "MonoCMS Blog 1.0 - 'delimg' Authenticated Arbitrary File Deletion",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/48848.txt"
     }
   ],
   "CVE-2020-25987": [
     {
       "source": "exploitdb",
-      "name": "MonoCMS Blog 1.0 - 'delimg' Authenticated Arbitrary File Deletion / Cross-Site Request Forgery (CSRF) / Hard-coded Credentials",
-      "description": "MonoCMS Blog 1.0 - 'delimg' Authenticated Arbitrary File Deletion / Cross-Site Request Forgery (CSRF) / Hard-coded Credentials",
+      "name": "MonoCMS Blog 1.0 - 'delimg' Authenticated Arbitrary File Deletion",
+      "description": "MonoCMS Blog 1.0 - 'delimg' Authenticated Arbitrary File Deletion",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/48848.txt"
     }
   ],
@@ -6087,6 +6279,30 @@
       "name": "NetArt Media NewsLister - 'title' Authenticated Stored Cross-Site Scripting (XSS)",
       "description": "NetArt Media NewsLister - 'title' Authenticated Stored Cross-Site Scripting (XSS)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/49160.txt"
+    }
+  ],
+  "CVE-2020-13155": [
+    {
+      "source": "exploitdb",
+      "name": "NukeViet VMS 4.4.00 - Change Admin Password Cross-Site Request Forgery (CSRF) / 'deltype' Stored HTML Injection",
+      "description": "NukeViet VMS 4.4.00 - Change Admin Password Cross-Site Request Forgery (CSRF) / 'deltype' Stored HTML Injection",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/48489.txt"
+    }
+  ],
+  "CVE-2020-13156": [
+    {
+      "source": "exploitdb",
+      "name": "NukeViet VMS 4.4.00 - Change Admin Password Cross-Site Request Forgery (CSRF) / 'deltype' Stored HTML Injection",
+      "description": "NukeViet VMS 4.4.00 - Change Admin Password Cross-Site Request Forgery (CSRF) / 'deltype' Stored HTML Injection",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/48489.txt"
+    }
+  ],
+  "CVE-2020-13157": [
+    {
+      "source": "exploitdb",
+      "name": "NukeViet VMS 4.4.00 - Change Admin Password Cross-Site Request Forgery (CSRF) / 'deltype' Stored HTML Injection",
+      "description": "NukeViet VMS 4.4.00 - Change Admin Password Cross-Site Request Forgery (CSRF) / 'deltype' Stored HTML Injection",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/48489.txt"
     }
   ],
   "CVE-2020-14947": [
@@ -6271,6 +6487,14 @@
       "name": "OpenSolution Quick.CMS 6.7 - Authenticated Remote Code Execution (RCE)",
       "description": "OpenSolution Quick.CMS 6.7 - Authenticated Remote Code Execution (RCE)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/49494.py"
+    }
+  ],
+  "CVE-2020-12629": [
+    {
+      "source": "exploitdb",
+      "name": "osTicket 1.14.1 - 'name' Authenticated Stored Cross-Site Scripting (XSS)",
+      "description": "osTicket 1.14.1 - 'name' Authenticated Stored Cross-Site Scripting (XSS)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/48413.txt"
     }
   ],
   "CVE-2020-24881": [
@@ -6819,6 +7043,14 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/48784.py"
     }
   ],
+  "CVE-2020-10218": [
+    {
+      "source": "exploitdb",
+      "name": "Sapplica Sentrifugo HRMS 3.2 - 'id' Authenticated SQL Injection (SQLi)",
+      "description": "Sapplica Sentrifugo HRMS 3.2 - 'id' Authenticated SQL Injection (SQLi)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/48179.txt"
+    }
+  ],
   "CVE-2020-35349": [
     {
       "source": "exploitdb",
@@ -6967,6 +7199,14 @@
       "name": "Subrion CMS 4.2.1 - 'avatar[path]' Stored Cross-Site Scripting (XSS)",
       "description": "Subrion CMS 4.2.1 - 'avatar[path]' Stored Cross-Site Scripting (XSS)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/49346.txt"
+    }
+  ],
+  "CVE-2020-25343": [
+    {
+      "source": "exploitdb",
+      "name": "SymphonyCMS 3.0.0 - Stored Cross-Site Scripting (XSS)",
+      "description": "SymphonyCMS 3.0.0 - Stored Cross-Site Scripting (XSS)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/48773.txt"
     }
   ],
   "CVE-2020-23835": [
@@ -7283,6 +7523,14 @@
       "name": "webTareas 2.0.p8 - 'print_layout.php' Arbitrary File Deletion",
       "description": "webTareas 2.0.p8 - 'print_layout.php' Arbitrary File Deletion",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/48430.txt"
+    }
+  ],
+  "CVE-2020-23069": [
+    {
+      "source": "exploitdb",
+      "name": "Webtateas 2.0 - Arbitrary File Read",
+      "description": "Webtateas 2.0 - Arbitrary File Read",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/48312.txt"
     }
   ],
   "CVE-2020-37079": [
@@ -7733,6 +7981,14 @@
       "name": "Oracle Solaris Common Desktop Environment 1.6 - 'sdtcm_convert' Buffer Overflow / Local Privilege Escalation (LPE)",
       "description": "Oracle Solaris Common Desktop Environment 1.6 - 'sdtcm_convert' Buffer Overflow / Local Privilege Escalation (LPE)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/solaris/local/48359.c"
+    }
+  ],
+  "CVE-2020-2696": [
+    {
+      "source": "exploitdb",
+      "name": "SunOS 5.10 Generic_147148-26 - Local Privilege Escalation (LPE)",
+      "description": "SunOS 5.10 Generic_147148-26 - Local Privilege Escalation (LPE)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/solaris/local/47932.c"
     }
   ],
   "CVE-2020-15956": [
@@ -8369,6 +8625,14 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/local/49049.txt"
     }
   ],
+  "CVE-2020-19513": [
+    {
+      "source": "exploitdb",
+      "name": "AIDA64 6.00.5100 - 'Log to CSV File' Local SEH Buffer Overflow",
+      "description": "AIDA64 6.00.5100 - 'Log to CSV File' Local SEH Buffer Overflow",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/local/46991.py"
+    }
+  ],
   "CVE-2020-37183": [
     {
       "source": "exploitdb",
@@ -8447,6 +8711,14 @@
       "name": "BarcodeOCR 19.3.6 - 'BarcodeOCR' Unquoted Service Path",
       "description": "BarcodeOCR 19.3.6 - 'BarcodeOCR' Unquoted Service Path",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/local/48740.txt"
+    }
+  ],
+  "CVE-2020-23834": [
+    {
+      "source": "exploitdb",
+      "name": "BarracudaDrive 6.5 - Insecure Folder Permissions",
+      "description": "BarracudaDrive 6.5 - Insecure Folder Permissions",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/local/48789.txt"
     }
   ],
   "CVE-2020-37010": [
@@ -9129,6 +9401,14 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/local/48448.txt"
     }
   ],
+  "CVE-2020-37020": [
+    {
+      "source": "exploitdb",
+      "name": "Sonar Qube 8.3.1 - 'SonarQube Service' Unquoted Service Path",
+      "description": "Sonar Qube 8.3.1 - 'SonarQube Service' Unquoted Service Path",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/local/48677.txt"
+    }
+  ],
   "CVE-2020-5147": [
     {
       "source": "exploitdb",
@@ -9220,6 +9500,12 @@
   "CVE-2020-15261": [
     {
       "source": "exploitdb",
+      "name": "Veyon 4.3.4 - 'VeyonService' Unquoted Service Path",
+      "description": "Veyon 4.3.4 - 'VeyonService' Unquoted Service Path",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/local/48246.txt"
+    },
+    {
+      "source": "exploitdb",
       "name": "Veyon 4.4.1 - 'VeyonService' Unquoted Service Path",
       "description": "Veyon 4.4.1 - 'VeyonService' Unquoted Service Path",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/local/49925.txt"
@@ -9295,6 +9581,22 @@
       "name": "WinAVR 20100110 - Insecure Folder Permissions",
       "description": "WinAVR 20100110 - Insecure Folder Permissions",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/local/49379.txt"
+    }
+  ],
+  "CVE-2020-8634": [
+    {
+      "source": "exploitdb",
+      "name": "Wing FTP Server 6.2.3 - Local Privilege Escalation (LPE)",
+      "description": "Wing FTP Server 6.2.3 - Local Privilege Escalation (LPE)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/local/48160.py"
+    }
+  ],
+  "CVE-2020-8635": [
+    {
+      "source": "exploitdb",
+      "name": "Wing FTP Server 6.2.3 - Local Privilege Escalation (LPE)",
+      "description": "Wing FTP Server 6.2.3 - Local Privilege Escalation (LPE)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/local/48160.py"
     }
   ],
   "CVE-2020-13866": [
@@ -10183,6 +10485,14 @@
       "name": "74cms - ajax_street.php 'key' SQL Injection",
       "description": "SQL Injection in 74cms 3.2.0 via the key parameter to plus/ajax_street.php.\n",
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2020/CVE-2020-22211.yaml"
+    }
+  ],
+  "CVE-2020-22623": [
+    {
+      "source": "nuclei",
+      "name": "Jinfornet Jreport 15.6 - Path Traversal",
+      "description": "Jinfornet Jreport 15.6 (and likely earlier) is vulnerable to an unauthenticated path traversal in the SendFileServlet. Requests whose path begins with \"/help/\" skip authentication and are read from disk without validation, allowing a remote, unauthenticated attacker to read arbitrary files on the server with the application service account's privileges.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2020/CVE-2020-22623.yaml"
     }
   ],
   "CVE-2020-23015": [

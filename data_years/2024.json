@@ -1205,6 +1205,12 @@
       "name": "dizqueTV Unauthenticated Remote Code Execution",
       "description": "dizqueTV, a Node.js-based IPTV streaming server, is vulnerable to\n          unauthenticated remote code execution via the ffmpegPath configuration\n          parameter. On Linux, an attacker can inject a command into the ffmpegPath value.\n          On Windows, an attacker can upload a malicious batch script through the image\n          upload endpoint and set the ffmpegPath setting to the uploaded file. Requesting\n          the version API triggers execution on both platforms.\n\n          The ffmpegPath value is used by Node's child process APIs without adequate\n          validation, allowing arbitrary command execution as the Node.js process user.",
       "file": "https://raw.githubusercontent.com/rapid7/metasploit-framework/refs/heads/master/modules/exploits/multi/http/dizquetv_rce.rb"
+    },
+    {
+      "source": "exploitdb",
+      "name": "dizqueTV 1.5.3 - Command Injection",
+      "description": "dizqueTV 1.5.3 - Command Injection",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/jsp/webapps/52079.txt"
     }
   ],
   "CVE-2024-0204": [
@@ -1787,6 +1793,14 @@
       "file": "https://raw.githubusercontent.com/rapid7/metasploit-framework/refs/heads/master/modules/exploits/windows/scada/mypro_mgr_cmd.rb"
     }
   ],
+  "CVE-2024-58314": [
+    {
+      "source": "exploitdb",
+      "name": "Atcom 2.7.x.x - 'cmd' Authenticated Command Injection",
+      "description": "Atcom 2.7.x.x - 'cmd' Authenticated Command Injection",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/cgi/remote/51742.txt"
+    }
+  ],
   "CVE-2024-50857": [
     {
       "source": "exploitdb",
@@ -1875,6 +1889,14 @@
       "name": "MikroTik RouterOS 6.40.5 <= 6.44 / 6.48.1 <= 6.49.10 - Memory Corruption Crash (PoC)",
       "description": "MikroTik RouterOS 6.40.5 <= 6.44 / 6.48.1 <= 6.49.10 - Memory Corruption Crash (PoC)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/hardware/dos/51931.py"
+    }
+  ],
+  "CVE-2024-58311": [
+    {
+      "source": "exploitdb",
+      "name": "dormakaba Saflok System 6000 - Key Derivation Function Disclosure",
+      "description": "dormakaba Saflok System 6000 - Key Derivation Function Disclosure",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/hardware/local/51832.c"
     }
   ],
   "CVE-2024-58338": [
@@ -2271,6 +2293,14 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/webapps/52208.py"
     }
   ],
+  "CVE-2024-50671": [
+    {
+      "source": "exploitdb",
+      "name": "Adapt Authoring Tool 0.11.3 - Authenticated NoSQL Injection / Remote Code Execution (RCE)",
+      "description": "Adapt Authoring Tool 0.11.3 - Authenticated NoSQL Injection / Remote Code Execution (RCE)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/webapps/52208.py"
+    }
+  ],
   "CVE-2024-39123": [
     {
       "source": "exploitdb",
@@ -2303,6 +2333,14 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/webapps/52264.py"
     }
   ],
+  "CVE-2024-58275": [
+    {
+      "source": "exploitdb",
+      "name": "Easywall 0.3.1 - 'port' Authenticated Remote Command Injection",
+      "description": "Easywall 0.3.1 - 'port' Authenticated Remote Command Injection",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/webapps/51856.py"
+    }
+  ],
   "CVE-2024-1234": [
     {
       "source": "exploitdb",
@@ -2320,6 +2358,14 @@
     }
   ],
   "CVE-2024-56901": [
+    {
+      "source": "exploitdb",
+      "name": "GeoVision GV-ASManager 6.1.1.0 - Cross-Site Request Forgery (CSRF)",
+      "description": "GeoVision GV-ASManager 6.1.1.0 - Cross-Site Request Forgery (CSRF)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/webapps/52187.txt"
+    }
+  ],
+  "CVE-2024-56903": [
     {
       "source": "exploitdb",
       "name": "GeoVision GV-ASManager 6.1.1.0 - Cross-Site Request Forgery (CSRF)",
@@ -2409,6 +2455,14 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/webapps/52097.txt"
     }
   ],
+  "CVE-2024-41819": [
+    {
+      "source": "exploitdb",
+      "name": "NoteMark <= 0.13.0 - Stored Cross-Site Scripting (XSS)",
+      "description": "NoteMark <= 0.13.0 - Stored Cross-Site Scripting (XSS)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/webapps/52078.txt"
+    }
+  ],
   "CVE-2024-26503": [
     {
       "source": "exploitdb",
@@ -2461,6 +2515,14 @@
       "name": "Pimcore customer-data-framework 4.2.0 - SQL Injection (SQLi)",
       "description": "Pimcore customer-data-framework 4.2.0 - SQL Injection (SQLi)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/webapps/52193.py"
+    }
+  ],
+  "CVE-2024-58287": [
+    {
+      "source": "exploitdb",
+      "name": "reNgine 2.2.0 - 'nmap_cmd' Authenticated Command Injection",
+      "description": "reNgine 2.2.0 - 'nmap_cmd' Authenticated Command Injection",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/webapps/52081.txt"
     }
   ],
   "CVE-2024-47605": [
@@ -2717,6 +2779,14 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/52046.txt"
     }
   ],
+  "CVE-2024-58293": [
+    {
+      "source": "exploitdb",
+      "name": "Akaunting 3.1.8 - Authenticated Server-Side Template Injection (SSTI)",
+      "description": "Akaunting 3.1.8 - Authenticated Server-Side Template Injection (SSTI)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/52030.txt"
+    }
+  ],
   "CVE-2024-22836": [
     {
       "source": "exploitdb",
@@ -2725,7 +2795,7 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/51870.py"
     }
   ],
-  "CVE-2024-41947": [
+  "CVE-2024-41447": [
     {
       "source": "exploitdb",
       "name": "Alkacon OpenCms 17.0 - 'author' Authenticated Stored Cross-Site Scripting (XSS)",
@@ -2750,6 +2820,14 @@
     }
   ],
   "CVE-2024-48573": [
+    {
+      "source": "exploitdb",
+      "name": "AquilaCMS 1.409.20 - Remote Command Execution (RCE)",
+      "description": "AquilaCMS 1.409.20 - Remote Command Execution (RCE)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/52164.py"
+    }
+  ],
+  "CVE-2024-48572": [
     {
       "source": "exploitdb",
       "name": "AquilaCMS 1.409.20 - Remote Command Execution (RCE)",
@@ -2813,12 +2891,36 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/49463.py"
     }
   ],
+  "CVE-2024-25415": [
+    {
+      "source": "exploitdb",
+      "name": "CE Phoenix 1.0.8.20 - 'define_language.php' Authenticated Remote Code Execution (RCE)",
+      "description": "CE Phoenix 1.0.8.20 - 'define_language.php' Authenticated Remote Code Execution (RCE)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/51957.py"
+    }
+  ],
+  "CVE-2024-58296": [
+    {
+      "source": "exploitdb",
+      "name": "CE Phoenix 1.0.8.20 - Stored Cross-Site Scripting (XSS)",
+      "description": "CE Phoenix 1.0.8.20 - Stored Cross-Site Scripting (XSS)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/52015.txt"
+    }
+  ],
   "CVE-2024-39304": [
     {
       "source": "exploitdb",
       "name": "ChurchCRM 5.9.1 - 'EID' Unauthenticated SQL Injection (SQLi)",
       "description": "ChurchCRM 5.9.1 - 'EID' Unauthenticated SQL Injection (SQLi)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/52152.txt"
+    }
+  ],
+  "CVE-2024-58285": [
+    {
+      "source": "exploitdb",
+      "name": "Chyrp 2.5.2 - 'title' Authenticated Stored Cross-Site Scripting (XSS)",
+      "description": "Chyrp 2.5.2 - 'title' Authenticated Stored Cross-Site Scripting (XSS)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/52013.txt"
     }
   ],
   "CVE-2024-0264": [
@@ -2837,6 +2939,14 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/52008.py"
     }
   ],
+  "CVE-2024-58280": [
+    {
+      "source": "exploitdb",
+      "name": "CMSimple 5.15 - 'Extensions_userfiles' Authenticated Arbitrary File Upload / Remote Code Execution (RCE)",
+      "description": "CMSimple 5.15 - 'Extensions_userfiles' Authenticated Arbitrary File Upload / Remote Code Execution (RCE)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/52040.txt"
+    }
+  ],
   "CVE-2024-7815": [
     {
       "source": "exploitdb",
@@ -2851,6 +2961,14 @@
       "name": "CodeCanyon RISE CRM 3.7.0 - SQL Injection (SQLi)",
       "description": "CodeCanyon RISE CRM 3.7.0 - SQL Injection (SQLi)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/52100.py"
+    }
+  ],
+  "CVE-2024-58307": [
+    {
+      "source": "exploitdb",
+      "name": "CSZ CMS 1.3.0 - Authenticated SQL Injection (SQLi)",
+      "description": "CSZ CMS 1.3.0 - Authenticated SQL Injection (SQLi)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/51916.txt"
     }
   ],
   "CVE-2024-24495": [
@@ -2875,6 +2993,14 @@
       "name": "Daily Habit Tracker 1.0 - Stored Cross-Site Scripting (XSS)",
       "description": "Daily Habit Tracker 1.0 - Stored Cross-Site Scripting (XSS)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/51952.md"
+    }
+  ],
+  "CVE-2024-58281": [
+    {
+      "source": "exploitdb",
+      "name": "Dotclear 2.29 - Authenticated Arbitrary File Upload / Remote Code Execution (RCE)",
+      "description": "Dotclear 2.29 - Authenticated Arbitrary File Upload / Remote Code Execution (RCE)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/52037.py"
     }
   ],
   "CVE-2024-45440": [
@@ -2947,6 +3073,14 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/51951.md"
     }
   ],
+  "CVE-2024-2391": [
+    {
+      "source": "exploitdb",
+      "name": "Eve-ng 5.0.1-13 - Stored Cross-Site Scripting (XSS)",
+      "description": "Eve-ng 5.0.1-13 - Stored Cross-Site Scripting (XSS)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/51153.txt"
+    }
+  ],
   "CVE-2024-25832": [
     {
       "source": "exploitdb",
@@ -2987,6 +3121,22 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/51948.txt"
     }
   ],
+  "CVE-2024-58291": [
+    {
+      "source": "exploitdb",
+      "name": "Flatboard 3.2 - 'Information' Authenticated Stored Cross-Site Scripting (XSS)",
+      "description": "Flatboard 3.2 - 'Information' Authenticated Stored Cross-Site Scripting (XSS)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/52054.txt"
+    }
+  ],
+  "CVE-2024-58294": [
+    {
+      "source": "exploitdb",
+      "name": "FreePBX 16 - 'host' Authenticated Command Injection",
+      "description": "FreePBX 16 - 'host' Authenticated Command Injection",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/52031.php"
+    }
+  ],
   "CVE-2024-24724": [
     {
       "source": "exploitdb",
@@ -3001,6 +3151,22 @@
       "name": "GUnet OpenEclass E-learning platform <= 3.15 - 'certbadge.php' Authenticated Arbitrary File Upload / Remote Code Execution (RCE)",
       "description": "GUnet OpenEclass E-learning platform <= 3.15 - 'certbadge.php' Authenticated Arbitrary File Upload / Remote Code Execution (RCE)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/51975.py"
+    }
+  ],
+  "CVE-2024-46226": [
+    {
+      "source": "exploitdb",
+      "name": "Helpdeskz 2.0.2 - Stored Cross-Site Scripting (XSS)",
+      "description": "Helpdeskz 2.0.2 - Stored Cross-Site Scripting (XSS)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/52068.txt"
+    }
+  ],
+  "CVE-2024-22855": [
+    {
+      "source": "exploitdb",
+      "name": "iMLog < 1.307 - 'Last Name' Authenticated Stored Cross-Site Scripting (XSS)",
+      "description": "iMLog < 1.307 - 'Last Name' Authenticated Stored Cross-Site Scripting (XSS)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/52025.txt"
     }
   ],
   "CVE-2024-44541": [
@@ -3041,6 +3207,22 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/52319.py"
     }
   ],
+  "CVE-2024-24399": [
+    {
+      "source": "exploitdb",
+      "name": "LeptonCMS 7.0.0 - Authenticated Remote Code Execution (RCE)",
+      "description": "LeptonCMS 7.0.0 - Authenticated Remote Code Execution (RCE)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/51949.txt"
+    }
+  ],
+  "CVE-2024-24520": [
+    {
+      "source": "exploitdb",
+      "name": "LeptonCMS 7.0.0 - Authenticated Remote Code Execution (RCE)",
+      "description": "LeptonCMS 7.0.0 - Authenticated Remote Code Execution (RCE)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/51949.txt"
+    }
+  ],
   "CVE-2024-24506": [
     {
       "source": "exploitdb",
@@ -3061,6 +3243,22 @@
       "name": "WordPress LiteSpeed Cache - Unauthenticated Privilege Escalation to Admin",
       "description": "Incorrect Privilege Assignment vulnerability in LiteSpeed Technologies LiteSpeed Cache litespeed-cache allows Privilege Escalation.This issue affects LiteSpeed Cache: from 1.9 through 6.3.0.1.\n",
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2024/CVE-2024-28000.yaml"
+    }
+  ],
+  "CVE-2024-22638": [
+    {
+      "source": "exploitdb",
+      "name": "liveSite 2019.1 - Remote Code Execution (RCE)",
+      "description": "liveSite 2019.1 - Remote Code Execution (RCE)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/51936.txt"
+    }
+  ],
+  "CVE-2024-58289": [
+    {
+      "source": "exploitdb",
+      "name": "Microweber 2.0.15 - 'First Name' Authenticated Stored Cross-Site Scripting (XSS)",
+      "description": "Microweber 2.0.15 - 'First Name' Authenticated Stored Cross-Site Scripting (XSS)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/52058.txt"
     }
   ],
   "CVE-2024-44871": [
@@ -3175,6 +3373,14 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/52235.txt"
     }
   ],
+  "CVE-2024-58284": [
+    {
+      "source": "exploitdb",
+      "name": "PopojiCMS 2.0.1 - Remote Command Execution (RCE)",
+      "description": "PopojiCMS 2.0.1 - Remote Command Execution (RCE)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/52022.py"
+    }
+  ],
   "CVE-2024-33288": [
     {
       "source": "exploitdb",
@@ -3195,6 +3401,14 @@
       "name": "Purei CMS 1.0 - 'am'/'cal_id' SQL Injection (SQLi)",
       "description": "Purei CMS 1.0 - 'am'/'cal_id' SQL Injection (SQLi)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/51929.txt"
+    }
+  ],
+  "CVE-2024-58297": [
+    {
+      "source": "exploitdb",
+      "name": "PyroCMS 3.0.1 - 'Redirect From' Authenticated Stored Cross-Site Scripting (XSS)",
+      "description": "PyroCMS 3.0.1 - 'Redirect From' Authenticated Stored Cross-Site Scripting (XSS)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/52016.txt"
     }
   ],
   "CVE-2024-9458": [
@@ -3251,6 +3465,14 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/51988.txt"
     }
   ],
+  "CVE-2024-58282": [
+    {
+      "source": "exploitdb",
+      "name": "Serendipity 2.5.0 - Authenticated Arbitrary File Upload / Remote Code Execution (RCE)",
+      "description": "Serendipity 2.5.0 - Authenticated Arbitrary File Upload / Remote Code Execution (RCE)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/52036.py"
+    }
+  ],
   "CVE-2024-0566": [
     {
       "source": "exploitdb",
@@ -3297,6 +3519,14 @@
       "name": "Winter CMS 1.2.3 - Authenticated Server-Side Template Injection (SSTI)",
       "description": "Winter CMS 1.2.3 - Authenticated Server-Side Template Injection (SSTI)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/51893.txt"
+    }
+  ],
+  "CVE-2024-58305": [
+    {
+      "source": "exploitdb",
+      "name": "Wondercms 4.3.2 - Cross-Site Scripting (XSS) to Remote Code Execution (RCE)",
+      "description": "Wondercms 4.3.2 - Cross-Site Scripting (XSS) to Remote Code Execution (RCE)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/51805.py"
     }
   ],
   "CVE-2024-0399": [
@@ -3363,12 +3593,44 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/52098.txt"
     }
   ],
+  "CVE-2024-58309": [
+    {
+      "source": "exploitdb",
+      "name": "xbtitFM 4.1.18 - Multiple Vulnerabilities",
+      "description": "xbtitFM 4.1.18 - Multiple Vulnerabilities",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/51909.txt"
+    }
+  ],
+  "CVE-2024-58312": [
+    {
+      "source": "exploitdb",
+      "name": "xbtitFM 4.1.18 - Multiple Vulnerabilities",
+      "description": "xbtitFM 4.1.18 - Multiple Vulnerabilities",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/51909.txt"
+    }
+  ],
+  "CVE-2024-58313": [
+    {
+      "source": "exploitdb",
+      "name": "xbtitFM 4.1.18 - Multiple Vulnerabilities",
+      "description": "xbtitFM 4.1.18 - Multiple Vulnerabilities",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/51909.txt"
+    }
+  ],
   "CVE-2024-58290": [
     {
       "source": "exploitdb",
       "name": "Xhibiter NFT Marketplace 1.10.2 - 'id' SQL Injection (SQLi)",
       "description": "Xhibiter NFT Marketplace 1.10.2 - 'id' SQL Injection (SQLi)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/52060.txt"
+    }
+  ],
+  "CVE-2024-58292": [
+    {
+      "source": "exploitdb",
+      "name": "XMB 1.9.12.06 - Authenticated Stored Cross-Site Scripting (XSS)",
+      "description": "XMB 1.9.12.06 - Authenticated Stored Cross-Site Scripting (XSS)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/52044.txt"
     }
   ],
   "CVE-2024-42327": [
@@ -3435,6 +3697,14 @@
       "name": "djangorestframework-simplejwt 5.3.1 - Information Disclosure",
       "description": "djangorestframework-simplejwt 5.3.1 - Information Disclosure",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/python/webapps/51992.py"
+    }
+  ],
+  "CVE-2024-42845": [
+    {
+      "source": "exploitdb",
+      "name": "Invesalius3 - Remote Code Execution (RCE)",
+      "description": "Invesalius3 - Remote Code Execution (RCE)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/python/webapps/52076.py"
     }
   ],
   "CVE-2024-31621": [
@@ -3553,6 +3823,14 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/local/52011.txt"
     }
   ],
+  "CVE-2024-14010": [
+    {
+      "source": "exploitdb",
+      "name": "Typora 1.7.4 - OS Command Injection",
+      "description": "Typora 1.7.4 - OS Command Injection",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/local/51752.txt"
+    }
+  ],
   "CVE-2024-0723": [
     {
       "source": "exploitdb",
@@ -3577,6 +3855,14 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/remote/52092.txt"
     }
   ],
+  "CVE-2024-58306": [
+    {
+      "source": "exploitdb",
+      "name": "minaliC 2.0.0 - Denied of Service",
+      "description": "minaliC 2.0.0 - Denied of Service",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/remote/51917.pl"
+    }
+  ],
   "CVE-2024-58299": [
     {
       "source": "exploitdb",
@@ -3599,6 +3885,14 @@
       "name": "Software AG WebMethods Integration Server 10.15.0.0000-0092 - Improper Access on Login Page",
       "description": "Software AG WebMethods Integration Server 10.15.0.0000-0092 - Improper Access on Login Page",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/remote/52237.txt"
+    }
+  ],
+  "CVE-2024-1186": [
+    {
+      "source": "exploitdb",
+      "name": "Mumsoft Easy Software 2.0 - Buffer Overflow Crash (PoC)",
+      "description": "Mumsoft Easy Software 2.0 - Buffer Overflow Crash (PoC)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows_x86-64/dos/45884.py"
     }
   ],
   "CVE-2024-31804": [

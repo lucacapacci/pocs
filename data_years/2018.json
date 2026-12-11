@@ -763,6 +763,12 @@
       "name": "H2 Web Interface Create Alias RCE",
       "description": "The H2 database contains an alias function which allows for arbitrary Java code to be used.\n          This functionality can be abused to create an exec functionality to pull our payload down\n          and execute it. H2's web interface contains restricts MANY characters, so injecting a payload\n          directly is not favorable. A valid database connection is required. If the database engine\n          was configured to allow creation of databases, the module default can be used which\n          utilizes an in memory database. Some Docker instances of H2 don't allow writing to\n          folders such as /tmp, so we default to writing to the working directory of the software.\n\n          This module was tested against H2 version 2.1.214, 2.0.204, 1.4.199 (version detection fails)",
       "file": "https://raw.githubusercontent.com/rapid7/metasploit-framework/refs/heads/master/modules/exploits/linux/http/h2_webinterface_rce.rb"
+    },
+    {
+      "source": "exploitdb",
+      "name": "H2 Database - 'Alias' Remote Code Execution (RCE)",
+      "description": "H2 Database - 'Alias' Remote Code Execution (RCE)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/java/local/44422.py"
     }
   ],
   "CVE-2018-1418": [
@@ -1121,6 +1127,12 @@
       "name": "PHP imap_open - Remote Code Execution (RCE) (Metasploit)",
       "description": "PHP imap_open - Remote Code Execution (RCE) (Metasploit)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/remote/45914.rb"
+    },
+    {
+      "source": "exploitdb",
+      "name": "Horde Imp - 'imap_open' Unauthenticated Remote Command Injection",
+      "description": "Horde Imp - 'imap_open' Unauthenticated Remote Command Injection",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/46136.py"
     }
   ],
   "CVE-2018-1000859": [
@@ -2104,6 +2116,12 @@
     },
     {
       "source": "exploitdb",
+      "name": "Foxit Reader 9.0.1.1049 - Information Disclosure / Use-After-Free (UAF) / Remote Code Execution (RCE) + ASLR/DEP Bypass",
+      "description": "Foxit Reader 9.0.1.1049 - Information Disclosure / Use-After-Free (UAF) / Remote Code Execution (RCE) + ASLR/DEP Bypass",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/local/45163.pdf"
+    },
+    {
+      "source": "exploitdb",
       "name": "Foxit Reader 9.0.1.1049 - Information Disclosure / Use-After-Free (UAF) / Remote Code Execution (RCE)",
       "description": "Foxit Reader 9.0.1.1049 - Information Disclosure / Use-After-Free (UAF) / Remote Code Execution (RCE)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/remote/44941.pdf"
@@ -2133,6 +2151,12 @@
       "name": "Foxit PDF Reader 9.0.1.1049 - Pointer Overwrite Use-After-Free (UAF) (Metasploit)",
       "description": "Foxit PDF Reader 9.0.1.1049 - Pointer Overwrite Use-After-Free (UAF) (Metasploit)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/local/45269.rb"
+    },
+    {
+      "source": "exploitdb",
+      "name": "Foxit Reader 9.0.1.1049 - Information Disclosure / Use-After-Free (UAF) / Remote Code Execution (RCE) + ASLR/DEP Bypass",
+      "description": "Foxit Reader 9.0.1.1049 - Information Disclosure / Use-After-Free (UAF) / Remote Code Execution (RCE) + ASLR/DEP Bypass",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/local/45163.pdf"
     },
     {
       "source": "exploitdb",
@@ -2656,6 +2680,12 @@
   "CVE-2018-9445": [
     {
       "source": "exploitdb",
+      "name": "Google Android - 'zygote->init;' Chain from USB Local Privilege Escalation (LPE)",
+      "description": "Google Android - 'zygote->init;' Chain from USB Local Privilege Escalation (LPE)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/android/local/45379.txt"
+    },
+    {
+      "source": "exploitdb",
       "name": "Google Android - Directory Traversal over USB via Injection in blkid Output",
       "description": "Google Android - Directory Traversal over USB via Injection in blkid Output",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/android/local/45192.txt"
@@ -2743,6 +2773,14 @@
       "name": "ASP.NET jVideo Kit - 'query' SQL Injection (SQLi)",
       "description": "ASP.NET jVideo Kit - 'query' SQL Injection (SQLi)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/asp/webapps/44739.txt"
+    }
+  ],
+  "CVE-2018-16752": [
+    {
+      "source": "exploitdb",
+      "name": "LINK-NET LW-N605R 12.20.2.1486 - Remote Code Execution (RCE)",
+      "description": "LINK-NET LW-N605R 12.20.2.1486 - Remote Code Execution (RCE)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/asp/webapps/45351.py"
     }
   ],
   "CVE-2018-25318": [
@@ -3089,6 +3127,22 @@
       "name": "Microhard Systems 3G/4G Cellular Ethernet and Serial Gateway - File Manipulation",
       "description": "Microhard Systems 3G/4G Cellular Ethernet and Serial Gateway - File Manipulation",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/cgi/webapps/45037.txt"
+    }
+  ],
+  "CVE-2018-12631": [
+    {
+      "source": "exploitdb",
+      "name": "Redatam Web Server < 7 - 'LFN' Full Path Disclosure / Directory Traversal",
+      "description": "Redatam Web Server < 7 - 'LFN' Full Path Disclosure / Directory Traversal",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/cgi/webapps/44905.txt"
+    }
+  ],
+  "CVE-2018-12632": [
+    {
+      "source": "exploitdb",
+      "name": "Redatam Web Server < 7 - 'LFN' Full Path Disclosure / Directory Traversal",
+      "description": "Redatam Web Server < 7 - 'LFN' Full Path Disclosure / Directory Traversal",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/cgi/webapps/44905.txt"
     }
   ],
   "CVE-2018-17310": [
@@ -3453,6 +3507,14 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/hardware/remote/44576.sh"
     }
   ],
+  "CVE-2018-20841": [
+    {
+      "source": "exploitdb",
+      "name": "Hootoo HT-05 - Remote Code Execution (RCE) (Metasploit)",
+      "description": "Hootoo HT-05 - Remote Code Execution (RCE) (Metasploit)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/hardware/remote/46143.rb"
+    }
+  ],
   "CVE-2018-10123": [
     {
       "source": "exploitdb",
@@ -3803,6 +3865,12 @@
       "name": "D-Link Routers - Directory Traversal",
       "description": "D-Link Routers - Directory Traversal",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/hardware/webapps/45678.md"
+    },
+    {
+      "source": "exploitdb",
+      "name": "D-Link Routers - Plaintext Password",
+      "description": "D-Link Routers - Plaintext Password",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/hardware/webapps/45677.md"
     },
     {
       "source": "nuclei",
@@ -4192,24 +4260,24 @@
   "CVE-2018-20220": [
     {
       "source": "exploitdb",
-      "name": "Teracue ENC-400 - Command Injection / Missing Authentication",
-      "description": "Teracue ENC-400 - Command Injection / Missing Authentication",
+      "name": "Teracue ENC-400 - Command Injection",
+      "description": "Teracue ENC-400 - Command Injection",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/hardware/webapps/46451.txt"
     }
   ],
   "CVE-2018-20219": [
     {
       "source": "exploitdb",
-      "name": "Teracue ENC-400 - Command Injection / Missing Authentication",
-      "description": "Teracue ENC-400 - Command Injection / Missing Authentication",
+      "name": "Teracue ENC-400 - Command Injection",
+      "description": "Teracue ENC-400 - Command Injection",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/hardware/webapps/46451.txt"
     }
   ],
   "CVE-2018-20218": [
     {
       "source": "exploitdb",
-      "name": "Teracue ENC-400 - Command Injection / Missing Authentication",
-      "description": "Teracue ENC-400 - Command Injection / Missing Authentication",
+      "name": "Teracue ENC-400 - Command Injection",
+      "description": "Teracue ENC-400 - Command Injection",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/hardware/webapps/46451.txt"
     }
   ],
@@ -4303,6 +4371,14 @@
       "name": "VMware NSX SD-WAN Edge - Command Injection",
       "description": "VMware NSX SD-WAN Edge (formerly VeloCloud Edge) before 3.1.2 contains an unauthenticated command injection in the local web UI diagnostic tools (Ping/Traceroute). This template detects it reliably by injecting 'id', 'whoami', and a random marker.\n",
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2018/CVE-2018-6961.yaml"
+    }
+  ],
+  "CVE-2018-16210": [
+    {
+      "source": "exploitdb",
+      "name": "WAGO 750-881 01.09.18 - Cross-Site Scripting (XSS)",
+      "description": "WAGO 750-881 01.09.18 - Cross-Site Scripting (XSS)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/hardware/webapps/45581.txt"
     }
   ],
   "CVE-2018-16059": [
@@ -5129,6 +5205,20 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/linux/local/45130.py"
     }
   ],
+  "CVE-2018-5412": [
+    {
+      "source": "exploitdb",
+      "name": "Imperva SecureSphere 12.0.0.50 - SealMode Shell Escape (Metasploit)",
+      "description": "Imperva SecureSphere 12.0.0.50 - SealMode Shell Escape (Metasploit)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/linux/local/45132.rb"
+    },
+    {
+      "source": "exploitdb",
+      "name": "Imperva SecureSphere 12.0.0.50 - SealMode Shell Escape (Metasploit)",
+      "description": "Imperva SecureSphere 12.0.0.50 - SealMode Shell Escape (Metasploit)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/linux/local/45132.rb"
+    }
+  ],
   "CVE-2018-14533": [
     {
       "source": "exploitdb",
@@ -5283,12 +5373,34 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/linux/local/44806.txt"
     }
   ],
+  "CVE-2018-1126": [
+    {
+      "source": "exploitdb",
+      "name": "Procps-ng - Multiple Vulnerabilities",
+      "description": "Procps-ng - Multiple Vulnerabilities",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/linux/local/44806.txt"
+    },
+    {
+      "source": "exploitdb",
+      "name": "Procps-ng - Multiple Vulnerabilities",
+      "description": "Procps-ng - Multiple Vulnerabilities",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/linux/local/44806.txt"
+    }
+  ],
   "CVE-2018-12326": [
     {
       "source": "exploitdb",
       "name": "Redis-cli < 5.0 - Buffer Overflow Crash (PoC)",
       "description": "Redis-cli < 5.0 - Buffer Overflow Crash (PoC)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/linux/local/44904.txt"
+    }
+  ],
+  "CVE-2018-25222": [
+    {
+      "source": "exploitdb",
+      "name": "SC 7.16 - Stack-Based Buffer Overflow",
+      "description": "SC 7.16 - Stack-Based Buffer Overflow",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/linux/local/44279.py"
     }
   ],
   "CVE-2018-25225": [
@@ -5517,6 +5629,14 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/linux/webapps/44843.py"
     }
   ],
+  "CVE-2018-14519": [
+    {
+      "source": "exploitdb",
+      "name": "Kirby CMS 2.5.12 - Delete Page Cross-Site Request Forgery (CSRF)",
+      "description": "Kirby CMS 2.5.12 - Delete Page Cross-Site Request Forgery (CSRF)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/linux/webapps/45090.txt"
+    }
+  ],
   "CVE-2018-15138": [
     {
       "source": "exploitdb",
@@ -5537,6 +5657,14 @@
       "name": "Merge PACS 7.0 - Cross-Site Request Forgery (CSRF)",
       "description": "Merge PACS 7.0 - Cross-Site Request Forgery (CSRF)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/linux/webapps/44681.txt"
+    }
+  ],
+  "CVE-2018-12630": [
+    {
+      "source": "exploitdb",
+      "name": "NewMark CMS 2.1 - 'sect_id' SQL Injection (SQLi)",
+      "description": "NewMark CMS 2.1 - 'sect_id' SQL Injection (SQLi)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/linux/webapps/44911.txt"
     }
   ],
   "CVE-2018-14328": [
@@ -6709,6 +6837,20 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/44392.txt"
     }
   ],
+  "CVE-2018-18802": [
+    {
+      "source": "exploitdb",
+      "name": "Aplaya Beach Resort Online Reservation System 1.0 - SQL Injection (SQLi) / Cross-Site Request Forgery (CSRF)",
+      "description": "Aplaya Beach Resort Online Reservation System 1.0 - SQL Injection (SQLi) / Cross-Site Request Forgery (CSRF)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/45718.txt"
+    },
+    {
+      "source": "exploitdb",
+      "name": "Aplaya Beach Resort Online Reservation System 1.0 - SQL Injection (SQLi) / Cross-Site Request Forgery (CSRF)",
+      "description": "Aplaya Beach Resort Online Reservation System 1.0 - SQL Injection (SQLi) / Cross-Site Request Forgery (CSRF)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/45718.txt"
+    }
+  ],
   "CVE-2018-6411": [
     {
       "source": "exploitdb",
@@ -7243,6 +7385,14 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/43845.txt"
     }
   ],
+  "CVE-2018-13031": [
+    {
+      "source": "exploitdb",
+      "name": "DAMICMS 6.0.0 - Add Admin Cross-Site Request Forgery (CSRF)",
+      "description": "DAMICMS 6.0.0 - Add Admin Cross-Site Request Forgery (CSRF)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/44960.html"
+    }
+  ],
   "CVE-2018-15844": [
     {
       "source": "exploitdb",
@@ -7757,6 +7907,14 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/44137.html"
     }
   ],
+  "CVE-2018-1000890": [
+    {
+      "source": "exploitdb",
+      "name": "FrontAccounting 2.4.5 - 'filterType' Authenticated SQL Injection (SQLi)",
+      "description": "FrontAccounting 2.4.5 - 'filterType' Authenticated SQL Injection (SQLi)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/46037.txt"
+    }
+  ],
   "CVE-2018-16763": [
     {
       "source": "exploitdb",
@@ -7869,6 +8027,14 @@
       "name": "HongCMS 3.0.0 - 'tablename' Authenticated SQL Injection (SQLi)",
       "description": "HongCMS 3.0.0 - 'tablename' Authenticated SQL Injection (SQLi)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/44953.txt"
+    }
+  ],
+  "CVE-2018-1000871": [
+    {
+      "source": "exploitdb",
+      "name": "HotelDruid 2.3.0 - 'id_utente_mod' SQL Injection (SQLi)",
+      "description": "HotelDruid 2.3.0 - 'id_utente_mod' SQL Injection (SQLi)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/45976.txt"
     }
   ],
   "CVE-2018-10256": [
@@ -8827,6 +8993,14 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/46379.txt"
     }
   ],
+  "CVE-2018-17988": [
+    {
+      "source": "exploitdb",
+      "name": "LayerBB Forum 1.1.1 - 'search_query' SQL Injection (SQLi)",
+      "description": "LayerBB Forum 1.1.1 - 'search_query' SQL Injection (SQLi)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/45530.txt"
+    }
+  ],
   "CVE-2018-12603": [
     {
       "source": "exploitdb",
@@ -9255,6 +9429,14 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/45863.txt"
     }
   ],
+  "CVE-2018-17387": [
+    {
+      "source": "exploitdb",
+      "name": "Nimble Professional 1.0 - Update Admin Cross-Site Request Forgery (CSRF)",
+      "description": "Nimble Professional 1.0 - Update Admin Cross-Site Request Forgery (CSRF)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/42648.html"
+    }
+  ],
   "CVE-2018-25431": [
     {
       "source": "exploitdb",
@@ -9443,6 +9625,14 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/50122.rb"
     }
   ],
+  "CVE-2018-15153": [
+    {
+      "source": "exploitdb",
+      "name": "OpenEMR 5.0.1.3 - Authenticated Remote Code Execution (RCE)",
+      "description": "OpenEMR 5.0.1.3 - Authenticated Remote Code Execution (RCE)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/45161.py"
+    }
+  ],
   "CVE-2018-15152": [
     {
       "source": "exploitdb",
@@ -9457,6 +9647,14 @@
       "name": "Ourenergy Collectric CMU 1.0 - Hard-Coded Credentials / 'lang' SQL Injection (SQLi)",
       "description": "Ourenergy Collectric CMU 1.0 - Hard-Coded Credentials / 'lang' SQL Injection (SQLi)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/45446.txt"
+    }
+  ],
+  "CVE-2018-18527": [
+    {
+      "source": "exploitdb",
+      "name": "OwnTicket 1.0 - 'showTicketId'/'editTicketStatusId' SQL Injection (SQLi)",
+      "description": "OwnTicket 1.0 - 'showTicketId'/'editTicketStatusId' SQL Injection (SQLi)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/45637.txt"
     }
   ],
   "CVE-2018-25124": [
@@ -9591,6 +9789,14 @@
       "name": "PHP-SHOP master 1.0 - Add Admin Cross-Site Request Forgery (CSRF)",
       "description": "PHP-SHOP master 1.0 - Add Admin Cross-Site Request Forgery (CSRF)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/45636.html"
+    }
+  ],
+  "CVE-2018-12689": [
+    {
+      "source": "exploitdb",
+      "name": "phpLDAPadmin 1.2.2 - 'server_id'/'username' LDAP Injection",
+      "description": "phpLDAPadmin 1.2.2 - 'server_id'/'username' LDAP Injection",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/44926.txt"
     }
   ],
   "CVE-2018-10188": [
@@ -9746,24 +9952,24 @@
   "CVE-2018-5406": [
     {
       "source": "exploitdb",
-      "name": "Quest KACE System Management Appliance (SMA) < 9.0.270 - Blind SQL Injection (SQLi) / Stored Cross-Site Scripting (XSS) / Cross-Site Request Forgery (CSRF)",
-      "description": "Quest KACE System Management Appliance (SMA) < 9.0.270 - Blind SQL Injection (SQLi) / Stored Cross-Site Scripting (XSS) / Cross-Site Request Forgery (CSRF)",
+      "name": "Quest KACE System Management Appliance (SMA) < 9.0.270 - Blind SQL Injection (SQLi) / Stored Cross-Site Scripting (XSS)",
+      "description": "Quest KACE System Management Appliance (SMA) < 9.0.270 - Blind SQL Injection (SQLi) / Stored Cross-Site Scripting (XSS)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/46956.txt"
     }
   ],
   "CVE-2018-5405": [
     {
       "source": "exploitdb",
-      "name": "Quest KACE System Management Appliance (SMA) < 9.0.270 - Blind SQL Injection (SQLi) / Stored Cross-Site Scripting (XSS) / Cross-Site Request Forgery (CSRF)",
-      "description": "Quest KACE System Management Appliance (SMA) < 9.0.270 - Blind SQL Injection (SQLi) / Stored Cross-Site Scripting (XSS) / Cross-Site Request Forgery (CSRF)",
+      "name": "Quest KACE System Management Appliance (SMA) < 9.0.270 - Blind SQL Injection (SQLi) / Stored Cross-Site Scripting (XSS)",
+      "description": "Quest KACE System Management Appliance (SMA) < 9.0.270 - Blind SQL Injection (SQLi) / Stored Cross-Site Scripting (XSS)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/46956.txt"
     }
   ],
   "CVE-2018-5404": [
     {
       "source": "exploitdb",
-      "name": "Quest KACE System Management Appliance (SMA) < 9.0.270 - Blind SQL Injection (SQLi) / Stored Cross-Site Scripting (XSS) / Cross-Site Request Forgery (CSRF)",
-      "description": "Quest KACE System Management Appliance (SMA) < 9.0.270 - Blind SQL Injection (SQLi) / Stored Cross-Site Scripting (XSS) / Cross-Site Request Forgery (CSRF)",
+      "name": "Quest KACE System Management Appliance (SMA) < 9.0.270 - Blind SQL Injection (SQLi) / Stored Cross-Site Scripting (XSS)",
+      "description": "Quest KACE System Management Appliance (SMA) < 9.0.270 - Blind SQL Injection (SQLi) / Stored Cross-Site Scripting (XSS)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/46956.txt"
     }
   ],
@@ -10465,6 +10671,14 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/43866.txt"
     }
   ],
+  "CVE-2018-13818": [
+    {
+      "source": "exploitdb",
+      "name": "Twig < 2.4.4 - Server-Side Template Injection (SSTI)",
+      "description": "Twig < 2.4.4 - Server-Side Template Injection (SSTI)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/44102.txt"
+    }
+  ],
   "CVE-2018-17388": [
     {
       "source": "exploitdb",
@@ -10519,6 +10733,14 @@
       "name": "UK Cookie Consent - Stored Cross-Site Scripting (XSS)",
       "description": "UK Cookie Consent - Stored Cross-Site Scripting (XSS)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/44503.txt"
+    }
+  ],
+  "CVE-2018-17139": [
+    {
+      "source": "exploitdb",
+      "name": "UltimatePOS 2.5 - 'image' Authenticated Arbitrary File Upload / Remote Code Execution (RCE)",
+      "description": "UltimatePOS 2.5 - 'image' Authenticated Arbitrary File Upload / Remote Code Execution (RCE)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/45253.txt"
     }
   ],
   "CVE-2018-18419": [
@@ -10693,6 +10915,14 @@
       "name": "Wecodex Solutions School Management System CMS 1.0 - 'username' SQL Injection (SQLi)",
       "description": "Wecodex Solutions School Management System CMS 1.0 - 'username' SQL Injection (SQLi)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/44727.txt"
+    }
+  ],
+  "CVE-2018-18075": [
+    {
+      "source": "exploitdb",
+      "name": "Wikidforum 2.20 - Authenticated Multiple SQL Injections (SQLi)",
+      "description": "Wikidforum 2.20 - Authenticated Multiple SQL Injections (SQLi)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/45564.txt"
     }
   ],
   "CVE-2018-25384": [
@@ -11515,6 +11745,14 @@
       "name": "Zsoft OOP CMS BLOG 1.0 - Add Admin Cross-Site Request Forgery (CSRF)",
       "description": "Zsoft OOP CMS BLOG 1.0 - Add Admin Cross-Site Request Forgery (CSRF)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/45794.txt"
+    }
+  ],
+  "CVE-2018-18307": [
+    {
+      "source": "exploitdb",
+      "name": "AlchemyCMS 4.1 - Stored Cross-Site Scripting (XSS)",
+      "description": "AlchemyCMS 4.1 - Stored Cross-Site Scripting (XSS)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/ruby/webapps/45601.txt"
     }
   ],
   "CVE-2018-19585": [
@@ -13259,6 +13497,20 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/local/44858.txt"
     }
   ],
+  "CVE-2018-19357": [
+    {
+      "source": "exploitdb",
+      "name": "Un4seen XMPlay 3.8.3 - '.m3u' Local Stack Buffer Overflow / Code Execution",
+      "description": "Un4seen XMPlay 3.8.3 - '.m3u' Local Stack Buffer Overflow / Code Execution",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/local/46020.py"
+    },
+    {
+      "source": "exploitdb",
+      "name": "Un4seen XMPlay 3.8.3 - '.m3u' Local Stack Buffer Overflow / Code Execution",
+      "description": "Un4seen XMPlay 3.8.3 - '.m3u' Local Stack Buffer Overflow / Code Execution",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/local/46020.py"
+    }
+  ],
   "CVE-2018-5511": [
     {
       "source": "exploitdb",
@@ -13429,6 +13681,14 @@
       "name": "ServersCheck Monitoring Software 14.3.3 - Arbitrary File Write",
       "description": "ServersCheck Monitoring Software 14.3.3 - Arbitrary File Write",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/remote/45658.txt"
+    }
+  ],
+  "CVE-2018-6537": [
+    {
+      "source": "exploitdb",
+      "name": "SyncBreeze Enterprise 10.4.18 - Unauthenticated Remote SEH Buffer Overflow",
+      "description": "SyncBreeze Enterprise 10.4.18 - Unauthenticated Remote SEH Buffer Overflow",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/remote/43936.py"
     }
   ],
   "CVE-2018-5359": [
