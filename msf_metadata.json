@@ -12727,6 +12727,75 @@
       }
     ]
   },
+  "auxiliary_admin/vmware/vcenter_srp_auth_bypass": {
+    "name": "VMware vCenter Server SRP Authentication Bypass",
+    "fullname": "auxiliary/admin/vmware/vcenter_srp_auth_bypass",
+    "aliases": [],
+    "rank": 300,
+    "disclosure_date": "2026-11-19",
+    "type": "auxiliary",
+    "author": [
+      "Mandiant",
+      "jheysel-r7"
+    ],
+    "description": "This module exploits unauthenticated SRP session-key disclosure in vCenter's vmdir RPC service. Predictable\n          UUIDv1 context handles allow recovery of a pending login's key, authenticating as an existing SSO\n          administrator without its password. An encrypted GetState operation verifies the bypass. This module was\n          verified against vCenter 8.0.2.00400; VMware fixes the 8.0 branch in 8.0 U3m.\n          The SHELL action downloads the directory database, recovers its STS signer, and uses a forged SAML API session\n          to create a local administrator and enable SSH/Bash. CreateSession controls whether to open a root shell.\n          By default, the account and access settings are retained for manual use. DELETE_CREDS instead restores the\n          original access settings and removes the account when the shell closes or the run finishes, without saving\n          credentials to the credential database.",
+    "references": [
+      "CVE-2026-123890",
+      "URL-https://cloud.google.com/blog/topics/threat-intelligence/armory-castle-exploits-vsphere",
+      "URL-https://github.com/vmware/vcf-security-and-compliance-guidelines/tree/main/security-advisories/vmsa-2026-0009"
+    ],
+    "platform": "",
+    "arch": "",
+    "rport": 2012,
+    "autofilter_ports": [
+      80,
+      8080,
+      443,
+      8000,
+      8888,
+      8880,
+      8008,
+      3000,
+      8443
+    ],
+    "autofilter_services": [
+      "http",
+      "https"
+    ],
+    "targets": null,
+    "mod_time": "2026-12-11 13:13:17 +0000",
+    "path": "/modules/auxiliary/admin/vmware/vcenter_srp_auth_bypass.rb",
+    "is_install_path": true,
+    "ref_name": "admin/vmware/vcenter_srp_auth_bypass",
+    "check": true,
+    "post_auth": true,
+    "default_credential": false,
+    "notes": {
+      "Stability": [
+        "crash-safe"
+      ],
+      "SideEffects": [
+        "ioc-in-logs",
+        "config-changes",
+        "artifacts-on-disk"
+      ],
+      "Reliability": [
+        "repeatable-session"
+      ]
+    },
+    "session_types": false,
+    "needs_cleanup": false,
+    "actions": [
+      {
+        "name": "RPC",
+        "description": "Verify the bypass and retain a directory RPC session"
+      },
+      {
+        "name": "SHELL",
+        "description": "Create appliance administrator credentials and optionally open a root shell"
+      }
+    ]
+  },
   "auxiliary_admin/vnc/realvnc_41_bypass": {
     "name": "RealVNC NULL Authentication Mode Bypass",
     "fullname": "auxiliary/admin/vnc/realvnc_41_bypass",
@@ -76522,6 +76591,65 @@
     "session_types": false,
     "needs_cleanup": null
   },
+  "exploit_linux/http/cve_2026_109618": {
+    "name": "PHP Apache mod_php OOM and Session UAF RCE (PHP2Shell)",
+    "fullname": "exploit/linux/http/cve_2026_109618",
+    "aliases": [],
+    "rank": 300,
+    "disclosure_date": "2026-10-21",
+    "type": "exploit",
+    "author": [
+      "lcfr-hax",
+      "sagitzadik-wiz",
+      "tomash-areion",
+      "amyb-oai",
+      "sfewer-r7",
+      "infosecn1nja",
+      "bwatters-r7"
+    ],
+    "description": "This module exploits the PHP out-of-memory corruption and stale global\n          Session state vulnerabilities tracked as CVE-2026-109618 and\n          CVE-2026-109619. Multipart parsing exhausts memory during request\n          startup, leaving dangling Session state in a long-lived Apache prefork\n          child. Subsequent requests reclaim that state, disclose live process\n          addresses, and replace stale state with a profile-specific forged\n          graph that invokes either an in-memory PHP eval or zif_system.\n\n          The in-process allocation schedule targets validated x86-64 official\n          PHP 8.2.33, 8.2.34, 8.3.32, 8.3.33, and 8.3.35 with a 26-byte\n          generated Session ID, including the 8.3.35 Bookworm image, PHP 8.4.10\n          through 8.4.26 Apache images, Debian 12's\n          libapache2-mod-php8.2 8.2.29, 8.2.31, and 8.2.32 packages, and Debian\n          13's libapache2-mod-php8.4 8.4.21, 8.4.23, and 8.4.24 packages, with a 128 MiB memory\n          limit and production-shaped Session and upload-progress settings. A\n          live memory-disclosure signature selects the build-specific terminal\n          code relation and confirms the compatible layout before the\n          terminal request. The default engine uses Framework-managed sockets.\n          An optional generic Ruby strategy broadens live-profile matching\n          within the reported PHP minor branch and uses an expanded recovery\n          schedule, either directly or as a pre-terminal fallback.\n\n          Direct HTTP and byte-preserving layer-4 frontends are supported.\n          PHP-FPM, HTTP reverse proxies that buffer or reframe requests, and\n          unregistered package builds are not supported. All engine modes use\n          Framework-managed sockets. The exploit is one-shot: after the\n          terminal request is sent, retrying may execute the payload more than\n          once.",
+    "references": [
+      "CVE-2026-109618",
+      "CVE-2026-109619",
+      "GHSA-w8hw-w9fx-j79w",
+      "GHSA-6wmf-4rv5-p3rp",
+      "EDB-52704",
+      "URL-https://github.com/rapid7/metasploit-framework/pull/22036"
+    ],
+    "platform": "Linux,Unix",
+    "arch": "cmd",
+    "rport": 80,
+    "autofilter_ports": [],
+    "autofilter_services": [],
+    "targets": [
+      "Validated In-Process mod_php Profile (x86-64) - Unix Command",
+      "Validated In-Process mod_php Profile (x86-64) - Linux Command Fetch"
+    ],
+    "mod_time": "2026-12-11 14:21:55 +0000",
+    "path": "/modules/exploits/linux/http/cve_2026_109618.rb",
+    "is_install_path": true,
+    "ref_name": "linux/http/cve_2026_109618",
+    "check": true,
+    "post_auth": false,
+    "default_credential": false,
+    "notes": {
+      "Stability": [
+        "crash-service-restarts"
+      ],
+      "SideEffects": [
+        "artifacts-on-disk",
+        "ioc-in-logs"
+      ],
+      "Reliability": [
+        "unreliable-session"
+      ],
+      "AKA": [
+        "PHP2Shell"
+      ]
+    },
+    "session_types": false,
+    "needs_cleanup": null
+  },
   "exploit_linux/http/dalfox_server_rce_cve_2026_45087": {
     "name": "Dalfox Found-Action Deserialization RCE",
     "fullname": "exploit/linux/http/dalfox_server_rce_cve_2026_45087",
@@ -117498,11 +117626,11 @@
       "Linux Universal",
       "Java Universal"
     ],
-    "mod_time": "2025-12-17 17:11:13 +0000",
+    "mod_time": "2026-11-12 18:07:16 +0000",
     "path": "/modules/exploits/multi/http/jboss_bshdeployer.rb",
     "is_install_path": true,
     "ref_name": "multi/http/jboss_bshdeployer",
-    "check": false,
+    "check": true,
     "post_auth": false,
     "default_credential": false,
     "notes": {
@@ -117563,11 +117691,11 @@
       "Linux Universal",
       "Java Universal"
     ],
-    "mod_time": "2025-12-17 17:11:13 +0000",
+    "mod_time": "2026-11-12 18:07:16 +0000",
     "path": "/modules/exploits/multi/http/jboss_deploymentfilerepository.rb",
     "is_install_path": true,
     "ref_name": "multi/http/jboss_deploymentfilerepository",
-    "check": false,
+    "check": true,
     "post_auth": false,
     "default_credential": false,
     "notes": {
@@ -117691,11 +117819,11 @@
       "Linux Universal",
       "Java Universal"
     ],
-    "mod_time": "2026-03-11 21:31:08 +0000",
+    "mod_time": "2026-11-12 18:07:16 +0000",
     "path": "/modules/exploits/multi/http/jboss_maindeployer.rb",
     "is_install_path": true,
     "ref_name": "multi/http/jboss_maindeployer",
-    "check": false,
+    "check": true,
     "post_auth": false,
     "default_credential": false,
     "notes": {
@@ -311609,7 +311737,7 @@
     "autofilter_ports": null,
     "autofilter_services": null,
     "targets": null,
-    "mod_time": "2026-10-22 17:09:29 +0000",
+    "mod_time": "2026-12-10 22:15:49 +0000",
     "path": "/modules/payloads/singles/windows/meterpreter_bind_named_pipe.rb",
     "is_install_path": true,
     "ref_name": "windows/meterpreter_bind_named_pipe",
@@ -311644,7 +311772,7 @@
     "autofilter_ports": null,
     "autofilter_services": null,
     "targets": null,
-    "mod_time": "2026-10-22 17:09:29 +0000",
+    "mod_time": "2026-12-10 22:15:49 +0000",
     "path": "/modules/payloads/singles/windows/meterpreter_bind_tcp.rb",
     "is_install_path": true,
     "ref_name": "windows/meterpreter_bind_tcp",
@@ -311749,7 +311877,7 @@
     "autofilter_ports": null,
     "autofilter_services": null,
     "targets": null,
-    "mod_time": "2026-10-22 17:09:29 +0000",
+    "mod_time": "2026-12-10 22:15:49 +0000",
     "path": "/modules/payloads/singles/windows/meterpreter_reverse_ipv6_tcp.rb",
     "is_install_path": true,
     "ref_name": "windows/meterpreter_reverse_ipv6_tcp",
@@ -311784,7 +311912,7 @@
     "autofilter_ports": null,
     "autofilter_services": null,
     "targets": null,
-    "mod_time": "2026-10-22 17:09:29 +0000",
+    "mod_time": "2026-12-10 22:15:49 +0000",
     "path": "/modules/payloads/singles/windows/meterpreter_reverse_tcp.rb",
     "is_install_path": true,
     "ref_name": "windows/meterpreter_reverse_tcp",
@@ -317803,7 +317931,7 @@
     "autofilter_ports": null,
     "autofilter_services": null,
     "targets": null,
-    "mod_time": "2026-10-22 17:09:29 +0000",
+    "mod_time": "2026-12-10 22:15:49 +0000",
     "path": "/modules/payloads/singles/windows/x64/meterpreter_bind_named_pipe.rb",
     "is_install_path": true,
     "ref_name": "windows/x64/meterpreter_bind_named_pipe",
@@ -317838,7 +317966,7 @@
     "autofilter_ports": null,
     "autofilter_services": null,
     "targets": null,
-    "mod_time": "2026-10-22 17:09:29 +0000",
+    "mod_time": "2026-12-10 22:15:49 +0000",
     "path": "/modules/payloads/singles/windows/x64/meterpreter_bind_tcp.rb",
     "is_install_path": true,
     "ref_name": "windows/x64/meterpreter_bind_tcp",
@@ -317943,7 +318071,7 @@
     "autofilter_ports": null,
     "autofilter_services": null,
     "targets": null,
-    "mod_time": "2026-10-22 17:09:29 +0000",
+    "mod_time": "2026-12-10 22:15:49 +0000",
     "path": "/modules/payloads/singles/windows/x64/meterpreter_reverse_ipv6_tcp.rb",
     "is_install_path": true,
     "ref_name": "windows/x64/meterpreter_reverse_ipv6_tcp",
@@ -317978,7 +318106,7 @@
     "autofilter_ports": null,
     "autofilter_services": null,
     "targets": null,
-    "mod_time": "2026-10-22 17:09:29 +0000",
+    "mod_time": "2026-12-10 22:15:49 +0000",
     "path": "/modules/payloads/singles/windows/x64/meterpreter_reverse_tcp.rb",
     "is_install_path": true,
     "ref_name": "windows/x64/meterpreter_reverse_tcp",
