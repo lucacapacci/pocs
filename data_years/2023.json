@@ -6805,6 +6805,14 @@
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2023/CVE-2023-2822.yaml"
     }
   ],
+  "CVE-2023-28434": [
+    {
+      "source": "nuclei",
+      "name": "Minio - Broken Access Control",
+      "description": "Minio prior to RELEASE.2023-03-20T20-16-18Z contains a bucket name validation bypass caused by crafted requests in `PostPolicyBucket`, letting attackers with specific credentials put objects into any bucket, exploit requires credentials with `arn:aws:s3:::*` permission and enabled Console API access.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2023/CVE-2023-28434.yaml"
+    }
+  ],
   "CVE-2023-28662": [
     {
       "source": "nuclei",
@@ -6883,6 +6891,14 @@
       "name": "OpenEMR < 7.0.1 - Cross-site Scripting",
       "description": "Cross-site Scripting (XSS) - Reflected in GitHub repository openemr/openemr prior to 7.0.1.\n",
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2023/CVE-2023-2949.yaml"
+    }
+  ],
+  "CVE-2023-29492": [
+    {
+      "source": "nuclei",
+      "name": "Novi Survey - Remote Code Execution (passive)",
+      "description": "Novi Survey before 8.9.43676 contains a remote code execution caused by insufficient input validation in survey processing, letting remote attackers execute arbitrary code on the server, exploit requires network access.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2023/CVE-2023-29492.yaml"
     }
   ],
   "CVE-2023-29506": [
