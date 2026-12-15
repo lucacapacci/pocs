@@ -2693,6 +2693,14 @@
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-102895.yaml"
     }
   ],
+  "CVE-2026-103663": [
+    {
+      "source": "nuclei",
+      "name": "Ollama - Path Traversal & Remote Code Execution",
+      "description": "Ollama < 0.35.0 contains a path traversal caused by insufficient validation of layer digests in /api/pull endpoint, letting unauthenticated remote attackers write malicious files outside the model store, leading to remote code execution as root, exploit requires server process write access to /usr/lib/ollama.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-103663.yaml"
+    }
+  ],
   "CVE-2026-103956": [
     {
       "source": "nuclei",
@@ -2741,6 +2749,14 @@
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-104798.yaml"
     }
   ],
+  "CVE-2026-104927": [
+    {
+      "source": "nuclei",
+      "name": "King Addons for Elementor - Authorization Bypass",
+      "description": "King Addons for Elementor <= 51.1.89 contains an authorization bypass caused by improper user authorization verification in an unauthenticated AJAX endpoint, letting unauthenticated attackers read arbitrary post meta data, exploit requires no authentication.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-104927.yaml"
+    }
+  ],
   "CVE-2026-104935": [
     {
       "source": "nuclei",
@@ -2779,6 +2795,14 @@
       "name": "NEX-Forms Express WP Form Builder < 9.2.3 - Unauthenticated Stored XSS",
       "description": "NEX-Forms Express WP Form Builder plugin for WordPress before 9.2.3 is vulnerable to unauthenticated stored Cross-Site Scripting. The plugin registers a wp_ajax_nopriv_submit_nex_form handler for form submissions. Array-type field values are processed through rest_sanitize_array(), which only reindexes the array and performs no HTML sanitization, so markup is stored verbatim. When an administrator views the submitted entries, the stored payload renders without esc_html() escaping and executes arbitrary JavaScript in the admin's browser. Scalar fields are not affected (they are passed through strip_tags()).\n",
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-10525.yaml"
+    }
+  ],
+  "CVE-2026-105519": [
+    {
+      "source": "nuclei",
+      "name": "Microsoft Internet Information Services - Remote Code Execution",
+      "description": "Microsoft Internet Information Services contains a path traversal caused by improper resolution of path equivalence, letting unauthorized attackers execute code over a network, exploit requires network access.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-105519.yaml"
     }
   ],
   "CVE-2026-105740": [
@@ -2989,6 +3013,14 @@
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-11387.yaml"
     }
   ],
+  "CVE-2026-114434": [
+    {
+      "source": "nuclei",
+      "name": "Zoom WordPress plugin - Authentication Bypass",
+      "description": "Zoom WordPress plugin < 4.7.0 contains an authentication bypass caused by missing authorization checks before issuing Zoom Meeting SDK signatures, letting unauthenticated users obtain valid join credentials for arbitrary meetings, exploit requires no authentication.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-114434.yaml"
+    }
+  ],
   "CVE-2026-114509": [
     {
       "source": "nuclei",
@@ -3147,6 +3179,14 @@
       "name": "Barracuda Email Security Gateway - Authentication Bypass",
       "description": "An authentication bypass in Barracuda Email Security Gateway versions earlier than 9.4.0.030 allows an unauthenticated remote attacker to invoke a configuration-import function and restore a crafted, compatible backup archive, resulting in unauthorized modification of the appliance\u2019s global configuration.\n",
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-116606.yaml"
+    }
+  ],
+  "CVE-2026-116625": [
+    {
+      "source": "nuclei",
+      "name": "WordPress LocateAndFilter - Remote Code Execution",
+      "description": "WordPress LocateAndFilter plugin <= 1.7.1 contains a remote code execution caused by missing authentication and nonce validation on preview partial and nopriv getMarkers AJAX handler, letting unauthenticated attackers execute code via crafted marker input.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-116625.yaml"
     }
   ],
   "CVE-2026-116690": [
@@ -3861,6 +3901,14 @@
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-136113.yaml"
     }
   ],
+  "CVE-2026-136152": [
+    {
+      "source": "nuclei",
+      "name": "Prevent Direct Access < 2.8.9.2 - Information Disclosure",
+      "description": "Prevent Direct Access < 2.8.9.2 contains an information disclosure caused by its robots_txt filter appending a Disallow rule with the attachment page URL and the direct _pda/ file path of every protected file, letting unauthenticated attackers enumerate protected file names and upload paths by requesting robots.txt.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-136152.yaml"
+    }
+  ],
   "CVE-2026-136716": [
     {
       "source": "nuclei",
@@ -3875,6 +3923,14 @@
       "name": "Video Conferencing with Zoom API < 4.6.6 - Unauthenticated SDK Signature Generation",
       "description": "Zoom WordPress plugin < 4.6.6 contains a broken authentication caused by disabled nonce verification in an AJAX handler, letting unauthenticated attackers generate valid Zoom SDK signatures and retrieve the Zoom SDK key.\n",
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-1368.yaml"
+    }
+  ],
+  "CVE-2026-136858": [
+    {
+      "source": "nuclei",
+      "name": "JetBrains TeamCity - Authentication Bypass (passive)",
+      "description": "JetBrains TeamCity < 2026.3, 2026.2.3, 2026.1.7 contains an authentication bypass caused by improper validation during agent registration, letting attackers take over authorized build agents, exploit requires agent registration process.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-136858.yaml"
     }
   ],
   "CVE-2026-13731": [
@@ -3899,6 +3955,14 @@
       "name": "WordPress Slider Future <= 1.0.5 - Unauthenticated Arbitrary File Upload",
       "description": "Slider Future WordPress plugin <= 1.0.5 contains an unrestricted file upload vulnerability caused by missing file type validation in 'slider_future_handle_image_upload', letting unauthenticated attackers upload arbitrary files, exploit requires no authentication.\n",
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-1405.yaml"
+    }
+  ],
+  "CVE-2026-142119": [
+    {
+      "source": "nuclei",
+      "name": "ONLYOFFICE Workspace - Command Injection",
+      "description": "ONLYOFFICE Workspace <= 12.8 on Mono contains a command injection caused by lack of ViewState integrity validation on the authentication page, letting unauthenticated remote attackers execute arbitrary commands with service account privileges.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-142119.yaml"
     }
   ],
   "CVE-2026-142748": [
@@ -3939,6 +4003,14 @@
       "name": "CRMEB 4.4.2-6.0.0 - Customer Service Login Authentication Bypass",
       "description": "CRMEB 4.4.2 through 6.0.0 contains an authentication bypass in the customer service (kefu) login. LoginServices::authLogin() only verifies the password when the submitted value is truthy, so the password string \"0\" skips password_verify() entirely. Because the web installer always keeps the bundled demo data, the default customer service account 13000000000 is present on standard installations, allowing an unauthenticated attacker to obtain a valid kefu token.\n",
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-146603.yaml"
+    }
+  ],
+  "CVE-2026-146604": [
+    {
+      "source": "nuclei",
+      "name": "CRMEB 4.4.2-6.0.0 - Unauthenticated SQL Injection",
+      "description": "CRMEB 4.4.2 through 6.0.0 contains an unauthenticated SQL injection vulnerability in the GET /api/store_list endpoint. The latitude parameter is interpolated without escaping into the distance expression built by SystemStoreDao::distance(). The global request filter in app/Request.php is skipped for the first positional parameter because, under PHP 7.x loose comparison, its integer key 0 matches the first entry of the filter exclusion list, so latitude reaches the query unfiltered.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-146604.yaml"
     }
   ],
   "CVE-2026-14870": [
@@ -7691,6 +7763,14 @@
       "name": "The Events Calendar \u2264 6.17.4 - PHP Object Injection to RCE",
       "description": "The Events Calendar WordPress plugin \u2264 6.17.4 contains an unauthenticated PHP Object Injection vulnerability exploitable via WordPress event comments when comments are enabled.\n",
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-78006.yaml"
+    }
+  ],
+  "CVE-2026-78152": [
+    {
+      "source": "nuclei",
+      "name": "SureRank SEO WordPress Plugin - Information Disclosure",
+      "description": "SureRank SEO WordPress plugin < 1.10.1 contains an information disclosure vulnerability caused by not excluding registered users' email addresses from structured data on public pages, letting unauthenticated visitors obtain user emails, exploit requires no authentication.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-78152.yaml"
     }
   ],
   "CVE-2026-80099": [

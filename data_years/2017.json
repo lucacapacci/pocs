@@ -3059,20 +3059,6 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/android/dos/44327.py"
     }
   ],
-  "CVE-2017-13261": [
-    {
-      "source": "exploitdb",
-      "name": "Google Android Bluetooth - BNEP 'bnep_data_ind()' Remote Heap Disclosure",
-      "description": "Google Android Bluetooth - BNEP 'bnep_data_ind()' Remote Heap Disclosure",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/android/dos/44326.py"
-    },
-    {
-      "source": "exploitdb",
-      "name": "Google Android Bluetooth - BNEP BNEP_SETUP_CONNECTION_REQUEST_MSG Out-of-Bounds Read Crash (PoC)",
-      "description": "Google Android Bluetooth - BNEP BNEP_SETUP_CONNECTION_REQUEST_MSG Out-of-Bounds Read Crash (PoC)",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/android/dos/44327.py"
-    }
-  ],
   "CVE-2017-13260": [
     {
       "source": "exploitdb",
@@ -3093,7 +3079,9 @@
       "name": "Google Android Bluetooth - BNEP 'bnep_data_ind()' Remote Heap Disclosure",
       "description": "Google Android Bluetooth - BNEP 'bnep_data_ind()' Remote Heap Disclosure",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/android/dos/44326.py"
-    },
+    }
+  ],
+  "CVE-2017-13261": [
     {
       "source": "exploitdb",
       "name": "Google Android Bluetooth - BNEP BNEP_SETUP_CONNECTION_REQUEST_MSG Out-of-Bounds Read Crash (PoC)",
@@ -3426,46 +3414,6 @@
     }
   ],
   "CVE-2017-8838": [
-    {
-      "source": "exploitdb",
-      "name": "Peplink Balance Routers 7.0.0-build1904 - Multiple Vulnerabilities",
-      "description": "Peplink Balance Routers 7.0.0-build1904 - Multiple Vulnerabilities",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/cgi/webapps/42130.txt"
-    },
-    {
-      "source": "exploitdb",
-      "name": "Peplink Balance Routers 7.0.0-build1904 - Multiple Vulnerabilities",
-      "description": "Peplink Balance Routers 7.0.0-build1904 - Multiple Vulnerabilities",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/cgi/webapps/42130.txt"
-    },
-    {
-      "source": "exploitdb",
-      "name": "Peplink Balance Routers 7.0.0-build1904 - Multiple Vulnerabilities",
-      "description": "Peplink Balance Routers 7.0.0-build1904 - Multiple Vulnerabilities",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/cgi/webapps/42130.txt"
-    }
-  ],
-  "CVE-2017-8837": [
-    {
-      "source": "exploitdb",
-      "name": "Peplink Balance Routers 7.0.0-build1904 - Multiple Vulnerabilities",
-      "description": "Peplink Balance Routers 7.0.0-build1904 - Multiple Vulnerabilities",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/cgi/webapps/42130.txt"
-    },
-    {
-      "source": "exploitdb",
-      "name": "Peplink Balance Routers 7.0.0-build1904 - Multiple Vulnerabilities",
-      "description": "Peplink Balance Routers 7.0.0-build1904 - Multiple Vulnerabilities",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/cgi/webapps/42130.txt"
-    },
-    {
-      "source": "exploitdb",
-      "name": "Peplink Balance Routers 7.0.0-build1904 - Multiple Vulnerabilities",
-      "description": "Peplink Balance Routers 7.0.0-build1904 - Multiple Vulnerabilities",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/cgi/webapps/42130.txt"
-    }
-  ],
-  "CVE-2017-8836": [
     {
       "source": "exploitdb",
       "name": "Peplink Balance Routers 7.0.0-build1904 - Multiple Vulnerabilities",
@@ -12780,8 +12728,8 @@
     },
     {
       "source": "nuclei",
-      "name": "Apache Tomcat Servers - Remote Code Execution",
-      "description": "Apache Tomcat servers 7.0.{0 to 79} are susceptible to remote code execution. By design, you are not allowed to upload JSP files via the PUT method. This is likely a security measure to prevent an attacker from uploading a JSP shell and gaining remote code execution on the server. However, due to the insufficient checks, an attacker could gain remote code execution on Apache Tomcat servers that have enabled PUT method by using a specially crafted HTTP request.\n",
+      "name": "Apache Tomcat on Windows - JSP Upload via HTTP PUT",
+      "description": "Apache Tomcat 7.0.0 to 7.0.79 running on Windows with HTTP PUT enabled (the readonly initialisation parameter of the Default servlet set to false) allows a JSP file to be uploaded with a specially crafted request, such as an NTFS alternate data stream suffix (/file.jsp::$DATA). Windows strips the suffix when the file is written, so the uploaded file can then be requested as a JSP and any code it contains is executed by the server. The trailing-slash variant (/file.jsp/), which affects all platforms up to 7.0.81, is tracked separately as CVE-2017-12617.\n",
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2017/CVE-2017-12615.yaml"
     }
   ],

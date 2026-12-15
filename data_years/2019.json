@@ -7237,6 +7237,12 @@
       "name": "CMS Made Simple < 2.2.10 - Unauthenticated SQL Injection (SQLi)",
       "description": "CMS Made Simple < 2.2.10 - Unauthenticated SQL Injection (SQLi)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/46635.py"
+    },
+    {
+      "source": "nuclei",
+      "name": "CMS Made Simple < 2.2.10 - Unauthenticated Time-Based SQL Injection",
+      "description": "CMS Made Simple before 2.2.10 contains an unauthenticated SQL injection vulnerability in the News module. The m1_idlist parameter of moduleinterface.php is concatenated into a SQL query without sanitization, allowing a remote attacker to run time-based blind SQL queries and extract data such as administrator password hashes and salts.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2019/CVE-2019-9053.yaml"
     }
   ],
   "CVE-2019-19208": [
