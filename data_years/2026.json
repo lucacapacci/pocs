@@ -103,6 +103,12 @@
       "name": "Langflow AI Authentication Bypass",
       "description": "Langflow versions 1.5.0 through 1.11.4 allow unauthenticated\n          connections to the MCP SSE endpoint, allowing attackers to initialize\n          MCP sessions and retrieve privileged MCP-related information.\n\n          The MCP information collected from this module is stored in Metasploit\n          loot as a JSON document.",
       "file": "https://raw.githubusercontent.com/rapid7/metasploit-framework/refs/heads/master/modules/auxiliary/gather/langflow_auth_bypass_cve_2026_93680.rb"
+    },
+    {
+      "source": "nuclei",
+      "name": "Langflow OSS - Unauthenticated MCP SSE Endpoint",
+      "description": "IBM Langflow OSS 1.0.0 through 1.12.8 contains a broken authentication caused by improper authentication, letting remote attackers bypass security restrictions, exploit requires no special conditions.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-93680.yaml"
     }
   ],
   "CVE-2026-22200": [
@@ -2645,6 +2651,14 @@
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-100397.yaml"
     }
   ],
+  "CVE-2026-100418": [
+    {
+      "source": "nuclei",
+      "name": "Flame through - Information Disclosure",
+      "description": "Flame through 2.4.0 contains an information disclosure caused by unauthenticated access to the /api/config endpoint returning full configuration without redaction, letting attackers retrieve sensitive data including API keys, exploit requires no authentication.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-100418.yaml"
+    }
+  ],
   "CVE-2026-100519": [
     {
       "source": "nuclei",
@@ -2835,6 +2849,14 @@
       "name": "WPGuppy One to one user Chat - SQL Injection",
       "description": "WPGuppy One to one user Chat plugin for WordPress <= 1.1.6 contains a SQL injection caused by insufficient escaping of the 'userId' parameter and flawed JWT validation, letting unauthenticated attackers extract sensitive database information, exploit requires attacker to supply crafted JWT and cookie.\n",
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-107654.yaml"
+    }
+  ],
+  "CVE-2026-107659": [
+    {
+      "source": "nuclei",
+      "name": "Modula Image Gallery \u2013 Photo Grid & Video Gallery - Sensitive Information Exposure",
+      "description": "Modula Image Gallery \u2013 Photo Grid & Video Gallery WordPress plugin <= 3.0.11 contains a sensitive information exposure caused by lack of password redaction in /wp-json/wp/v2/modula-gallery/{id} REST endpoint, letting unauthenticated attackers extract plaintext passwords and usernames from modulaSettings, exploit requires unauthenticated access to REST API.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-107659.yaml"
     }
   ],
   "CVE-2026-10768": [
@@ -3261,6 +3283,14 @@
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-118168.yaml"
     }
   ],
+  "CVE-2026-118203": [
+    {
+      "source": "nuclei",
+      "name": "Events Manager <= 7.4.10 - Sensitive Information Exposure",
+      "description": "Events Manager <= 7.4.10 contains a sensitive information exposure caused by the AJAX calendar accepting a request-supplied 'format' parameter whose placeholders, including #_CONTACTMETA{key}, are expanded server-side for every listed event, letting unauthenticated attackers read the event owner's name, username, email address, phone number and arbitrary user meta values.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-118203.yaml"
+    }
+  ],
   "CVE-2026-118267": [
     {
       "source": "nuclei",
@@ -3595,6 +3625,14 @@
       "name": "King Addons for Elementor <= 51.1.87 - Unauthenticated Arbitrary Widget Rendering via Faceted Filters AJAX",
       "description": "King Addons for Elementor through 51.1.87 registers the Faceted Filters AJAX handler for unauthenticated callers and checks only a public nonce. The handler accepts a caller-selected Elementor document and widget without checking publication status or permissions, allowing rendered widgets from unpublished or private documents to be returned.\n",
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-125444.yaml"
+    }
+  ],
+  "CVE-2026-125615": [
+    {
+      "source": "nuclei",
+      "name": "Movable Type - Command Injection",
+      "description": "Movable Type contains a command injection caused by sending a specially crafted request to mt-wizard.cgi, letting attackers execute arbitrary OS commands remotely, exploit requires no special privileges.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-125615.yaml"
     }
   ],
   "CVE-2026-125799": [
@@ -3941,6 +3979,22 @@
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-13731.yaml"
     }
   ],
+  "CVE-2026-140097": [
+    {
+      "source": "nuclei",
+      "name": "Vite Dev Server - Virtual Module Injection",
+      "description": "Network-exposed Vite development servers in versions 4.0.0-6.4.5, 7.0.0-7.3.7, 8.0.0-8.1.6, 8.2.0-8.2.4, and 8.3.0-8.3.6, and vite-plus before 1.5.1, embed request-derived virtual-module identifiers into generated JavaScript without proper escaping, allowing an unauthenticated attacker to bypass server.fs restrictions and potentially execute code in the development server process.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-140097.yaml"
+    }
+  ],
+  "CVE-2026-140098": [
+    {
+      "source": "nuclei",
+      "name": "Vite 8.4.0 Beta - File Serving Allow List Bypass",
+      "description": "Vite 8.4.0-beta.1 adds a request-chosen worker file to the development server's safe module paths before checking server.fs.allow, allowing a second unauthenticated request to read that file outside the project.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-140098.yaml"
+    }
+  ],
   "CVE-2026-140348": [
     {
       "source": "nuclei",
@@ -3963,6 +4017,14 @@
       "name": "ONLYOFFICE Workspace - Command Injection",
       "description": "ONLYOFFICE Workspace <= 12.8 on Mono contains a command injection caused by lack of ViewState integrity validation on the authentication page, letting unauthenticated remote attackers execute arbitrary commands with service account privileges.\n",
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-142119.yaml"
+    }
+  ],
+  "CVE-2026-142640": [
+    {
+      "source": "nuclei",
+      "name": "FireBox WordPress Plugin <= 3.1.17 - Unauthenticated Privilege Escalation",
+      "description": "The FireBox \u2013 WooCommerce Popup Builder, Exit Intent Popup, Email Optin & Cart Abandonment plugin for WordPress is vulnerable to Privilege Escalation via Administrator Account Takeover in all versions up to, and including, 3.1.17 This is due to the `[fboxNavigationMenu]` and `[firebox.navigationMenu]` shortcode handler, `Shortcodes::NavigationMenu()`, applying only `sanitize_text_field()` to the attacker-supplied `fallback_cb` attribute \u2014 which strips HTML tags but preserves bare WordPress function names \u2014 before passing the value directly to `wp_nav_menu()`, which invokes it via `call_user_func()` when no matching menu is found, with no capability check, allowlist, or callable validation applied at any point in the execution path. This makes it possible for unauthenticated attackers to gain control of an Administrator-level account by supplying arbitrary WordPress function names such as `wp_maybe_auto_update` or `edit_user` as the `fallback_cb` attribute value and chaining multiple shortcode invocations to load privileged administrative functions and modify account credentials. Exploitation requires `do_shortcode()` to process attacker-supplied text, which WordPress core does wherever it renders the core Search block: the search term is written into the block's markup before shortcodes in that markup are processed. Successful exploitation gives the attacker control of a distinct, already-privileged Administrator account; it does not promote the attacker's original account. Exploitation by unauthenticated attackers requires that the core Search block is displayed in a widget area (one of the default widgets on classic themes) or in post or page content. Where no such Search block is displayed, the vulnerability requires attackers with contributor-level access and above, who can place the shortcode in a post.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-142640.yaml"
     }
   ],
   "CVE-2026-142748": [
@@ -4011,6 +4073,22 @@
       "name": "CRMEB 4.4.2-6.0.0 - Unauthenticated SQL Injection",
       "description": "CRMEB 4.4.2 through 6.0.0 contains an unauthenticated SQL injection vulnerability in the GET /api/store_list endpoint. The latitude parameter is interpolated without escaping into the distance expression built by SystemStoreDao::distance(). The global request filter in app/Request.php is skipped for the first positional parameter because, under PHP 7.x loose comparison, its integer key 0 matches the first entry of the filter exclusion list, so latitude reaches the query unfiltered.\n",
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-146604.yaml"
+    }
+  ],
+  "CVE-2026-147683": [
+    {
+      "source": "nuclei",
+      "name": "LiteLLM Proxy - Unauthenticated MCP Server Disclosure",
+      "description": "LiteLLM Proxy from 1.81.9 before 1.89.0 lists configured MCP servers on the unauthenticated public MCP hub when they are available on the public internet, exposing server names, IDs, transports, authentication types, and internal target URLs.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-147683.yaml"
+    }
+  ],
+  "CVE-2026-147791": [
+    {
+      "source": "nuclei",
+      "name": "OpenL Studio < 7.0.0 - Unauthenticated Remote Code Execution via EL Injection",
+      "description": "OpenL Studio 5.25.0 before 7.0.0 contains an expression language injection vulnerability in TableEditorDispatcher. Request paths under the unauthenticated /faces/pages/public/ prefix that contain /tableEditor/ajax/ are evaluated as Jakarta EL method expressions, allowing unauthenticated remote attackers to invoke arbitrary Java methods and execute operating system commands.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-147791.yaml"
     }
   ],
   "CVE-2026-14870": [
@@ -4773,6 +4851,14 @@
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-25703.yaml"
     }
   ],
+  "CVE-2026-25887": [
+    {
+      "source": "nuclei",
+      "name": "Chartbrew - Remote Code Execution",
+      "description": "Chartbrew < 4.8.1 contains a remote code execution caused by unsafe handling of MongoDB dataset Query, letting remote attackers execute arbitrary code, exploit requires crafted query input.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-25887.yaml"
+    }
+  ],
   "CVE-2026-25892": [
     {
       "source": "nuclei",
@@ -5525,6 +5611,14 @@
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-34400.yaml"
     }
   ],
+  "CVE-2026-34411": [
+    {
+      "source": "nuclei",
+      "name": "Appsmith - Information Disclosure",
+      "description": "Appsmith < 1.98 contains an information disclosure caused by unauthenticated access to instance management API endpoints, letting unauthenticated attackers retrieve sensitive configuration and license data, exploit requires no authentication.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-34411.yaml"
+    }
+  ],
   "CVE-2026-34453": [
     {
       "source": "nuclei",
@@ -5699,6 +5793,14 @@
       "name": "Breeze <= 2.4.4 - Arbitrary File Upload",
       "description": "Breeze Cache WordPress plugin <= 2.4.4 contains an unrestricted file upload vulnerability caused by missing file type validation in 'fetch_gravatar_from_remote' function, letting unauthenticated attackers upload arbitrary files, exploit requires 'Host Files Locally - Gravatars' enabled.\n",
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-3844.yaml"
+    }
+  ],
+  "CVE-2026-3872": [
+    {
+      "source": "nuclei",
+      "name": "Keycloak - Open Redirect",
+      "description": "Keycloak contains an open redirect caused by improper validation of redirect URIs with wildcards, letting attackers controlling another path on the same server steal access tokens, exploit requires attacker control of another path.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-3872.yaml"
     }
   ],
   "CVE-2026-39339": [
@@ -6003,6 +6105,14 @@
       "name": "Admidio <= 5.0.8 - Cross-Site Scripting",
       "description": "Admidio < 5.0.9 contains a reflected XSS caused by improper encoding of square brackets in system/msg_window.php, letting unauthenticated attackers execute arbitrary JavaScript in users' browsers, exploit requires crafted input.\n",
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-41661.yaml"
+    }
+  ],
+  "CVE-2026-41901": [
+    {
+      "source": "nuclei",
+      "name": "Apereo CAS 7.3.x < 7.3.8.3 - Thymeleaf SpEL Injection (Passive)",
+      "description": "Apereo CAS 7.3.x before 7.3.8.3 bundles Thymeleaf earlier than 3.1.5, which is affected by CVE-2026-41901, a restricted-mode expression evaluation bypass. On CAS this is reachable unauthenticated through a crafted \"theme\" request header to the public /cas/login endpoint, leading to Spring EL evaluation and remote code execution as the CAS service account. This template passively reads the version string displayed on the login page (shown by default via cas.footer.show-version) and only reports a host when a version in the affected range is visible. Deployments that hide the footer version are intentionally not reported, because a hidden version cannot be distinguished from a patched or non-7.3.x build; privately patched builds can also retain the same version string.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-41901.yaml"
     }
   ],
   "CVE-2026-41948": [
@@ -8259,6 +8369,14 @@
       "name": "LiteSpeed Cache <= 7.9.1 - WooCommerce Store API Cart Cache Exposure",
       "description": "LiteSpeed Cache through 7.9.1 can publicly cache WooCommerce Store API cart and checkout responses without varying on the Cart-Token or WooCommerce session, allowing a different client to receive a shopper's cart data and live Cart-Token.\n",
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-93389.yaml"
+    }
+  ],
+  "CVE-2026-93399": [
+    {
+      "source": "nuclei",
+      "name": "Bookly WordPress Plugin - Broken Access Control",
+      "description": "Bookly WordPress plugin <= 28.2 contains an insecure direct object reference caused by improper session validation in AJAX handlers, letting unauthenticated attackers disclose order tokens, retrieve calendar data, and delete bookings.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-93399.yaml"
     }
   ],
   "CVE-2026-93485": [

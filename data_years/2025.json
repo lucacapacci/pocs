@@ -529,6 +529,20 @@
       "file": "https://raw.githubusercontent.com/rapid7/metasploit-framework/refs/heads/master/modules/exploits/linux/http/control_web_panel_api_cmd_exec.rb"
     }
   ],
+  "CVE-2025-48703": [
+    {
+      "source": "metasploit",
+      "name": "Control Web Panel fileManager2 changePerm Unauthenticated Command Injection",
+      "description": "According to NVD, Control Web Panel (CWP) before 0.9.8.1205 is vulnerable to unauthenticated\n          OS command injection in the user-panel file manager. Shell metacharacters\n          supplied in the t_total parameter are evaluated before the request is\n          redirected to the login page.\n\n          A supported, non-root CWP username must be known. Commands are expected to\n          execute with that user's privileges, and command output is not returned in\n          the HTTP response.",
+      "file": "https://raw.githubusercontent.com/rapid7/metasploit-framework/refs/heads/master/modules/exploits/linux/http/control_web_panel_filemanager2_cmd_exec.rb"
+    },
+    {
+      "source": "nuclei",
+      "name": "CWP (Control Web Panel) < 0.9.8.1205 - Remote Code Execution",
+      "description": "CWP (Control Web Panel) < 0.9.8.1205 contains a remote code execution caused by shell metacharacters in the t_total parameter in filemanager changePerm request, letting unauthenticated attackers execute code remotely, exploit requires knowledge of a valid non-root username.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2025/CVE-2025-48703.yaml"
+    }
+  ],
   "CVE-2025-32432": [
     {
       "source": "metasploit",
@@ -5015,6 +5029,14 @@
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2025/CVE-2025-30567.yaml"
     }
   ],
+  "CVE-2025-30876": [
+    {
+      "source": "nuclei",
+      "name": "Ads by WPQuads <= 2.0.87.1 - Unauthenticated SQL Injection",
+      "description": "Ads by WPQuads 2.0.87.1 and earlier interpolates an unauthenticated refId parameter into a database query in its payment success handler without preparing it, allowing blind SQL injection when the ad purchase table contains a row.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2025/CVE-2025-30876.yaml"
+    }
+  ],
   "CVE-2025-31125": [
     {
       "source": "nuclei",
@@ -5589,14 +5611,6 @@
       "name": "MyStyle Custom Product Designer <= 3.21.1 - SQL Injection",
       "description": "The MyStyle Custom Product Designer plugin for WordPress is vulnerable to SQL Injection in versions up to, and including, 3.21.1 due to insufficient escaping on the user supplied parameter and lack of sufficient preparation on the existing SQL query. This makes it possible for unauthenticated attackers to append additional SQL queries into already existing queries that can be used to extract sensitive information from the database.\n",
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2025/CVE-2025-48281.yaml"
-    }
-  ],
-  "CVE-2025-48703": [
-    {
-      "source": "nuclei",
-      "name": "CWP (Control Web Panel) < 0.9.8.1205 - Remote Code Execution",
-      "description": "CWP (Control Web Panel) < 0.9.8.1205 contains a remote code execution caused by shell metacharacters in the t_total parameter in filemanager changePerm request, letting unauthenticated attackers execute code remotely, exploit requires knowledge of a valid non-root username.\n",
-      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2025/CVE-2025-48703.yaml"
     }
   ],
   "CVE-2025-48927": [
@@ -6517,6 +6531,14 @@
       "name": "ComfyUI-Manager < 3.38 - Configuration Overwrite",
       "description": "ComfyUI-Manager < 3.38 contains an insecure file storage vulnerability caused by storing files in an insufficiently protected location accessible via the web interface, letting remote attackers manipulate configuration and critical data, exploit requires web access.\n",
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2025/CVE-2025-67303.yaml"
+    }
+  ],
+  "CVE-2025-67494": [
+    {
+      "source": "nuclei",
+      "name": "ZITADEL - Server Side Request Forgery",
+      "description": "ZITADEL <= 4.7.0 contains a server-side request forgery caused by trusting the x-zitadel-forward-host header in the Login UI (V2), letting unauthenticated attackers read arbitrary internal HTTP responses, exploit requires no authentication.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2025/CVE-2025-67494.yaml"
     }
   ],
   "CVE-2025-68043": [

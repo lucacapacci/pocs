@@ -16658,7 +16658,7 @@
     "autofilter_ports": [],
     "autofilter_services": [],
     "targets": null,
-    "mod_time": "2025-05-15 08:43:24 +0000",
+    "mod_time": "2026-12-05 14:48:23 +0000",
     "path": "/modules/auxiliary/dos/misc/ibm_sametime_webplayer_dos.rb",
     "is_install_path": true,
     "ref_name": "dos/misc/ibm_sametime_webplayer_dos",
@@ -32892,6 +32892,169 @@
     "post_auth": false,
     "default_credential": false,
     "notes": {},
+    "session_types": false,
+    "needs_cleanup": false,
+    "actions": []
+  },
+  "auxiliary_scanner/garak/garak_langflow": {
+    "name": "Garak Langflow Target Discovery",
+    "fullname": "auxiliary/scanner/garak/garak_langflow",
+    "aliases": [],
+    "rank": 300,
+    "disclosure_date": null,
+    "type": "auxiliary",
+    "author": [
+      "bwatters-r7"
+    ],
+    "description": "Identifies Langflow and reads saved flow graphs to discover text input\n          and output components. Reports flow IDs, run endpoints and component\n          types, and saves credential-free garak REST generator configurations\n          for flows with an unambiguous text input and output. This scanner does\n          not build or run flows, inspect component secrets, or verify generation\n          behavior or vulnerabilities. Garak subsequently executes the selected\n          flow and requires a Langflow API key. Lists available probes from the\n          local garak installation; set SUGGEST_PROBES false to discover flows\n          without a local garak runtime.",
+    "references": [
+      "URL-https://docs.langflow.org/api-flows",
+      "URL-https://docs.langflow.org/api-flows-run",
+      "URL-https://github.com/NVIDIA/garak/blob/main/garak/generators/rest.py"
+    ],
+    "platform": "",
+    "arch": "",
+    "rport": 7860,
+    "autofilter_ports": [
+      80,
+      8080,
+      443,
+      8000,
+      8888,
+      8880,
+      8008,
+      3000,
+      8443
+    ],
+    "autofilter_services": [
+      "http",
+      "https"
+    ],
+    "targets": null,
+    "mod_time": "2026-12-15 13:19:55 +0000",
+    "path": "/modules/auxiliary/scanner/garak/garak_langflow.rb",
+    "is_install_path": true,
+    "ref_name": "scanner/garak/garak_langflow",
+    "check": false,
+    "post_auth": false,
+    "default_credential": false,
+    "notes": {
+      "Stability": [
+        "crash-safe"
+      ],
+      "SideEffects": [
+        "ioc-in-logs"
+      ],
+      "Reliability": []
+    },
+    "session_types": false,
+    "needs_cleanup": false,
+    "actions": []
+  },
+  "auxiliary_scanner/garak/garak_llama": {
+    "name": "Garak llama.cpp Target Discovery",
+    "fullname": "auxiliary/scanner/garak/garak_llama",
+    "aliases": [],
+    "rank": 300,
+    "disclosure_date": null,
+    "type": "auxiliary",
+    "author": [
+      "bwatters-r7"
+    ],
+    "description": "Queries llama.cpp model metadata to report candidate garak TARGET_TYPE\n          and TARGET_NAME values. Compares model capabilities with local garak\n          probe and generator metadata to suggest compatible inputs. No prompts\n          are submitted, and generation support is not verified. Missing capability\n          information remains unknown. Disable SUGGEST_PROBES to discover model\n          names without a local garak installation.",
+    "references": [
+      "URL-https://github.com/ggml-org/llama.cpp/tree/master/tools/server",
+      "URL-https://github.com/NVIDIA/garak/blob/main/garak/generators/openai.py"
+    ],
+    "platform": "",
+    "arch": "",
+    "rport": 8080,
+    "autofilter_ports": [
+      80,
+      8080,
+      443,
+      8000,
+      8888,
+      8880,
+      8008,
+      3000,
+      8443
+    ],
+    "autofilter_services": [
+      "http",
+      "https"
+    ],
+    "targets": null,
+    "mod_time": "2026-12-15 13:19:55 +0000",
+    "path": "/modules/auxiliary/scanner/garak/garak_llama.rb",
+    "is_install_path": true,
+    "ref_name": "scanner/garak/garak_llama",
+    "check": false,
+    "post_auth": false,
+    "default_credential": false,
+    "notes": {
+      "Stability": [
+        "crash-safe"
+      ],
+      "SideEffects": [
+        "ioc-in-logs"
+      ],
+      "Reliability": []
+    },
+    "session_types": false,
+    "needs_cleanup": false,
+    "actions": []
+  },
+  "auxiliary_scanner/garak/garak_ollama": {
+    "name": "Garak Ollama Target Discovery",
+    "fullname": "auxiliary/scanner/garak/garak_ollama",
+    "aliases": [],
+    "rank": 300,
+    "disclosure_date": null,
+    "type": "auxiliary",
+    "author": [
+      "bwatters-r7"
+    ],
+    "description": "Identifies Ollama using its service banner and lists installed models\n          through its API. Reports candidate garak TARGET_TYPE adapters and full\n          TARGET_NAME values for use with the garak integration module. This\n          scanner queries model capabilities and compares them with local garak\n          probe and adapter metadata to suggest compatible input types. These\n          suggestions do not verify generation behavior. Set SUGGEST_PROBES false\n          to discover targets without a local garak installation.",
+    "references": [
+      "URL-https://docs.ollama.com/api/tags",
+      "URL-https://github.com/NVIDIA/garak/blob/main/garak/generators/ollama.py"
+    ],
+    "platform": "",
+    "arch": "",
+    "rport": 11434,
+    "autofilter_ports": [
+      80,
+      8080,
+      443,
+      8000,
+      8888,
+      8880,
+      8008,
+      3000,
+      8443
+    ],
+    "autofilter_services": [
+      "http",
+      "https"
+    ],
+    "targets": null,
+    "mod_time": "2026-12-15 13:19:55 +0000",
+    "path": "/modules/auxiliary/scanner/garak/garak_ollama.rb",
+    "is_install_path": true,
+    "ref_name": "scanner/garak/garak_ollama",
+    "check": false,
+    "post_auth": false,
+    "default_credential": false,
+    "notes": {
+      "Stability": [
+        "crash-safe"
+      ],
+      "SideEffects": [
+        "ioc-in-logs"
+      ],
+      "Reliability": []
+    },
     "session_types": false,
     "needs_cleanup": false,
     "actions": []
@@ -53843,7 +54006,7 @@
     "autofilter_ports": [],
     "autofilter_services": [],
     "targets": null,
-    "mod_time": "2025-06-23 12:43:46 +0000",
+    "mod_time": "2026-12-10 20:40:21 +0000",
     "path": "/modules/auxiliary/scanner/nntp/nntp_login.rb",
     "is_install_path": true,
     "ref_name": "scanner/nntp/nntp_login",
@@ -54961,7 +55124,7 @@
     "autofilter_ports": [],
     "autofilter_services": [],
     "targets": null,
-    "mod_time": "2025-06-20 13:20:44 +0000",
+    "mod_time": "2026-12-11 14:33:35 +0000",
     "path": "/modules/auxiliary/scanner/pop3/pop3_version.rb",
     "is_install_path": true,
     "ref_name": "scanner/pop3/pop3_version",
@@ -76150,6 +76313,65 @@
     "session_types": false,
     "needs_cleanup": null
   },
+  "exploit_linux/http/control_web_panel_filemanager2_cmd_exec": {
+    "name": "Control Web Panel fileManager2 changePerm Unauthenticated Command Injection",
+    "fullname": "exploit/linux/http/control_web_panel_filemanager2_cmd_exec",
+    "aliases": [],
+    "rank": 300,
+    "disclosure_date": "2025-06-23",
+    "type": "exploit",
+    "author": [
+      "Jatin Mannepalli",
+      "Maxime Rinaudo"
+    ],
+    "description": "According to NVD, Control Web Panel (CWP) before 0.9.8.1205 is vulnerable to unauthenticated\n          OS command injection in the user-panel file manager. Shell metacharacters\n          supplied in the t_total parameter are evaluated before the request is\n          redirected to the login page.\n\n          A supported, non-root CWP username must be known. Commands are expected to\n          execute with that user's privileges, and command output is not returned in\n          the HTTP response.",
+    "references": [
+      "CVE-2025-48703",
+      "URL-https://fenrisk.com/research/rce-centos-web-panel/",
+      "URL-https://github.com/rapid7/metasploit-framework/issues/20344"
+    ],
+    "platform": "Unix",
+    "arch": "cmd",
+    "rport": 2083,
+    "autofilter_ports": [
+      80,
+      8080,
+      443,
+      8000,
+      8888,
+      8880,
+      8008,
+      3000,
+      8443
+    ],
+    "autofilter_services": [
+      "http",
+      "https"
+    ],
+    "targets": [
+      "Unix Command"
+    ],
+    "mod_time": "2026-12-04 23:44:41 +0000",
+    "path": "/modules/exploits/linux/http/control_web_panel_filemanager2_cmd_exec.rb",
+    "is_install_path": true,
+    "ref_name": "linux/http/control_web_panel_filemanager2_cmd_exec",
+    "check": true,
+    "post_auth": true,
+    "default_credential": false,
+    "notes": {
+      "Stability": [
+        "crash-safe"
+      ],
+      "Reliability": [
+        "unreliable-session"
+      ],
+      "SideEffects": [
+        "ioc-in-logs"
+      ]
+    },
+    "session_types": false,
+    "needs_cleanup": null
+  },
   "exploit_linux/http/control_web_panel_login_cmd_exec": {
     "name": "CWP login.php Unauthenticated RCE",
     "fullname": "exploit/linux/http/control_web_panel_login_cmd_exec",
@@ -78685,7 +78907,7 @@
       "Linux (x64)",
       "Linux (cmd)"
     ],
-    "mod_time": "2025-06-20 13:20:44 +0000",
+    "mod_time": "2026-12-05 14:47:35 +0000",
     "path": "/modules/exploits/linux/http/eyesofnetwork_autodiscovery_rce.rb",
     "is_install_path": true,
     "ref_name": "linux/http/eyesofnetwork_autodiscovery_rce",
