@@ -487,6 +487,12 @@
       "name": "LibSSH 0.7.6 / 0.8.4 - Unauthorized Access",
       "description": "LibSSH 0.7.6 / 0.8.4 - Unauthorized Access",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/linux/remote/46307.py"
+    },
+    {
+      "source": "nuclei",
+      "name": "libssh 0.6.0-0.7.5 / 0.8.0-0.8.3 - Authentication Bypass",
+      "description": "libssh server versions 0.6.0 through 0.7.5 and 0.8.0 through 0.8.3 fail to properly validate unsolicited SSH_MSG_USERAUTH_SUCCESS messages during authentication, allowing remote attackers to bypass authentication without credentials. A full bypass requires completing key exchange and sending the spoofed message under session encryption; this template detects affected builds from the SSH version banner (aligned with Rapid7 Metasploit module auxiliary/scanner/ssh/libssh_auth_bypass banner fallback).\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/network/cves/2018/CVE-2018-10933.yaml"
     }
   ],
   "CVE-2018-15473": [
