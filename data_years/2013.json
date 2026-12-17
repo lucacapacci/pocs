@@ -656,12 +656,6 @@
     },
     {
       "source": "metasploit",
-      "name": "NTP Clock Variables Disclosure",
-      "description": "This module reads the system internal NTP variables. These variables contain\n          potentially sensitive information, such as the NTP software version, operating\n          system version, peers, and more.",
-      "file": "https://raw.githubusercontent.com/rapid7/metasploit-framework/refs/heads/master/modules/auxiliary/scanner/ntp/ntp_readvar.rb"
-    },
-    {
-      "source": "metasploit",
       "name": "NTP Mode 6 REQ_NONCE DRDoS Scanner",
       "description": "This module identifies NTP servers which permit mode 6 REQ_NONCE requests that\n        can be used to conduct DRDoS attacks. In some configurations, NTP servers will\n        respond to REQ_NONCE requests with a response larger than the request,\n        allowing remote attackers to cause a distributed, reflected\n        denial of service (aka, \"DRDoS\" or traffic amplification) via spoofed\n        requests.",
       "file": "https://raw.githubusercontent.com/rapid7/metasploit-framework/refs/heads/master/modules/auxiliary/scanner/ntp/ntp_req_nonce_dos.rb"
@@ -677,12 +671,6 @@
       "name": "NTP Mode 6 UNSETTRAP DRDoS Scanner",
       "description": "This module identifies NTP servers which permit mode 6 UNSETTRAP requests that\n        can be used to conduct DRDoS attacks.  In some configurations, NTP servers will\n        respond to UNSETTRAP requests with multiple packets, allowing remote attackers\n        to cause a distributed, reflected denial of service (aka, \"DRDoS\" or traffic\n        amplification) via spoofed requests.",
       "file": "https://raw.githubusercontent.com/rapid7/metasploit-framework/refs/heads/master/modules/auxiliary/scanner/ntp/ntp_unsettrap_dos.rb"
-    },
-    {
-      "source": "metasploit",
-      "name": "Portmapper Amplification Scanner",
-      "description": "This module can be used to discover Portmapper services which can be used in an\n        amplification DDoS attack against a third party.",
-      "file": "https://raw.githubusercontent.com/rapid7/metasploit-framework/refs/heads/master/modules/auxiliary/scanner/portmap/portmap_amp.rb"
     },
     {
       "source": "metasploit",
