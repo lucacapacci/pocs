@@ -10697,6 +10697,14 @@
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2021/CVE-2021-45467.yaml"
     }
   ],
+  "CVE-2021-45788": [
+    {
+      "source": "nuclei",
+      "name": "MeterSphere 1.15.4 - Authenticated Time-Based SQL Injection",
+      "description": "MeterSphere v1.15.4 and earlier contain an authenticated time-based SQL injection vulnerability via the \"orders\" parameter of list APIs. The order \"type\" value is concatenated into an ORDER BY clause (${order.type}) without validation, so an authenticated user can run arbitrary SQL queries against the backend MySQL database.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2021/CVE-2021-45788.yaml"
+    }
+  ],
   "CVE-2021-45793": [
     {
       "source": "nuclei",

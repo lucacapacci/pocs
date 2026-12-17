@@ -3025,6 +3025,14 @@
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-111925.yaml"
     }
   ],
+  "CVE-2026-111975": [
+    {
+      "source": "nuclei",
+      "name": "GiveWP < 4.19.2.1 - Anonymous Donor Disclosure",
+      "description": "GiveWP < 4.19.2.1 contains an information disclosure caused by the public givewp/v3/donors REST listing adding its 'search' name and email conditions without grouping, so the anonymous-donor and donations filters only apply to the email match, letting unauthenticated attackers retrieve the names of donors who chose to give anonymously.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-111975.yaml"
+    }
+  ],
   "CVE-2026-112244": [
     {
       "source": "nuclei",
@@ -4009,6 +4017,14 @@
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-136858.yaml"
     }
   ],
+  "CVE-2026-137189": [
+    {
+      "source": "nuclei",
+      "name": "Jupyter MCP Server 1.0.3 - 2.1.2 - Management Route Bypass via Host Header Spoofing",
+      "description": "Jupyter MCP Server versions 1.0.3 through 2.1.2 trust the client-supplied Host header when restricting management routes to localhost. A remote client can send Host: localhost to bypass this check; when --insecure-mcp-noauth is enabled, the client can reach the unauthenticated /api/connect and /api/stop handlers. Token-protected installations only expose the lower-severity /api/healthz status response through this bypass.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-137189.yaml"
+    }
+  ],
   "CVE-2026-13731": [
     {
       "source": "nuclei",
@@ -4057,6 +4073,14 @@
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-142119.yaml"
     }
   ],
+  "CVE-2026-142383": [
+    {
+      "source": "nuclei",
+      "name": "Fortinet FortiWeb - Unauthenticated Administrator API Access",
+      "description": "Fortinet FortiWeb 7.2.12, 7.4.10 through 7.4.13, 7.6.5 through 7.6.9, and 8.0.2 through 8.0.5 allow an unauthenticated client to bypass the GUI API authentication guard through path confusion and forged request headers.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-142383.yaml"
+    }
+  ],
   "CVE-2026-142640": [
     {
       "source": "nuclei",
@@ -4079,6 +4103,14 @@
       "name": "WP Duplicate <= 1.1.11 - Path Traversal",
       "description": "WP Duplicate <= 1.1.11 contains a path traversal caused by its sync request handler comparing the stored prod_key_random_id with a loose != check and passing the file_name value of the get_file_data action to fopen without validation, letting unauthenticated attackers who send the JSON boolean true as the key read arbitrary files on the server.\n",
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-14491.yaml"
+    }
+  ],
+  "CVE-2026-145179": [
+    {
+      "source": "nuclei",
+      "name": "StoreEngine < 2.7.1 - Webhook Secret Disclosure",
+      "description": "StoreEngine < 2.7.1 contains a missing authorization vulnerability caused by its webhook post types using the default WP_REST_Posts_Controller, letting unauthenticated attackers list published webhooks with their signing secrets and incoming endpoint keys through the storeengine/v1 REST routes.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-145179.yaml"
     }
   ],
   "CVE-2026-14554": [
@@ -8017,6 +8049,14 @@
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-8181.yaml"
     }
   ],
+  "CVE-2026-8206": [
+    {
+      "source": "nuclei",
+      "name": "Kirki 6.0.0 to 6.0.6 - Unauthenticated Password Reset Recipient Hijack",
+      "description": "Kirki versions 6.0.0 through 6.0.6 accept an arbitrary email address in the public forgot-password request and send a user's password reset link to that address when the user's login name is supplied.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-8206.yaml"
+    }
+  ],
   "CVE-2026-82186": [
     {
       "source": "nuclei",
@@ -8215,6 +8255,14 @@
       "name": "WordPress AudioIgniter <= 2.0.2 - Unauthenticated IDOR",
       "description": "The AudioIgniter plugin for WordPress is vulnerable to Insecure Direct Object Reference in versions up to, and including, 2.0.2. The handle_playlist_endpoint() function accepted a user-controlled playlist ID and returned track data without authentication.\n",
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-8679.yaml"
+    }
+  ],
+  "CVE-2026-86934": [
+    {
+      "source": "nuclei",
+      "name": "Claris FileMaker Server XML Web Publishing - Authorization Bypass",
+      "description": "FileMaker Server before 26.0.3 can trust a client-supplied X-FMI-PE-ExtendedPrivilege header and serve the XML Web Publishing DTD even when administrators disabled XML publishing.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-86934.yaml"
     }
   ],
   "CVE-2026-8713": [
@@ -8455,6 +8503,14 @@
       "name": "The Grid <= 2.8.1 - Unauthenticated Code Injection",
       "description": "Theme-one The Grid <= 2.8.1 contains a command injection caused by improper control of code generation, letting attackers execute arbitrary commands remotely, exploit requires crafted input.\n",
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-94169.yaml"
+    }
+  ],
+  "CVE-2026-94503": [
+    {
+      "source": "nuclei",
+      "name": "PX-lab Zombify - Unrestricted File Upload",
+      "description": "PX-lab Zombify <= 1.7.7 contains an unrestricted file upload vulnerability caused by lack of proper file type validation, letting attackers upload web shells to the server.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-94503.yaml"
     }
   ],
   "CVE-2026-9506": [
