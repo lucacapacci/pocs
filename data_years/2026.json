@@ -3041,6 +3041,14 @@
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-112244.yaml"
     }
   ],
+  "CVE-2026-112363": [
+    {
+      "source": "nuclei",
+      "name": "Crawl4AI - Server Side Request Forgery",
+      "description": "Crawl4AI 0.8.7 through 0.9.5 contains a server-side request forgery caused by URL userinfo parsing differences in the Docker API server, letting unauthenticated attackers bypass destination checks and leak internal SSL certificate details.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-112363.yaml"
+    }
+  ],
   "CVE-2026-112866": [
     {
       "source": "nuclei",
@@ -3151,6 +3159,14 @@
       "name": "Docker-Proxy hubcmdui - Missing Authentication on /api/config",
       "description": "Docker-Proxy through 5.1.9 exposes the hubcmdui configuration endpoint /api/config without authentication. An unauthenticated remote attacker can read the full server configuration, including the WeChat/Telegram monitoring webhook URLs and bot token inside monitoringConfig, the menuItems structure and docker host settings, and can overwrite configuration via the unauthenticated POST handler. The fix restricts anonymous callers to a public subset (theme, language, logo, proxyDomain).\n",
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-116070.yaml"
+    }
+  ],
+  "CVE-2026-116165": [
+    {
+      "source": "nuclei",
+      "name": "Parse Server - Unauthenticated Class Schema Deletion on MongoDB",
+      "description": "Parse Server before 8.6.101 and versions 9.0.0 through 9.10.4-alpha.3 on MongoDB permit clients without a master or maintenance key to delete records in the internal _SCHEMA collection, removing class schemas and their access controls.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-116165.yaml"
     }
   ],
   "CVE-2026-116167": [
@@ -3327,6 +3343,14 @@
       "name": "WP Data Access <= 5.5.89 - Incorrect Authorization to Privilege Escalation",
       "description": "The WP Data Access plugin for WordPress is vulnerable to Incorrect Authorization leading to Privilege Escalation in all versions up to, and including, 5.5.89. The plugin's write REST API endpoints (wpda/app/update, wpda/app/delete, wpda/app/insert) pass attacker-supplied key and val parameters directly to database operations without enforcing the container's row-filter (defaultWhere) or per-column allow-list (isSelected) restrictions that are correctly applied on read endpoints. Exploitation by unauthenticated attackers requires that an administrator has published a Data App whose rest_api.authorization is set to 'anonymous' and whose container has write transactions (update, delete, or insert) enabled. This is an explicitly advertised use-case of the plugin. When this precondition is met, an attacker can overwrite the administrator's password in wp_users and authenticate as admin for full site takeover.\n",
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-118267.yaml"
+    }
+  ],
+  "CVE-2026-118421": [
+    {
+      "source": "nuclei",
+      "name": "WP Directory Kit WordPress Plugin - SQL Injection",
+      "description": "SQL injection in the WP Directory Kit WordPress plugin before 1.6.3, caused by improper sanitization and escaping of an ordering parameter in admin screens. Exploitation requires the Listing Admin role or higher.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-118421.yaml"
     }
   ],
   "CVE-2026-118423": [
@@ -7369,6 +7393,14 @@
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-61560.yaml"
     }
   ],
+  "CVE-2026-61689": [
+    {
+      "source": "nuclei",
+      "name": "XWiki Platform - SQL Injection",
+      "description": "XWiki Platform versions from 4.3-milestone-1 through 16.10.18, 17.10.5, and 18.2.0 contain an SQL injection flaw. Malicious input reaches HQL query construction through the /rest/wikis/{wikiName}/query endpoint. No authentication is required.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-61689.yaml"
+    }
+  ],
   "CVE-2026-61736": [
     {
       "source": "nuclei",
@@ -7927,6 +7959,14 @@
       "name": "miniOrange 2FA WordPress plugin - Broken Access Control",
       "description": "miniOrange 2FA WordPress plugin < 6.3.1 and < 19.3 contains a broken access control vulnerability caused by lack of validation on transaction before deleting site options from unauthenticated input, letting unauthenticated visitors delete arbitrary options, exploit requires no authentication.\n",
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-77770.yaml"
+    }
+  ],
+  "CVE-2026-77790": [
+    {
+      "source": "nuclei",
+      "name": "RegistrationMagic WordPress - SQL Injection",
+      "description": "SQL injection in the RegistrationMagic WordPress plugin before 6.0.9.4, caused by unsanitized and unescaped parameters used in SQL statements. Exploitation requires admin privileges.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-77790.yaml"
     }
   ],
   "CVE-2026-77806": [
