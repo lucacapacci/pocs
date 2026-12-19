@@ -521,6 +521,14 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/cgi/remote/21415.txt"
     }
   ],
+  "CVE-2002-1361": [
+    {
+      "source": "exploitdb",
+      "name": "Cobalt RaQ4 - Administrative Interface Command Execution",
+      "description": "Cobalt RaQ4 - Administrative Interface Command Execution",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/cgi/remote/22072.c"
+    }
+  ],
   "CVE-2002-0495": [
     {
       "source": "exploitdb",
@@ -1208,8 +1216,8 @@
   "CVE-2002-0908": [
     {
       "source": "exploitdb",
-      "name": "Cisco IDS Device Manager 3.1.1 - Arbitrary File Read Access",
-      "description": "Cisco IDS Device Manager 3.1.1 - Arbitrary File Read Access",
+      "name": "Cisco IDS Device Manager 3.1.1 - Directory Traversal",
+      "description": "Cisco IDS Device Manager 3.1.1 - Directory Traversal",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/hardware/remote/21456.txt"
     }
   ],
@@ -1723,34 +1731,6 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/linux/local/21362.c"
     }
   ],
-  "CVE-2002-2042": [
-    {
-      "source": "exploitdb",
-      "name": "QNX 6.x - 'ptrace()' Arbitrary Process Modification",
-      "description": "QNX 6.x - 'ptrace()' Arbitrary Process Modification",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/linux/local/21507.sh"
-    }
-  ],
-  "CVE-2002-0793": [
-    {
-      "source": "exploitdb",
-      "name": "QNX RTOS 4.25 - 'CRTTrap' File Disclosure",
-      "description": "QNX RTOS 4.25 - 'CRTTrap' File Disclosure",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/linux/local/21499.txt"
-    },
-    {
-      "source": "exploitdb",
-      "name": "QNX RTOS 4.25 - dumper Arbitrary File Modification",
-      "description": "QNX RTOS 4.25 - dumper Arbitrary File Modification",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/linux/local/21501.txt"
-    },
-    {
-      "source": "exploitdb",
-      "name": "QNX RTOS 4.25 - monitor Arbitrary File Modification",
-      "description": "QNX RTOS 4.25 - monitor Arbitrary File Modification",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/linux/local/21500.txt"
-    }
-  ],
   "CVE-2002-2040": [
     {
       "source": "exploitdb",
@@ -1765,14 +1745,6 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/linux/local/21504.sh"
     }
   ],
-  "CVE-2002-2039": [
-    {
-      "source": "exploitdb",
-      "name": "QNX RTOS 4.25/6.1 - su Password Hash Disclosure",
-      "description": "QNX RTOS 4.25/6.1 - su Password Hash Disclosure",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/linux/local/21502.txt"
-    }
-  ],
   "CVE-2002-2041": [
     {
       "source": "exploitdb",
@@ -1784,7 +1756,7 @@
       "source": "exploitdb",
       "name": "QNX RTOS 6.1 - 'PKG-Installer' Local Buffer Overflow",
       "description": "QNX RTOS 6.1 - 'PKG-Installer' Local Buffer Overflow",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/linux/local/21506.c"
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/qnx/local/21506.c"
     }
   ],
   "CVE-2002-1239": [
@@ -1969,14 +1941,6 @@
       "name": "CGIEmail 1.6 - Remote Buffer Overflow",
       "description": "CGIEmail 1.6 - Remote Buffer Overflow",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/linux/remote/21998.c"
-    }
-  ],
-  "CVE-2002-1361": [
-    {
-      "source": "exploitdb",
-      "name": "Cobalt RaQ4 - Administrative Interface Command Execution",
-      "description": "Cobalt RaQ4 - Administrative Interface Command Execution",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/linux/remote/22072.c"
     }
   ],
   "CVE-2002-1368": [
@@ -3635,6 +3599,42 @@
       "name": "ZeroBoard 4.1 - '_head.php' Remote File Inclusion (RFI)",
       "description": "ZeroBoard 4.1 - '_head.php' Remote File Inclusion (RFI)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/21557.txt"
+    }
+  ],
+  "CVE-2002-2042": [
+    {
+      "source": "exploitdb",
+      "name": "QNX 6.x - 'ptrace()' Arbitrary Process Modification",
+      "description": "QNX 6.x - 'ptrace()' Arbitrary Process Modification",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/qnx/local/21507.sh"
+    }
+  ],
+  "CVE-2002-0793": [
+    {
+      "source": "exploitdb",
+      "name": "QNX RTOS 4.25 - 'CRTTrap' File Disclosure",
+      "description": "QNX RTOS 4.25 - 'CRTTrap' File Disclosure",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/qnx/local/21499.txt"
+    },
+    {
+      "source": "exploitdb",
+      "name": "QNX RTOS 4.25 - dumper Arbitrary File Modification",
+      "description": "QNX RTOS 4.25 - dumper Arbitrary File Modification",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/qnx/local/21501.txt"
+    },
+    {
+      "source": "exploitdb",
+      "name": "QNX RTOS 4.25 - monitor Arbitrary File Modification",
+      "description": "QNX RTOS 4.25 - monitor Arbitrary File Modification",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/qnx/local/21500.txt"
+    }
+  ],
+  "CVE-2002-2039": [
+    {
+      "source": "exploitdb",
+      "name": "QNX RTOS 4.25/6.1 - su Password Hash Disclosure",
+      "description": "QNX RTOS 4.25/6.1 - su Password Hash Disclosure",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/qnx/local/21502.txt"
     }
   ],
   "CVE-2002-0887": [

@@ -618,7 +618,7 @@
       "source": "exploitdb",
       "name": "ProFTPD 1.3.2 rc3 < 1.3.3b (FreeBSD) - Telnet IAC Buffer Overflow (Metasploit)",
       "description": "ProFTPD 1.3.2 rc3 < 1.3.3b (FreeBSD) - Telnet IAC Buffer Overflow (Metasploit)",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/linux/remote/16878.rb"
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/freebsd/remote/16878.rb"
     },
     {
       "source": "exploitdb",
@@ -1642,8 +1642,8 @@
     },
     {
       "source": "exploitdb",
-      "name": "Microsoft Internet Explorer - CSS SetUserClip Memory Corruption (MS10-090) (Metasploit)",
-      "description": "Microsoft Internet Explorer - CSS SetUserClip Memory Corruption (MS10-090) (Metasploit)",
+      "name": "Microsoft Internet Explorer - 'MS10-090'/'SetUserClip' CSS Memory Corruption (Metasploit)",
+      "description": "Microsoft Internet Explorer - 'MS10-090'/'SetUserClip' CSS Memory Corruption (Metasploit)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/remote/16551.rb"
     },
     {
@@ -4127,6 +4127,14 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/jsp/webapps/34179.txt"
     }
   ],
+  "CVE-2010-3272": [
+    {
+      "source": "exploitdb",
+      "name": "ManageEngine ADSelfService Plus 4.4 - POST Manipulation Security Question",
+      "description": "ManageEngine ADSelfService Plus 4.4 - POST Manipulation Security Question",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/jsp/webapps/35330.txt"
+    }
+  ],
   "CVE-2010-0701": [
     {
       "source": "exploitdb",
@@ -4819,26 +4827,6 @@
       "name": "weborf 0.12.2 - Directory Traversal",
       "description": "weborf 0.12.2 - Directory Traversal",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/linux/remote/14925.txt"
-    }
-  ],
-  "CVE-2010-1183": [
-    {
-      "source": "exploitdb",
-      "name": "Solaris Recommended Patch Cluster 6/19 (x86) - Local Privilege Escalation (LPE)",
-      "description": "Solaris Recommended Patch Cluster 6/19 (x86) - Local Privilege Escalation (LPE)",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/linux_x86/local/26709.txt"
-    },
-    {
-      "source": "exploitdb",
-      "name": "Oracle Solaris 10 Patch 137097-01 - 'inetd-upgrade' Symlink Local Privilege Escalation (LPE)",
-      "description": "Oracle Solaris 10 Patch 137097-01 - 'inetd-upgrade' Symlink Local Privilege Escalation (LPE)",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/solaris/local/20418.pl"
-    },
-    {
-      "source": "exploitdb",
-      "name": "Sun Connection Update Manager for Solaris - Multiple Insecure Temporary File Creation / Local Privilege Escalation (LPE)",
-      "description": "Sun Connection Update Manager for Solaris - Multiple Insecure Temporary File Creation / Local Privilege Escalation (LPE)",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/solaris/local/33799.sh"
     }
   ],
   "CVE-2010-0307": [
@@ -6156,14 +6144,14 @@
   "CVE-2010-0366": [
     {
       "source": "exploitdb",
-      "name": "Bits Video Script 2.04/2.05 - '/addvideo.php' Arbitrary File Upload / Arbitrary PHP Code Execution",
-      "description": "Bits Video Script 2.04/2.05 - '/addvideo.php' Arbitrary File Upload / Arbitrary PHP Code Execution",
+      "name": "Bits Video Script 2.04/2.05 - '/addvideo.php' Arbitrary File Upload / Remote Code Execution (RCE)",
+      "description": "Bits Video Script 2.04/2.05 - '/addvideo.php' Arbitrary File Upload / Remote Code Execution (RCE)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/34119.txt"
     },
     {
       "source": "exploitdb",
-      "name": "Bits Video Script 2.04/2.05 - '/register.php' Arbitrary File Upload / Arbitrary PHP Code Execution",
-      "description": "Bits Video Script 2.04/2.05 - '/register.php' Arbitrary File Upload / Arbitrary PHP Code Execution",
+      "name": "Bits Video Script 2.04/2.05 - '/register.php' Arbitrary File Upload / Remote Code Execution (RCE)",
+      "description": "Bits Video Script 2.04/2.05 - '/register.php' Arbitrary File Upload / Remote Code Execution (RCE)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/34120.txt"
     }
   ],
@@ -10555,14 +10543,6 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/35331.txt"
     }
   ],
-  "CVE-2010-3272": [
-    {
-      "source": "exploitdb",
-      "name": "ManageEngine ADSelfService Plus 4.4 - POST Manipulation Security Question",
-      "description": "ManageEngine ADSelfService Plus 4.4 - POST Manipulation Security Question",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/35330.txt"
-    }
-  ],
   "CVE-2010-4349": [
     {
       "source": "exploitdb",
@@ -13013,6 +12993,26 @@
       "name": "Oracle Solaris/Open Solaris UCODE_GET_VERSION IOCTL - Denial of Service (DoS)",
       "description": "Oracle Solaris/Open Solaris UCODE_GET_VERSION IOCTL - Denial of Service (DoS)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/solaris/dos/11351.c"
+    }
+  ],
+  "CVE-2010-1183": [
+    {
+      "source": "exploitdb",
+      "name": "Oracle Solaris 10 Patch 137097-01 - 'inetd-upgrade' Symlink Local Privilege Escalation (LPE)",
+      "description": "Oracle Solaris 10 Patch 137097-01 - 'inetd-upgrade' Symlink Local Privilege Escalation (LPE)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/solaris/local/20418.pl"
+    },
+    {
+      "source": "exploitdb",
+      "name": "Sun Connection Update Manager for Solaris - Multiple Insecure Temporary File Creation / Local Privilege Escalation (LPE)",
+      "description": "Sun Connection Update Manager for Solaris - Multiple Insecure Temporary File Creation / Local Privilege Escalation (LPE)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/solaris/local/33799.sh"
+    },
+    {
+      "source": "exploitdb",
+      "name": "Solaris Recommended Patch Cluster 6/19 (x86) - Local Privilege Escalation (LPE)",
+      "description": "Solaris Recommended Patch Cluster 6/19 (x86) - Local Privilege Escalation (LPE)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/solaris_x86/local/26709.txt"
     }
   ],
   "CVE-2010-2382": [

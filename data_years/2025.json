@@ -472,7 +472,7 @@
       "source": "exploitdb",
       "name": "FreeBSD rtsold 15.x - Remote Code Execution (RCE) via DNSSL",
       "description": "FreeBSD rtsold 15.x - Remote Code Execution (RCE) via DNSSL",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/webapps/52463.py"
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/freebsd/webapps/52463.py"
     }
   ],
   "CVE-2025-34152": [
@@ -1080,7 +1080,7 @@
       "source": "exploitdb",
       "name": "Invision Community 5.0.6 - Remote Code Execution (RCE)",
       "description": "Invision Community 5.0.6 - Remote Code Execution (RCE)",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/remote/52294.php"
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/remote/52294.php"
     },
     {
       "source": "nuclei",
@@ -1576,7 +1576,7 @@
       "source": "exploitdb",
       "name": "SureTriggers OttoKit Plugin 1.0.82 - Privilege Escalation",
       "description": "SureTriggers OttoKit Plugin 1.0.82 - Privilege Escalation",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/webapps/52286.txt"
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/52286.txt"
     },
     {
       "source": "nuclei",
@@ -2565,14 +2565,6 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/local/52355.sh"
     }
   ],
-  "CVE-2025-14018": [
-    {
-      "source": "exploitdb",
-      "name": "NetBT e-Fatura - 'InboxProcessor' Insecure File Permissions / Local Privilege Escalation (LPE)",
-      "description": "NetBT e-Fatura - 'InboxProcessor' Insecure File Permissions / Local Privilege Escalation (LPE)",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/local/52509.txt"
-    }
-  ],
   "CVE-2025-37928": [
     {
       "source": "exploitdb",
@@ -2909,20 +2901,6 @@
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2025/CVE-2025-25257.yaml"
     }
   ],
-  "CVE-2025-29306": [
-    {
-      "source": "exploitdb",
-      "name": "FoxCMS 1.2.5 - Remote Code Execution (RCE)",
-      "description": "FoxCMS 1.2.5 - Remote Code Execution (RCE)",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/webapps/52267.sh"
-    },
-    {
-      "source": "nuclei",
-      "name": "FoxCMS v.1.2.5 - Remote Code Execution",
-      "description": "An issue in FoxCMS v.1.2.5 allows a remote attacker to execute arbitrary code via the case display page in the index.html component.\n",
-      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2025/CVE-2025-29306.yaml"
-    }
-  ],
   "CVE-2025-69985": [
     {
       "source": "exploitdb",
@@ -2973,20 +2951,6 @@
       "name": "Invision Community 4.7.20 - (calendar/view.php) SQL Injection (SQLi)",
       "description": "Invision Community 4.7.20 - (calendar/view.php) SQL Injection (SQLi)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/webapps/52383.md"
-    }
-  ],
-  "CVE-2025-2294": [
-    {
-      "source": "exploitdb",
-      "name": "Kubio AI Page Builder 2.5.1 - Local File Inclusion (LFI)",
-      "description": "Kubio AI Page Builder 2.5.1 - Local File Inclusion (LFI)",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/webapps/52125.py"
-    },
-    {
-      "source": "nuclei",
-      "name": "Kubio AI Page Builder <= 2.5.1 - Local File Inclusion",
-      "description": "The Kubio AI Page Builder plugin for WordPress is vulnerable to Local File Inclusion in all versions up to, and including, 2.5.1 via thekubio_hybrid_theme_load_template function. This makes it possible for unauthenticated attackers to include and execute arbitrary files on the server, allowing the execution of any PHP code in those files. This can be used to bypass access controls, obtain sensitive data, or achieve code execution in cases where images and other \u201csafe\u201d file types can be uploaded and included.\n",
-      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2025/CVE-2025-2294.yaml"
     }
   ],
   "CVE-2025-68664": [
@@ -3177,14 +3141,6 @@
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2025/CVE-2025-10162.yaml"
     }
   ],
-  "CVE-2025-10042": [
-    {
-      "source": "exploitdb",
-      "name": "WordPress Quiz Maker 6.7.0.56 - SQL Injection (SQLi)",
-      "description": "WordPress Quiz Maker 6.7.0.56 - SQL Injection (SQLi)",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/webapps/52465.py"
-    }
-  ],
   "CVE-2025-62639": [
     {
       "source": "exploitdb",
@@ -3367,6 +3323,20 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/52430.c"
     }
   ],
+  "CVE-2025-29306": [
+    {
+      "source": "exploitdb",
+      "name": "FoxCMS 1.2.5 - Remote Code Execution (RCE)",
+      "description": "FoxCMS 1.2.5 - Remote Code Execution (RCE)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/52267.sh"
+    },
+    {
+      "source": "nuclei",
+      "name": "FoxCMS v.1.2.5 - Remote Code Execution",
+      "description": "An issue in FoxCMS v.1.2.5 allows a remote attacker to execute arbitrary code via the case display page in the index.html component.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2025/CVE-2025-29306.yaml"
+    }
+  ],
   "CVE-2025-41373": [
     {
       "source": "exploitdb",
@@ -3405,6 +3375,20 @@
       "name": "KodExplorer 4.52 - 'link' Open Redirect",
       "description": "KodExplorer 4.52 - 'link' Open Redirect",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/52245.txt"
+    }
+  ],
+  "CVE-2025-2294": [
+    {
+      "source": "exploitdb",
+      "name": "Kubio AI Page Builder 2.5.1 - Local File Inclusion (LFI)",
+      "description": "Kubio AI Page Builder 2.5.1 - Local File Inclusion (LFI)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/52125.py"
+    },
+    {
+      "source": "nuclei",
+      "name": "Kubio AI Page Builder <= 2.5.1 - Local File Inclusion",
+      "description": "The Kubio AI Page Builder plugin for WordPress is vulnerable to Local File Inclusion in all versions up to, and including, 2.5.1 via thekubio_hybrid_theme_load_template function. This makes it possible for unauthenticated attackers to include and execute arbitrary files on the server, allowing the execution of any PHP code in those files. This can be used to bypass access controls, obtain sensitive data, or achieve code execution in cases where images and other \u201csafe\u201d file types can be uploaded and included.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2025/CVE-2025-2294.yaml"
     }
   ],
   "CVE-2025-9140": [
@@ -3649,6 +3633,14 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/52511.txt"
     }
   ],
+  "CVE-2025-10042": [
+    {
+      "source": "exploitdb",
+      "name": "WordPress Quiz Maker 6.7.0.56 - SQL Injection (SQLi)",
+      "description": "WordPress Quiz Maker 6.7.0.56 - SQL Injection (SQLi)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/52465.py"
+    }
+  ],
   "CVE-2025-2594": [
     {
       "source": "exploitdb",
@@ -3845,6 +3837,14 @@
       "name": "Microsoft Windows Server 2025 Hyper-V NT Kernel Integration VSP - Elevation of Privilege",
       "description": "Microsoft Windows Server 2025 Hyper-V NT Kernel Integration VSP - Elevation of Privilege",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/local/52436.cpp"
+    }
+  ],
+  "CVE-2025-14018": [
+    {
+      "source": "exploitdb",
+      "name": "NetBT e-Fatura - 'InboxProcessor' Insecure File Permissions / Local Privilege Escalation (LPE)",
+      "description": "NetBT e-Fatura - 'InboxProcessor' Insecure File Permissions / Local Privilege Escalation (LPE)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/local/52509.txt"
     }
   ],
   "CVE-2025-66573": [
