@@ -289,6 +289,12 @@
       "name": "MikroTik WinBox 6.42 - Credential Disclosure (golang)",
       "description": "MikroTik WinBox 6.42 - Credential Disclosure (golang)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/hardware/webapps/45209.go"
+    },
+    {
+      "source": "nuclei",
+      "name": "MikroTik RouterOS - WinBox Unauthenticated Directory Traversal",
+      "description": "MikroTik RouterOS affected releases resolve a WinBox traversal path before authentication. This template requests a deliberately nonexistent file outside the WinBox service root and matches the vulnerable build's filesystem error without opening the credential database.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/network/cves/2018/CVE-2018-14847.yaml"
     }
   ],
   "CVE-2018-17888": [
