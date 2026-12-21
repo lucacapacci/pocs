@@ -852,8 +852,8 @@
     },
     {
       "source": "nuclei",
-      "name": "Apache Axis 1.x <= 1.4 - SOAP Fault Remote Class Instantiation",
-      "description": "** UNSUPPORTED WHEN ASSIGNED ** Deserialization of an inbound SOAP fault in Apache Axis 1.x allows unauthenticated remote class instantiation. When a SOAP <Fault> carries a <detail><exceptionName> element, Axis loads the named class and, if a String <data> element is also present, instantiates it through its String constructor before checking that it is an AxisFault. Loading alone runs the class's static initializer. With a suitable class on the application's classpath this leads to remote code execution. The fault is parsed while the engine resolves the target service, before any per-service handler chain runs, so authentication handlers configured on a service do not protect against it. This affects all Apache Axis 1.x versions through 1.4. As Axis 1 has been EOL we recommend you migrate to a different SOAP engine, such as Apache Axis 2/Java.\n",
+      "name": "Apache Axis - Insecure Deserialization",
+      "description": "Apache Axis 1.x <= 1.4 contains an insecure deserialization vulnerability caused by deserialization of inbound SOAP faults with crafted <exceptionName> elements, letting unauthenticated remote attackers execute arbitrary code, exploit requires attacker to send a malicious SOAP fault.\n",
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-90436.yaml"
     }
   ],
@@ -943,6 +943,12 @@
       "name": "GeoServer WFS and HSQLDB Unauthenticated Remote Code Execution",
       "description": "This module chains five vulnerabilities in GeoServer to execute an\n          arbitrary command without authentication. An overlong WFS stored-query\n          identifier discloses the GeoServer data-directory path. A prefixed WFS\n          service name then bypasses operation security and creates a stored query\n          whose deferred XInclude directives disclose the active remember-me key\n          and the enabled default administrator's password digest. Those values\n          forge an administrator remember-me cookie. The resulting session uploads\n          a crafted HSQLDB database, registers it as a JDBC user-group service, and\n          triggers Java deserialization from an OTHER column.\n\n          The payload invokes /bin/sh, so the target must be Linux. The default\n          administrator must be enabled in the default file user service, and the\n          encoded command is limited to printable ASCII. GeoServer 2.27.6 and\n          earlier, 2.28.0 through 2.28.5, and 3.0.0 through 3.0.1 are affected.\n          Versions 2.27.7, 2.28.6, and 3.0.2 contain the coordinated fixes. The\n          complete chain is supported on GeoServer 3.0.0 and 3.0.1. In the\n          official 2.27.6 and 2.28.5 images, GeoTools rejects the expanded stored\n          query while encoding the disclosure response, so this module stops\n          before session forgery or command execution on those default images.",
       "file": "https://raw.githubusercontent.com/rapid7/metasploit-framework/refs/heads/master/modules/exploits/multi/http/geoserver_wfs_hsqldb_unauth_rce.rb"
+    },
+    {
+      "source": "nuclei",
+      "name": "GeoServer - XML External Entity Injection",
+      "description": "GeoServer < 2.27.7, 2.28.6, 3.0.2 and GeoTools < 33.7, 34.6, 35.2 contain an XML external entity injection caused by unescaped ID parameter substitution in WFS 2.0 stored query, letting unauthenticated attackers inject XML including xi:include, exploit requires no authentication.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-120705.yaml"
     }
   ],
   "CVE-2026-129245": [
@@ -3569,6 +3575,14 @@
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-123270.yaml"
     }
   ],
+  "CVE-2026-123349": [
+    {
+      "source": "nuclei",
+      "name": "Kestra - Unauthenticated Flow Enumeration",
+      "description": "Kestra <= 1.3.38 and 2.0.0 contains an information disclosure vulnerability caused by the unauthenticated webhook execution endpoint /api/v1/{tenant}/executions/webhook/ returning different errors for missing and existing flows, letting remote attackers enumerate namespaces and flow IDs, exploit requires no authentication.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-123349.yaml"
+    }
+  ],
   "CVE-2026-123488": [
     {
       "source": "nuclei",
@@ -4111,6 +4125,14 @@
       "name": "FireBox WordPress Plugin <= 3.1.17 - Unauthenticated Privilege Escalation",
       "description": "The FireBox \u2013 WooCommerce Popup Builder, Exit Intent Popup, Email Optin & Cart Abandonment plugin for WordPress is vulnerable to Privilege Escalation via Administrator Account Takeover in all versions up to, and including, 3.1.17 This is due to the `[fboxNavigationMenu]` and `[firebox.navigationMenu]` shortcode handler, `Shortcodes::NavigationMenu()`, applying only `sanitize_text_field()` to the attacker-supplied `fallback_cb` attribute \u2014 which strips HTML tags but preserves bare WordPress function names \u2014 before passing the value directly to `wp_nav_menu()`, which invokes it via `call_user_func()` when no matching menu is found, with no capability check, allowlist, or callable validation applied at any point in the execution path. This makes it possible for unauthenticated attackers to gain control of an Administrator-level account by supplying arbitrary WordPress function names such as `wp_maybe_auto_update` or `edit_user` as the `fallback_cb` attribute value and chaining multiple shortcode invocations to load privileged administrative functions and modify account credentials. Exploitation requires `do_shortcode()` to process attacker-supplied text, which WordPress core does wherever it renders the core Search block: the search term is written into the block's markup before shortcodes in that markup are processed. Successful exploitation gives the attacker control of a distinct, already-privileged Administrator account; it does not promote the attacker's original account. Exploitation by unauthenticated attackers requires that the core Search block is displayed in a widget area (one of the default widgets on classic themes) or in post or page content. Where no such Search block is displayed, the vulnerability requires attackers with contributor-level access and above, who can place the shortcode in a post.\n",
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-142640.yaml"
+    }
+  ],
+  "CVE-2026-143945": [
+    {
+      "source": "nuclei",
+      "name": "Node.js V8 JSON Parser - Use After Free",
+      "description": "Node.js 26.x contains a use-after-free vulnerability in the V8 JSON parser. Improper handling of deeply nested malformed JSON in JsonParser::ParseJsonValue() leaves the continuation stack in an inconsistent state. A remote attacker who can send JSON input could execute arbitrary code.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-143945.yaml"
     }
   ],
   "CVE-2026-14483": [
@@ -7727,6 +7749,14 @@
       "name": "Flowise < 3.1.3 - Remote Code Execution",
       "description": "Flowise prior to 3.1.3 contains a remote code execution vulnerability caused by allowing authenticated users to set arbitrary TypeORM DataSource options including entities that load local JavaScript files, letting authenticated users execute arbitrary code on the server, exploit requires user authentication.\n",
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-69251.yaml"
+    }
+  ],
+  "CVE-2026-71203": [
+    {
+      "source": "nuclei",
+      "name": "changedetection.io - Information Disclosure",
+      "description": "changedetection.io contains an information disclosure vulnerability caused by missing authentication on the /api/v1/full-spec endpoint, letting unauthenticated clients retrieve the full OpenAPI schema, exploit requires no authentication.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-71203.yaml"
     }
   ],
   "CVE-2026-71209": [
