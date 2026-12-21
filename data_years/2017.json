@@ -1220,14 +1220,14 @@
     },
     {
       "source": "exploitdb",
-      "name": "Linksys WVBR0-25 < 1.0.41 - 'User-Agent' Unauthenticated Command Injection (Metasploit)",
-      "description": "Linksys WVBR0-25 < 1.0.41 - 'User-Agent' Unauthenticated Command Injection (Metasploit)",
+      "name": "Belkin Linksys WVBR0-25 < 1.0.41 - 'User-Agent' Unauthenticated Command Injection (Metasploit)",
+      "description": "Belkin Linksys WVBR0-25 < 1.0.41 - 'User-Agent' Unauthenticated Command Injection (Metasploit)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/hardware/remote/43429.rb"
     },
     {
       "source": "exploitdb",
-      "name": "Linksys WVBR0 - 'User-Agent' Remote Command Injection",
-      "description": "Linksys WVBR0 - 'User-Agent' Remote Command Injection",
+      "name": "Belkin Linksys WVBR0 - 'User-Agent' Remote Command Injection",
+      "description": "Belkin Linksys WVBR0 - 'User-Agent' Remote Command Injection",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/hardware/webapps/43363.py"
     }
   ],
@@ -2742,8 +2742,8 @@
     },
     {
       "source": "exploitdb",
-      "name": "EFS Easy Chat Server 3.1 - 'UserName' Remote SEH Buffer Overflow",
-      "description": "EFS Easy Chat Server 3.1 - 'UserName' Remote SEH Buffer Overflow",
+      "name": "EFS Software Easy Chat Server 3.1 - 'UserName' Remote SEH Buffer Overflow",
+      "description": "EFS Software Easy Chat Server 3.1 - 'UserName' Remote SEH Buffer Overflow",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/remote/42155.py"
     }
   ],
@@ -2914,8 +2914,8 @@
     },
     {
       "source": "exploitdb",
-      "name": "HPE iMC - dbman 'RestartDB' Remote Command Execution (Metasploit)",
-      "description": "HPE iMC - dbman 'RestartDB' Remote Command Execution (Metasploit)",
+      "name": "HPE iMC < 7.3 E0504P04 - dbman 'RestartDB' Remote Command Execution (Metasploit)",
+      "description": "HPE iMC < 7.3 E0504P04 - dbman 'RestartDB' Remote Command Execution (Metasploit)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/remote/43493.rb"
     }
   ],
@@ -3218,8 +3218,8 @@
   "CVE-2017-15639": [
     {
       "source": "exploitdb",
-      "name": "Mura CMS < 6.2 - 'readRSS.cfm' Server-Side Request Forgery (SSRF) / XML External Entity (XXE)",
-      "description": "Mura CMS < 6.2 - 'readRSS.cfm' Server-Side Request Forgery (SSRF) / XML External Entity (XXE)",
+      "name": "Blue River Mura CMS < 6.2 - 'readRSS.cfm' Server-Side Request Forgery (SSRF) / XML External Entity (XXE)",
+      "description": "Blue River Mura CMS < 6.2 - 'readRSS.cfm' Server-Side Request Forgery (SSRF) / XML External Entity (XXE)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/cfm/webapps/43045.txt"
     }
   ],
@@ -7709,6 +7709,14 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/43265.txt"
     }
   ],
+  "CVE-2017-14738": [
+    {
+      "source": "exploitdb",
+      "name": "Afian AB FileRun <= 2017.09.18 - SQL Injection (SQLi)",
+      "description": "Afian AB FileRun <= 2017.09.18 - SQL Injection (SQLi)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/42922.py"
+    }
+  ],
   "CVE-2017-14956": [
     {
       "source": "exploitdb",
@@ -8021,14 +8029,6 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/41830.txt"
     }
   ],
-  "CVE-2017-14738": [
-    {
-      "source": "exploitdb",
-      "name": "FileRun <= 2017.09.18 - SQL Injection (SQLi)",
-      "description": "FileRun <= 2017.09.18 - SQL Injection (SQLi)",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/42922.py"
-    }
-  ],
   "CVE-2017-6823": [
     {
       "source": "exploitdb",
@@ -8043,6 +8043,34 @@
       "name": "FLIR Thermal Camera PT-Series (PT-334 200562) - Root Remote Code Execution (RCE)",
       "description": "FLIR Thermal Camera PT-Series (PT-334 200562) - Root Remote Code Execution (RCE)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/42785.sh"
+    }
+  ],
+  "CVE-2017-14537": [
+    {
+      "source": "exploitdb",
+      "name": "Fonality Trixbox 2.8.0.4 - 'lang' Path Traversal",
+      "description": "Fonality Trixbox 2.8.0.4 - 'lang' Path Traversal",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/49914.py"
+    },
+    {
+      "source": "nuclei",
+      "name": "Trixbox 2.8.0 - Path Traversal",
+      "description": "Trixbox 2.8.0.4 is susceptible to path traversal via the xajaxargs array parameter to /maint/index.php?packages or the lang parameter to /maint/modules/home/index.php.",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2017/CVE-2017-14537.yaml"
+    }
+  ],
+  "CVE-2017-14535": [
+    {
+      "source": "exploitdb",
+      "name": "Fonality Trixbox 2.8.0.4 - 'lang' Unauthenticated Remote Code Execution (RCE)",
+      "description": "Fonality Trixbox 2.8.0.4 - 'lang' Unauthenticated Remote Code Execution (RCE)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/49913.py"
+    },
+    {
+      "source": "nuclei",
+      "name": "Trixbox - 2.8.0.4 OS Command Injection",
+      "description": "Trixbox 2.8.0.4 is vulnerable to OS command injection via shell metacharacters in the lang parameter to /maint/modules/home/index.php.",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2017/CVE-2017-14535.yaml"
     }
   ],
   "CVE-2017-17572": [
@@ -8219,6 +8247,14 @@
       "name": "FS Trademe Clone 1.0 - 'search'/'id' SQL Injection (SQLi)",
       "description": "FS Trademe Clone 1.0 - 'search'/'id' SQL Injection (SQLi)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/43260.txt"
+    }
+  ],
+  "CVE-2017-15982": [
+    {
+      "source": "exploitdb",
+      "name": "GeniusOcean News Magazine & Blog CMS 1.0 - 'id' SQL Injection (SQLi)",
+      "description": "GeniusOcean News Magazine & Blog CMS 1.0 - 'id' SQL Injection (SQLi)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/43077.txt"
     }
   ],
   "CVE-2017-17098": [
@@ -9151,14 +9187,6 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/42956.txt"
     }
   ],
-  "CVE-2017-15982": [
-    {
-      "source": "exploitdb",
-      "name": "News Magazine & Blog CMS 1.0 - 'id' SQL Injection (SQLi)",
-      "description": "News Magazine & Blog CMS 1.0 - 'id' SQL Injection (SQLi)",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/43077.txt"
-    }
-  ],
   "CVE-2017-5971": [
     {
       "source": "exploitdb",
@@ -9331,30 +9359,6 @@
       "name": "PHP CityPortal 2.0 - SQL Injection (SQLi)",
       "description": "PHP CityPortal 2.0 - SQL Injection (SQLi)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/43089.txt"
-    }
-  ],
-  "CVE-2017-15081": [
-    {
-      "source": "exploitdb",
-      "name": "PHP Melody 2.6.1 - 'playlist' SQL Injection (SQLi)",
-      "description": "PHP Melody 2.6.1 - 'playlist' SQL Injection (SQLi)",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/43062.txt"
-    }
-  ],
-  "CVE-2017-15579": [
-    {
-      "source": "exploitdb",
-      "name": "PHP Melody 2.7.3 - Stored Cross-Site Scripting (XSS) / SQL Injection (SQLi)",
-      "description": "PHP Melody 2.7.3 - Stored Cross-Site Scripting (XSS) / SQL Injection (SQLi)",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/44056.md"
-    }
-  ],
-  "CVE-2017-15578": [
-    {
-      "source": "exploitdb",
-      "name": "PHP Melody 2.7.3 - Stored Cross-Site Scripting (XSS) / SQL Injection (SQLi)",
-      "description": "PHP Melody 2.7.3 - Stored Cross-Site Scripting (XSS) / SQL Injection (SQLi)",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/44056.md"
     }
   ],
   "CVE-2017-5630": [
@@ -9811,6 +9815,30 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/42535.txt"
     }
   ],
+  "CVE-2017-15081": [
+    {
+      "source": "exploitdb",
+      "name": "PHPSUGAR PHP Melody 2.6.1 - 'playlist' SQL Injection (SQLi)",
+      "description": "PHPSUGAR PHP Melody 2.6.1 - 'playlist' SQL Injection (SQLi)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/43062.txt"
+    }
+  ],
+  "CVE-2017-15579": [
+    {
+      "source": "exploitdb",
+      "name": "PHPSUGAR PHP Melody 2.7.3 - Stored Cross-Site Scripting (XSS) / SQL Injection (SQLi)",
+      "description": "PHPSUGAR PHP Melody 2.7.3 - Stored Cross-Site Scripting (XSS) / SQL Injection (SQLi)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/44056.md"
+    }
+  ],
+  "CVE-2017-15578": [
+    {
+      "source": "exploitdb",
+      "name": "PHPSUGAR PHP Melody 2.7.3 - Stored Cross-Site Scripting (XSS) / SQL Injection (SQLi)",
+      "description": "PHPSUGAR PHP Melody 2.7.3 - Stored Cross-Site Scripting (XSS) / SQL Injection (SQLi)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/44056.md"
+    }
+  ],
   "CVE-2017-10682": [
     {
       "source": "exploitdb",
@@ -10049,34 +10077,6 @@
       "name": "Trend Micro OfficeScan 11.0/XG (12.0) - Unauthenticated Information Disclosure",
       "description": "Trend Micro OfficeScan 11.0/XG (12.0) - Unauthenticated Information Disclosure",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/42893.txt"
-    }
-  ],
-  "CVE-2017-14537": [
-    {
-      "source": "exploitdb",
-      "name": "Trixbox 2.8.0.4 - 'lang' Path Traversal",
-      "description": "Trixbox 2.8.0.4 - 'lang' Path Traversal",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/49914.py"
-    },
-    {
-      "source": "nuclei",
-      "name": "Trixbox 2.8.0 - Path Traversal",
-      "description": "Trixbox 2.8.0.4 is susceptible to path traversal via the xajaxargs array parameter to /maint/index.php?packages or the lang parameter to /maint/modules/home/index.php.",
-      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2017/CVE-2017-14537.yaml"
-    }
-  ],
-  "CVE-2017-14535": [
-    {
-      "source": "exploitdb",
-      "name": "Trixbox 2.8.0.4 - 'lang' Unauthenticated Remote Code Execution (RCE)",
-      "description": "Trixbox 2.8.0.4 - 'lang' Unauthenticated Remote Code Execution (RCE)",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/49913.py"
-    },
-    {
-      "source": "nuclei",
-      "name": "Trixbox - 2.8.0.4 OS Command Injection",
-      "description": "Trixbox 2.8.0.4 is vulnerable to OS command injection via shell metacharacters in the lang parameter to /maint/modules/home/index.php.",
-      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2017/CVE-2017-14535.yaml"
     }
   ],
   "CVE-2017-20113": [
@@ -12752,17 +12752,25 @@
   "CVE-2017-9557": [
     {
       "source": "exploitdb",
-      "name": "EFS Easy Chat Server 3.1 - 'register.ghp' Unauthenticated Credential Disclosure",
-      "description": "EFS Easy Chat Server 3.1 - 'register.ghp' Unauthenticated Credential Disclosure",
+      "name": "EFS Software Easy Chat Server 3.1 - 'register.ghp' Unauthenticated Credential Disclosure",
+      "description": "EFS Software Easy Chat Server 3.1 - 'register.ghp' Unauthenticated Credential Disclosure",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/webapps/42153.py"
     }
   ],
   "CVE-2017-9543": [
     {
       "source": "exploitdb",
-      "name": "EFS Easy Chat Server 3.1 - 'registresult.htm' Unauthenticated Password Reset",
-      "description": "EFS Easy Chat Server 3.1 - 'registresult.htm' Unauthenticated Password Reset",
+      "name": "EFS Software Easy Chat Server 3.1 - 'registresult.htm' Unauthenticated Password Reset",
+      "description": "EFS Software Easy Chat Server 3.1 - 'registresult.htm' Unauthenticated Password Reset",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/webapps/42154.py"
+    }
+  ],
+  "CVE-2017-5496": [
+    {
+      "source": "exploitdb",
+      "name": "Flowerfire Sawmill Enterprise 8.7.9 - Authentication Bypass",
+      "description": "Flowerfire Sawmill Enterprise 8.7.9 - Authentication Bypass",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/webapps/41395.txt"
     }
   ],
   "CVE-2017-5151": [
@@ -12795,14 +12803,6 @@
       "name": "Quali CloudShell 7.1.0.6508 (Patch 6) - Authenticated Multiple Stored Cross-Site Scripting (XSS)",
       "description": "Quali CloudShell 7.1.0.6508 (Patch 6) - Authenticated Multiple Stored Cross-Site Scripting (XSS)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/webapps/42453.txt"
-    }
-  ],
-  "CVE-2017-5496": [
-    {
-      "source": "exploitdb",
-      "name": "Sawmill Enterprise 8.7.9 - Authentication Bypass",
-      "description": "Sawmill Enterprise 8.7.9 - Authentication Bypass",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/windows/webapps/41395.txt"
     }
   ],
   "CVE-2017-9415": [
