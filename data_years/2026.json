@@ -13,6 +13,26 @@
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-21589.yaml"
     }
   ],
+  "CVE-2026-18963": [
+    {
+      "source": "metasploit",
+      "name": "Keycloak Reset Credentials Flow Account Takeover",
+      "description": "Keycloak 26.7.0 and 26.7.1 ship a broken \"try another way\" credential selector\n          in the reset-credentials (Forgot Password) flow (CVE-2026-18963). When the\n          selector screen is shown it records a sticky note that is not scoped to the\n          current authenticator execution, so an attacker can drive the email reset\n          authenticator to success without ever presenting the token that Keycloak mailed\n          to the account owner. The flow then advances straight to the update-password\n          screen, which lets an unauthenticated attacker set a new password for any\n          account in a realm that has Forgot Password enabled. The issue is fixed in\n          26.7.2.\n\n          This module walks the reset-credentials flow for a chosen victim, reaches the\n          update-password screen without the emailed token, sets an attacker controlled\n          password, and then logs in with it to confirm the takeover.",
+      "file": "https://raw.githubusercontent.com/rapid7/metasploit-framework/refs/heads/master/modules/auxiliary/admin/http/keycloak_reset_credentials_ato.rb"
+    },
+    {
+      "source": "exploitdb",
+      "name": "Keycloak 26.7.2 - Unauthenticated Account Takeover",
+      "description": "Keycloak 26.7.2 - Unauthenticated Account Takeover",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/webapps/52699.py"
+    },
+    {
+      "source": "nuclei",
+      "name": "Keycloak < 26.7.2 - Unauthenticated Account Takeover via Reset-Credentials Bypass",
+      "description": "Keycloak versions prior to 26.7.2, 26.6.6, and 26.4.15 contain a flaw in the reset-credentials flow that allows an unauthenticated attacker to bypass email verification and take over any user account. Two bugs are chained: (1) the tryAnotherWay handler stores a generic \"true\" selector note not scoped to the execution ID, and (2) ResetCredentialEmail.action() calls context.success() without verifying ACTION_TOKEN_USER_ID.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-18963.yaml"
+    }
+  ],
   "CVE-2026-73571": [
     {
       "source": "metasploit",
@@ -123,6 +143,14 @@
       "name": "osTicket - Arbitrary File Read",
       "description": "Enhancesoft osTicket versions 1.18.x prior to 1.18.3 and 1.17.x prior to 1.17.7 contain an arbitrary file read vulnerability in the ticket PDF export functionality. A remote attacker can submit a ticket containing crafted rich-text HTML that includes PHP filter expressions which are insufficiently sanitized before being processed by the mPDF PDF generator during export. When the attacker exports the ticket to PDF, the generated PDF can embed the contents of attacker-selected files from the server filesystem as bitmap images, allowing disclosure of sensitive local files in the context of the osTicket application user. This issue is exploitable in default configurations where guests may create tickets and access ticket status, or where self-registration is enabled.\n",
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-22200.yaml"
+    }
+  ],
+  "CVE-2026-5006": [
+    {
+      "source": "metasploit",
+      "name": "HashiCorp Vault AppRole Templated Policy Metadata Slash Injection",
+      "description": "HashiCorp Vault and Vault Enterprise up to and including 2.0.3 fail to\n          sanitize path separators in identity metadata that is interpolated into\n          templated ACL policy paths (CVE-2026-5006, HCSEC-2026-32). When an AppRole\n          is granted a templated read policy such as\n          secret/data/{{identity.entity.aliases.<accessor>.metadata.scope}}/* together\n          with the common self-service capability to create/update its own secret-id,\n          a holder of a low privileged role_id and secret_id can mint a new secret-id\n          whose metadata.scope contains slashes. Logging in with that secret-id expands\n          the templated path across segment boundaries, granting read access to secrets\n          outside the intended scope without ever holding a root or admin token.\n\n          This module authenticates with a supplied (leaked) AppRole credential, mints a\n          secret-id carrying an attacker chosen scope, re-authenticates, and reads a\n          target KV v2 secret that the original credential could not reach.",
+      "file": "https://raw.githubusercontent.com/rapid7/metasploit-framework/refs/heads/master/modules/auxiliary/gather/vault_approle_metadata_slash_injection.rb"
     }
   ],
   "CVE-2026-3576": [
@@ -1567,20 +1595,20 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/linux/remote/52622.py"
     }
   ],
-  "CVE-2026-61876": [
-    {
-      "source": "exploitdb",
-      "name": "LuCI DHCPv6 - Lease Hostname Stored Cross-Site Scripting (XSS)",
-      "description": "LuCI DHCPv6 - Lease Hostname Stored Cross-Site Scripting (XSS)",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/dos/52637.py"
-    }
-  ],
   "CVE-2026-58058": [
     {
       "source": "exploitdb",
       "name": "Nmap 7.99 - 'ipv6_get_data_primitive' IPv6 Extension Header Integer Underflow (PoC)",
       "description": "Nmap 7.99 - 'ipv6_get_data_primitive' IPv6 Extension Header Integer Underflow (PoC)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/dos/52647.py"
+    }
+  ],
+  "CVE-2026-61876": [
+    {
+      "source": "exploitdb",
+      "name": "OpenWrt LuCI DHCPv6 - Lease Hostname Stored Cross-Site Scripting (XSS)",
+      "description": "OpenWrt LuCI DHCPv6 - Lease Hostname Stored Cross-Site Scripting (XSS)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/dos/52637.py"
     }
   ],
   "CVE-2026-35333": [
@@ -1685,6 +1713,14 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/local/52593.py"
     }
   ],
+  "CVE-2026-32746": [
+    {
+      "source": "exploitdb",
+      "name": "GNU telnetd 2.7 - Buffer Overflow",
+      "description": "GNU telnetd 2.7 - Buffer Overflow",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/remote/52556.py"
+    }
+  ],
   "CVE-2026-80428": [
     {
       "source": "exploitdb",
@@ -1753,14 +1789,6 @@
       "name": "strongSwan 5.9.13 - 'parse_attributes()' Unauthenticated libsimaka EAP-SIM/AKA Heap Buffer Overflow Crash (PoC)",
       "description": "strongSwan 5.9.13 - 'parse_attributes()' Unauthenticated libsimaka EAP-SIM/AKA Heap Buffer Overflow Crash (PoC)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/remote/52587.c"
-    }
-  ],
-  "CVE-2026-32746": [
-    {
-      "source": "exploitdb",
-      "name": "telnetd 2.7 - Buffer Overflow",
-      "description": "telnetd 2.7 - Buffer Overflow",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/remote/52556.py"
     }
   ],
   "CVE-2026-44403": [
@@ -1953,20 +1981,6 @@
       "name": "JUNG Smart Visu Server 1.1.1050 - Dos",
       "description": "JUNG Smart Visu Server 1.1.1050 - Dos",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/webapps/52536.py"
-    }
-  ],
-  "CVE-2026-18963": [
-    {
-      "source": "exploitdb",
-      "name": "Keycloak 26.7.2 - Unauthenticated Account Takeover",
-      "description": "Keycloak 26.7.2 - Unauthenticated Account Takeover",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/webapps/52699.py"
-    },
-    {
-      "source": "nuclei",
-      "name": "Keycloak < 26.7.2 - Unauthenticated Account Takeover via Reset-Credentials Bypass",
-      "description": "Keycloak versions prior to 26.7.2, 26.6.6, and 26.4.15 contain a flaw in the reset-credentials flow that allows an unauthenticated attacker to bypass email verification and take over any user account. Two bugs are chained: (1) the tryAnotherWay handler stores a generic \"true\" selector note not scoped to the execution ID, and (2) ResetCredentialEmail.action() calls context.success() without verifying ACTION_TOKEN_USER_ID.\n",
-      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-18963.yaml"
     }
   ],
   "CVE-2026-100885": [

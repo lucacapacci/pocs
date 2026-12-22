@@ -3650,6 +3650,62 @@
     "needs_cleanup": false,
     "actions": []
   },
+  "auxiliary_admin/http/keycloak_reset_credentials_ato": {
+    "name": "Keycloak Reset Credentials Flow Account Takeover",
+    "fullname": "auxiliary/admin/http/keycloak_reset_credentials_ato",
+    "aliases": [],
+    "rank": 300,
+    "disclosure_date": "2026-08-25",
+    "type": "auxiliary",
+    "author": [
+      "venexy <predator0x300@gmail.com>"
+    ],
+    "description": "Keycloak 26.7.0 and 26.7.1 ship a broken \"try another way\" credential selector\n          in the reset-credentials (Forgot Password) flow (CVE-2026-18963). When the\n          selector screen is shown it records a sticky note that is not scoped to the\n          current authenticator execution, so an attacker can drive the email reset\n          authenticator to success without ever presenting the token that Keycloak mailed\n          to the account owner. The flow then advances straight to the update-password\n          screen, which lets an unauthenticated attacker set a new password for any\n          account in a realm that has Forgot Password enabled. The issue is fixed in\n          26.7.2.\n\n          This module walks the reset-credentials flow for a chosen victim, reaches the\n          update-password screen without the emailed token, sets an attacker controlled\n          password, and then logs in with it to confirm the takeover.",
+    "references": [
+      "CVE-2026-18963",
+      "URL-https://www.keycloak.org/security"
+    ],
+    "platform": "",
+    "arch": "",
+    "rport": 8080,
+    "autofilter_ports": [
+      80,
+      8080,
+      443,
+      8000,
+      8888,
+      8880,
+      8008,
+      3000,
+      8443
+    ],
+    "autofilter_services": [
+      "http",
+      "https"
+    ],
+    "targets": null,
+    "mod_time": "2026-12-22 16:26:20 +0000",
+    "path": "/modules/auxiliary/admin/http/keycloak_reset_credentials_ato.rb",
+    "is_install_path": true,
+    "ref_name": "admin/http/keycloak_reset_credentials_ato",
+    "check": true,
+    "post_auth": false,
+    "default_credential": false,
+    "notes": {
+      "Stability": [
+        "crash-safe"
+      ],
+      "Reliability": [],
+      "SideEffects": [
+        "ioc-in-logs",
+        "account-lockouts",
+        "config-changes"
+      ]
+    },
+    "session_types": false,
+    "needs_cleanup": false,
+    "actions": []
+  },
   "auxiliary_admin/http/limesurvey_file_download": {
     "name": "Limesurvey Unauthenticated File Download",
     "fullname": "auxiliary/admin/http/limesurvey_file_download",
@@ -29799,6 +29855,60 @@
     "needs_cleanup": false,
     "actions": []
   },
+  "auxiliary_gather/vault_approle_metadata_slash_injection": {
+    "name": "HashiCorp Vault AppRole Templated Policy Metadata Slash Injection",
+    "fullname": "auxiliary/gather/vault_approle_metadata_slash_injection",
+    "aliases": [],
+    "rank": 300,
+    "disclosure_date": "2026-08-24",
+    "type": "auxiliary",
+    "author": [
+      "venexy <predator0x300@gmail.com>"
+    ],
+    "description": "HashiCorp Vault and Vault Enterprise up to and including 2.0.3 fail to\n          sanitize path separators in identity metadata that is interpolated into\n          templated ACL policy paths (CVE-2026-5006, HCSEC-2026-32). When an AppRole\n          is granted a templated read policy such as\n          secret/data/{{identity.entity.aliases.<accessor>.metadata.scope}}/* together\n          with the common self-service capability to create/update its own secret-id,\n          a holder of a low privileged role_id and secret_id can mint a new secret-id\n          whose metadata.scope contains slashes. Logging in with that secret-id expands\n          the templated path across segment boundaries, granting read access to secrets\n          outside the intended scope without ever holding a root or admin token.\n\n          This module authenticates with a supplied (leaked) AppRole credential, mints a\n          secret-id carrying an attacker chosen scope, re-authenticates, and reads a\n          target KV v2 secret that the original credential could not reach.",
+    "references": [
+      "CVE-2026-5006",
+      "URL-https://discuss.hashicorp.com/t/hcsec-2026-32-vault-vulnerable-to-privilege-escalation-via-slash-injection-in-templated-policy-paths"
+    ],
+    "platform": "",
+    "arch": "",
+    "rport": 8200,
+    "autofilter_ports": [
+      80,
+      8080,
+      443,
+      8000,
+      8888,
+      8880,
+      8008,
+      3000,
+      8443
+    ],
+    "autofilter_services": [
+      "http",
+      "https"
+    ],
+    "targets": null,
+    "mod_time": "2026-12-22 11:36:57 +0000",
+    "path": "/modules/auxiliary/gather/vault_approle_metadata_slash_injection.rb",
+    "is_install_path": true,
+    "ref_name": "gather/vault_approle_metadata_slash_injection",
+    "check": true,
+    "post_auth": false,
+    "default_credential": false,
+    "notes": {
+      "Stability": [
+        "crash-safe"
+      ],
+      "Reliability": [],
+      "SideEffects": [
+        "ioc-in-logs"
+      ]
+    },
+    "session_types": false,
+    "needs_cleanup": false,
+    "actions": []
+  },
   "auxiliary_gather/vbulletin_getindexablecontent_sqli": {
     "name": "vBulletin /ajax/api/content_infraction/getIndexableContent nodeid Parameter SQL Injection",
     "fullname": "auxiliary/gather/vbulletin_getindexablecontent_sqli",
@@ -31511,7 +31621,7 @@
     "autofilter_ports": [],
     "autofilter_services": [],
     "targets": null,
-    "mod_time": "2026-04-02 17:30:43 +0000",
+    "mod_time": "2026-12-20 17:31:32 +0000",
     "path": "/modules/auxiliary/scanner/db2/db2_version.rb",
     "is_install_path": true,
     "ref_name": "scanner/db2/db2_version",
@@ -97619,7 +97729,7 @@
     "targets": [
       "Exim 4.87 - 4.91"
     ],
-    "mod_time": "2026-04-22 11:57:34 +0000",
+    "mod_time": "2026-12-20 13:57:53 +0000",
     "path": "/modules/exploits/linux/local/exim4_deliver_message_priv_esc.rb",
     "is_install_path": true,
     "ref_name": "linux/local/exim4_deliver_message_priv_esc",
