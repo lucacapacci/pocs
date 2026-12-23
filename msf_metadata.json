@@ -2544,18 +2544,23 @@
     "type": "auxiliary",
     "author": [
       "Defused",
-      "sfewer-r7"
+      "sfewer-r7",
+      "Gwendal Guegniaud",
+      "Pouya Darabi"
     ],
-    "description": "This auxiliary module exploits an authentication bypass via path traversal vulnerability in the Fortinet\n          FortiWeb management interface to create a new local administrator user account. This vulnerability affects the\n          following versions:\n\n          * FortiWeb 8.0.0 through 8.0.1 (Patched in 8.0.2 and above)\n          * FortiWeb 7.6.0 through 7.6.4 (Patched in 7.6.5 and above)\n          * FortiWeb 7.4.0 through 7.4.9 (Patched in 7.4.10 and above)\n          * FortiWeb 7.2.0 through 7.2.11 (Patched in 7.2.12 and above)\n          * FortiWeb 7.0.0 through 7.0.11 (Patched in 7.0.12 and above)",
+    "description": "This module exploits path confusion in the Fortinet FortiWeb management interface\n          to create a local administrator. CVE-2025-64446 affects 8.0.0-8.0.1,\n          7.6.0-7.6.4, 7.4.0-7.4.9, 7.2.0-7.2.11, and 7.0.0-7.0.11.\n          CVE-2026-142383 bypasses the original fix and affects 8.0.2-8.0.5,\n          7.6.5-7.6.9, 7.4.10-7.4.13, and 7.2.12. The latter vulnerability is\n          fixed in 8.0.6, 7.6.10, 7.4.14, and 7.2.13. Unsupported 6.x firmware\n          can also expose the original bypass. The check reads protected system\n          information without creating an account.",
     "references": [
       "CVE-2025-64446",
+      "CVE-2026-142383",
       "EDB-52495",
       "EDB-52502",
       "URL-https://x.com/defusedcyber/status/1975242250373517373",
       "URL-https://github.com/watchtowrlabs/watchTowr-vs-Fortiweb-AuthBypass",
       "URL-https://www.pwndefend.com/2025/11/13/suspected-fortinet-zero-day-exploited-in-the-wild/",
       "URL-https://www.rapid7.com/blog/post/etr-critical-vulnerability-in-fortinet-fortiweb-exploited-in-the-wild/",
-      "URL-https://www.fortiguard.com/psirt/FG-IR-25-910"
+      "URL-https://www.fortiguard.com/psirt/FG-IR-25-910",
+      "URL-https://fortiguard.fortinet.com/psirt/FG-IR-26-280",
+      "URL-https://github.com/pouyadarabi/CVE-2026-142383"
     ],
     "platform": "",
     "arch": "",
@@ -2576,7 +2581,7 @@
       "https"
     ],
     "targets": null,
-    "mod_time": "2026-06-02 10:32:30 +0000",
+    "mod_time": "2026-12-16 17:42:56 +0000",
     "path": "/modules/auxiliary/admin/http/fortinet_fortiweb_create_admin.rb",
     "is_install_path": true,
     "ref_name": "admin/http/fortinet_fortiweb_create_admin",
@@ -2589,10 +2594,12 @@
       ],
       "Reliability": [],
       "SideEffects": [
-        "ioc-in-logs"
+        "ioc-in-logs",
+        "config-changes"
       ],
       "RelatedModules": [
-        "exploit/linux/http/fortinet_fortiweb_rce"
+        "exploit/linux/http/fortinet_fortiweb_rce",
+        "exploit/linux/http/fortinet_fortiweb_wvs_rce"
       ]
     },
     "session_types": false,
@@ -6140,7 +6147,7 @@
       "https"
     ],
     "targets": null,
-    "mod_time": "2026-04-02 17:30:43 +0000",
+    "mod_time": "2026-12-08 00:54:15 +0000",
     "path": "/modules/auxiliary/admin/http/typo3_winstaller_default_enc_keys.rb",
     "is_install_path": true,
     "ref_name": "admin/http/typo3_winstaller_default_enc_keys",
@@ -12274,6 +12281,90 @@
     "needs_cleanup": false,
     "actions": []
   },
+  "auxiliary_admin/smtp/zimbra_ical_calendar_forgery": {
+    "name": "Zimbra iCalendar Sender Authorization Failures",
+    "fullname": "auxiliary/admin/smtp/zimbra_ical_calendar_forgery",
+    "aliases": [],
+    "rank": 300,
+    "disclosure_date": null,
+    "type": "auxiliary",
+    "author": [
+      "Crypto-Cat"
+    ],
+    "description": "Zimbra processes iCalendar MIME parts while delivering email. Three\n          affected paths fail to bind the message sender to the organizer or\n          attendee named inside the component.\n\n          PHANTOM_INJECT sends a fresh REQUEST under an attacker-selected organizer.\n          With automatic invitation insertion enabled, this creates a Calendar item\n          and optional reminder in the target mailbox. RSVP_FORGE sends a REPLY that\n          changes another attendee's participation status in the organizer's event.\n          CANCEL_MODIFY sends a current or newer CANCEL to move an attendee's event\n          to Trash, or a REQUEST to replace its meeting details.\n\n          All actions use the distinct MAILFROM value as both the RFC sender and SMTP\n          envelope sender. Optional owner-authorized SOAP checks inspect the resulting\n          Calendar state. Cancellation and RSVP changes are reported as observations\n          because they cannot be attributed to the submitted message from state alone.\n          The module was tested on\n          Zimbra 10.1.16, 10.1.21, 10.1.22, and 10.1.23. The introduced and fixed releases\n          are unknown.",
+    "references": [
+      "CVE-2026-93627",
+      "CVE-2026-93628",
+      "CVE-2026-93629",
+      "URL-https://www.rapid7.com/blog/post/ve-calendar-forgery-and-stored-xss-in-zimbra-part-2/",
+      "URL-https://github.com/jburgess-r7/zimbra-vulnerability-tracker/blob/main/vulnerabilities/CVE-2026-93627.md",
+      "URL-https://github.com/jburgess-r7/zimbra-vulnerability-tracker/blob/main/vulnerabilities/CVE-2026-93628.md",
+      "URL-https://github.com/jburgess-r7/zimbra-vulnerability-tracker/blob/main/vulnerabilities/CVE-2026-93629.md"
+    ],
+    "platform": "",
+    "arch": "",
+    "rport": 25,
+    "autofilter_ports": [
+      80,
+      8080,
+      443,
+      8000,
+      8888,
+      8880,
+      8008,
+      3000,
+      8443,
+      25,
+      465,
+      587,
+      2525,
+      25025,
+      25000
+    ],
+    "autofilter_services": [
+      "http",
+      "https",
+      "smtp",
+      "smtps"
+    ],
+    "targets": null,
+    "mod_time": "2026-12-23 11:11:37 +0000",
+    "path": "/modules/auxiliary/admin/smtp/zimbra_ical_calendar_forgery.rb",
+    "is_install_path": true,
+    "ref_name": "admin/smtp/zimbra_ical_calendar_forgery",
+    "check": true,
+    "post_auth": false,
+    "default_credential": false,
+    "notes": {
+      "Stability": [
+        "crash-safe"
+      ],
+      "Reliability": [
+        "event-dependent"
+      ],
+      "SideEffects": [
+        "ioc-in-logs",
+        "artifacts-on-disk",
+        "screen-effects"
+      ]
+    },
+    "session_types": false,
+    "needs_cleanup": false,
+    "actions": [
+      {
+        "name": "CANCEL_MODIFY",
+        "description": "Cancel or replace an existing attendee event"
+      },
+      {
+        "name": "PHANTOM_INJECT",
+        "description": "Create a meeting under an attacker-selected organizer"
+      },
+      {
+        "name": "RSVP_FORGE",
+        "description": "Forge an attendee response in an existing organizer event"
+      }
+    ]
+  },
   "auxiliary_admin/sunrpc/solaris_kcms_readfile": {
     "name": "Solaris KCMS + TTDB Arbitrary File Read",
     "fullname": "auxiliary/admin/sunrpc/solaris_kcms_readfile",
@@ -12741,6 +12832,66 @@
       {
         "name": "Run",
         "description": "Generate vSphere session cookie"
+      }
+    ]
+  },
+  "auxiliary_admin/vmware/vcenter_ldap_sasl_auth_bypass": {
+    "name": "VMware vCenter Server LDAP SASL Authentication Bypass (CVE-2026-123903)",
+    "fullname": "auxiliary/admin/vmware/vcenter_ldap_sasl_auth_bypass",
+    "aliases": [],
+    "rank": 300,
+    "disclosure_date": "2026-11-24",
+    "type": "auxiliary",
+    "author": [
+      "mochazz",
+      "Qi Qin",
+      "VulTeam",
+      "XGTP",
+      "dinosn",
+      "bwatters-r7"
+    ],
+    "description": "This module exploits a failed LDAP SASL SRP bind that leaves the claimed\n          identity's access information on a vmdir connection. A read-only proof\n          compares protected directory reads before and after an invalid SRP proof.\n          The ADD_ADMIN action creates an SSO account and adds it to Administrators.\n          DELETE_CREDS removes that account after verification and skips credential\n          database storage. ADD_ADMIN sends the new password during account creation\n          and verification. Use SSL true and RPORT 636 for LDAPS; the current LDAP\n          client encrypts the connection without verifying the server certificate.\n          VMware fixes the affected vCenter branches in 8.0 U3m, 9.0.2.0300, and 9.1.2.",
+    "references": [
+      "CVE-2026-123903",
+      "URL-https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39626",
+      "URL-https://github.com/dinosn/CVE-2026-123903/tree/05b907aea84ea7179dbda772a009e255bbc11a43"
+    ],
+    "platform": "",
+    "arch": "",
+    "rport": 389,
+    "autofilter_ports": [],
+    "autofilter_services": [],
+    "targets": null,
+    "mod_time": "2026-12-23 08:38:09 +0000",
+    "path": "/modules/auxiliary/admin/vmware/vcenter_ldap_sasl_auth_bypass.rb",
+    "is_install_path": true,
+    "ref_name": "admin/vmware/vcenter_ldap_sasl_auth_bypass",
+    "check": true,
+    "post_auth": false,
+    "default_credential": false,
+    "notes": {
+      "Stability": [
+        "crash-safe"
+      ],
+      "SideEffects": [
+        "ioc-in-logs",
+        "config-changes",
+        "account-lockouts"
+      ],
+      "Reliability": [
+        "repeatable-session"
+      ]
+    },
+    "session_types": false,
+    "needs_cleanup": false,
+    "actions": [
+      {
+        "name": "ADD_ADMIN",
+        "description": "Create and verify an SSO administrator account"
+      },
+      {
+        "name": "PROVE",
+        "description": "Verify elevated directory access after a rejected SASL bind"
       }
     ]
   },
@@ -15358,7 +15509,7 @@
       "https"
     ],
     "targets": null,
-    "mod_time": "2026-12-05 15:15:56 +0000",
+    "mod_time": "2026-12-23 20:55:08 +0000",
     "path": "/modules/auxiliary/dos/http/f5_bigip_apm_max_sessions.rb",
     "is_install_path": true,
     "ref_name": "dos/http/f5_bigip_apm_max_sessions",
@@ -21515,7 +21666,7 @@
     "autofilter_ports": [],
     "autofilter_services": [],
     "targets": null,
-    "mod_time": "2026-03-11 21:31:08 +0000",
+    "mod_time": "2026-12-08 15:54:59 +0000",
     "path": "/modules/auxiliary/gather/apple_safari_ftp_url_cookie_theft.rb",
     "is_install_path": true,
     "ref_name": "gather/apple_safari_ftp_url_cookie_theft",
@@ -65789,7 +65940,7 @@
     "author": [
       "jheysel-r7"
     ],
-    "description": "This module supports running an HTTP server which validates credentials, and\n          then attempts to execute a relay attack against an LDAP server on the\n          configured RHOSTS hosts.\n\n          It is not possible to relay NTLMv2 to LDAP due to the Message Integrity Check\n          (MIC). As a result, this will only work with NTLMv1. The module takes care of\n          removing the relevant flags to bypass signing.\n\n          If the relay succeeds, an LDAP session to the target will be created. This can\n          be used by any modules that support LDAP sessions, like `admin/ldap/rbcd` or\n          `auxiliary/gather/ldap_query`.\n\n          Supports LDAP and captures NTLMv1 as well as NTLMv2 hashes.",
+    "description": "This module supports running an HTTP server which validates credentials, and\n          then attempts to execute a relay attack against an LDAP server on the\n          configured RHOSTS hosts.\n\n          Supports relaying NTLMv1 and NTLMv2. NTLMv2 clients must not request NTLM\n          signing or sealing, since removing those flags invalidates the Message\n          Integrity Check (MIC). NTLMv1 signing flags are removed automatically.\n          Targets must not require LDAP signing.\n\n          If the relay succeeds, an LDAP session to the target will be created. This can\n          be used by any modules that support LDAP sessions, like `admin/ldap/rbcd` or\n          `auxiliary/gather/ldap_query`.\n\n          Supports LDAP and captures NTLMv1 as well as NTLMv2 hashes.",
     "references": [],
     "platform": "",
     "arch": "",
@@ -65797,7 +65948,7 @@
     "autofilter_ports": [],
     "autofilter_services": [],
     "targets": null,
-    "mod_time": "2026-04-02 13:39:02 +0000",
+    "mod_time": "2026-09-30 14:06:46 +0000",
     "path": "/modules/auxiliary/server/relay/http_to_ldap.rb",
     "is_install_path": true,
     "ref_name": "server/relay/http_to_ldap",
@@ -80090,7 +80241,7 @@
       "FortiWeb 8.x",
       "FortiWeb 7.x and 6.x"
     ],
-    "mod_time": "2026-06-02 10:32:30 +0000",
+    "mod_time": "2026-12-16 17:42:56 +0000",
     "path": "/modules/exploits/linux/http/fortinet_fortiweb_rce.rb",
     "is_install_path": true,
     "ref_name": "linux/http/fortinet_fortiweb_rce",
@@ -80108,11 +80259,83 @@
         "ioc-in-logs"
       ],
       "RelatedModules": [
-        "auxiliary/admin/http/fortinet_fortiweb_create_admin"
+        "auxiliary/admin/http/fortinet_fortiweb_create_admin",
+        "exploit/linux/http/fortinet_fortiweb_wvs_rce"
       ]
     },
     "session_types": false,
     "needs_cleanup": null
+  },
+  "exploit_linux/http/fortinet_fortiweb_wvs_rce": {
+    "name": "Fortinet FortiWeb WVS History Command Injection",
+    "fullname": "exploit/linux/http/fortinet_fortiweb_wvs_rce",
+    "aliases": [],
+    "rank": 600,
+    "disclosure_date": "2026-03-10",
+    "type": "exploit",
+    "author": [
+      "Loic Pantano",
+      "Gwendal Guegniaud",
+      "Pouya Darabi",
+      "bwatters-r7"
+    ],
+    "description": "This module chains the FortiWeb management API authentication bypass\n          CVE-2026-142383 (or CVE-2025-64446 on older releases) with an OS command\n          injection in the web vulnerability scanner's history-delete endpoint.\n          It creates a temporary administrator, logs in, and executes a Unix\n          command payload as root. Cleanup removes the temporary account and\n          Python bootstrap. The appliance must provide curl and a Python 3\n          interpreter named python. No existing scan history is required.\n\n          The observed WVS command injection and fixed-release behavior strongly\n          support attribution to CVE-2025-66178. The advisory lists 8.0.0-8.0.2,\n          7.6.0-7.6.6, 7.4.0-7.4.11, 7.2.0-7.2.12, and 7.0.0-7.0.12 as\n          affected. The complete chain has been tested on the unmodified 7.6.5\n          build1080 and 8.0.1 build0047 Hyper-V appliances. The history command\n          injection was verified fixed on 8.0.3 build0086; a static comparison\n          of that build's CGI has not been obtained.",
+    "references": [
+      "CVE-2025-66178",
+      "CVE-2026-142383",
+      "CVE-2025-64446",
+      "URL-https://fortiguard.fortinet.com/psirt/FG-IR-26-088",
+      "URL-https://fortiguard.fortinet.com/psirt/FG-IR-26-280",
+      "URL-https://www.fortiguard.com/psirt/FG-IR-25-910",
+      "URL-https://github.com/pouyadarabi/CVE-2026-142383"
+    ],
+    "platform": "Unix",
+    "arch": "cmd",
+    "rport": 443,
+    "autofilter_ports": [
+      80,
+      8080,
+      443,
+      8000,
+      8888,
+      8880,
+      8008,
+      3000,
+      8443
+    ],
+    "autofilter_services": [
+      "http",
+      "https"
+    ],
+    "targets": [
+      "FortiWeb 7.x and 8.x Unix Command"
+    ],
+    "mod_time": "2026-12-21 17:45:28 +0000",
+    "path": "/modules/exploits/linux/http/fortinet_fortiweb_wvs_rce.rb",
+    "is_install_path": true,
+    "ref_name": "linux/http/fortinet_fortiweb_wvs_rce",
+    "check": true,
+    "post_auth": false,
+    "default_credential": false,
+    "notes": {
+      "Stability": [
+        "crash-safe"
+      ],
+      "SideEffects": [
+        "ioc-in-logs",
+        "artifacts-on-disk",
+        "config-changes"
+      ],
+      "Reliability": [
+        "repeatable-session"
+      ],
+      "RelatedModules": [
+        "auxiliary/admin/http/fortinet_fortiweb_create_admin",
+        "exploit/linux/http/fortinet_fortiweb_rce"
+      ]
+    },
+    "session_types": false,
+    "needs_cleanup": true
   },
   "exploit_linux/http/fritzbox_echo_exec": {
     "name": "Fritz!Box Webcm Unauthenticated Command Injection",
@@ -105334,7 +105557,7 @@
       "Unix In-Memory",
       "Linux Dropper"
     ],
-    "mod_time": "2026-05-14 11:43:36 +0000",
+    "mod_time": "2026-12-08 15:52:41 +0000",
     "path": "/modules/exploits/linux/snmp/awind_snmp_exec.rb",
     "is_install_path": true,
     "ref_name": "linux/snmp/awind_snmp_exec",

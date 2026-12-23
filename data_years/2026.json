@@ -13,6 +13,26 @@
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-21589.yaml"
     }
   ],
+  "CVE-2026-142383": [
+    {
+      "source": "metasploit",
+      "name": "Fortinet FortiWeb create new local admin",
+      "description": "This module exploits path confusion in the Fortinet FortiWeb management interface\n          to create a local administrator. CVE-2025-64446 affects 8.0.0-8.0.1,\n          7.6.0-7.6.4, 7.4.0-7.4.9, 7.2.0-7.2.11, and 7.0.0-7.0.11.\n          CVE-2026-142383 bypasses the original fix and affects 8.0.2-8.0.5,\n          7.6.5-7.6.9, 7.4.10-7.4.13, and 7.2.12. The latter vulnerability is\n          fixed in 8.0.6, 7.6.10, 7.4.14, and 7.2.13. Unsupported 6.x firmware\n          can also expose the original bypass. The check reads protected system\n          information without creating an account.",
+      "file": "https://raw.githubusercontent.com/rapid7/metasploit-framework/refs/heads/master/modules/auxiliary/admin/http/fortinet_fortiweb_create_admin.rb"
+    },
+    {
+      "source": "metasploit",
+      "name": "Fortinet FortiWeb WVS History Command Injection",
+      "description": "This module chains the FortiWeb management API authentication bypass\n          CVE-2026-142383 (or CVE-2025-64446 on older releases) with an OS command\n          injection in the web vulnerability scanner's history-delete endpoint.\n          It creates a temporary administrator, logs in, and executes a Unix\n          command payload as root. Cleanup removes the temporary account and\n          Python bootstrap. The appliance must provide curl and a Python 3\n          interpreter named python. No existing scan history is required.\n\n          The observed WVS command injection and fixed-release behavior strongly\n          support attribution to CVE-2025-66178. The advisory lists 8.0.0-8.0.2,\n          7.6.0-7.6.6, 7.4.0-7.4.11, 7.2.0-7.2.12, and 7.0.0-7.0.12 as\n          affected. The complete chain has been tested on the unmodified 7.6.5\n          build1080 and 8.0.1 build0047 Hyper-V appliances. The history command\n          injection was verified fixed on 8.0.3 build0086; a static comparison\n          of that build's CGI has not been obtained.",
+      "file": "https://raw.githubusercontent.com/rapid7/metasploit-framework/refs/heads/master/modules/exploits/linux/http/fortinet_fortiweb_wvs_rce.rb"
+    },
+    {
+      "source": "nuclei",
+      "name": "Fortinet FortiWeb - Unauthenticated Administrator API Access",
+      "description": "Fortinet FortiWeb 7.2.12, 7.4.10 through 7.4.13, 7.6.5 through 7.6.9, and 8.0.2 through 8.0.5 allow an unauthenticated client to bypass the GUI API authentication guard through path confusion and forged request headers.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-142383.yaml"
+    }
+  ],
   "CVE-2026-18963": [
     {
       "source": "metasploit",
@@ -63,6 +83,44 @@
       "name": "Cisco Catalyst SD-WAN Controller vHub Authentication Bypass",
       "description": "This module exploits an authentication bypass vulnerability (CVE-2026-20182)\n          in the Cisco Catalyst SD-WAN Controller. The vdaemon DTLS control-plane\n          service performs no certificate or credential verification for connecting peers\n          that claim to be a vHub (device type 2). The vbond_proc_challenge_ack() function\n          implements device-type-specific verification through a series of conditional\n          blocks, but contains no code path for device type 2 (vHub). After a DTLS\n          handshake using any self-signed certificate, an attacker sends a CHALLENGE_ACK\n          (msg_type=9) with the vHub device type encoded in the protocol header. The\n          function falls through all verification checks and unconditionally sets\n          peer->authenticated = 1.\n\n          This module leverages the authentication bypass to inject an attacker-controlled\n          SSH public key into the vmanage-admin user's authorized_keys file via a\n          VMANAGE_TO_PEER message (msg_type=14), providing persistent SSH access to the\n          controller over the NETCONF service (TCP port 830).\n\n          Affected versions: Cisco Catalyst SD-WAN Controller 20.12.6.1 and earlier.\n          Consult Cisco's security advisory for a complete list of affected versions\n          and patches.",
       "file": "https://raw.githubusercontent.com/rapid7/metasploit-framework/refs/heads/master/modules/auxiliary/admin/networking/cisco_sdwan_vhub_auth_bypass.rb"
+    }
+  ],
+  "CVE-2026-93627": [
+    {
+      "source": "metasploit",
+      "name": "Zimbra iCalendar Sender Authorization Failures",
+      "description": "Zimbra processes iCalendar MIME parts while delivering email. Three\n          affected paths fail to bind the message sender to the organizer or\n          attendee named inside the component.\n\n          PHANTOM_INJECT sends a fresh REQUEST under an attacker-selected organizer.\n          With automatic invitation insertion enabled, this creates a Calendar item\n          and optional reminder in the target mailbox. RSVP_FORGE sends a REPLY that\n          changes another attendee's participation status in the organizer's event.\n          CANCEL_MODIFY sends a current or newer CANCEL to move an attendee's event\n          to Trash, or a REQUEST to replace its meeting details.\n\n          All actions use the distinct MAILFROM value as both the RFC sender and SMTP\n          envelope sender. Optional owner-authorized SOAP checks inspect the resulting\n          Calendar state. Cancellation and RSVP changes are reported as observations\n          because they cannot be attributed to the submitted message from state alone.\n          The module was tested on\n          Zimbra 10.1.16, 10.1.21, 10.1.22, and 10.1.23. The introduced and fixed releases\n          are unknown.",
+      "file": "https://raw.githubusercontent.com/rapid7/metasploit-framework/refs/heads/master/modules/auxiliary/admin/smtp/zimbra_ical_calendar_forgery.rb"
+    }
+  ],
+  "CVE-2026-93628": [
+    {
+      "source": "metasploit",
+      "name": "Zimbra iCalendar Sender Authorization Failures",
+      "description": "Zimbra processes iCalendar MIME parts while delivering email. Three\n          affected paths fail to bind the message sender to the organizer or\n          attendee named inside the component.\n\n          PHANTOM_INJECT sends a fresh REQUEST under an attacker-selected organizer.\n          With automatic invitation insertion enabled, this creates a Calendar item\n          and optional reminder in the target mailbox. RSVP_FORGE sends a REPLY that\n          changes another attendee's participation status in the organizer's event.\n          CANCEL_MODIFY sends a current or newer CANCEL to move an attendee's event\n          to Trash, or a REQUEST to replace its meeting details.\n\n          All actions use the distinct MAILFROM value as both the RFC sender and SMTP\n          envelope sender. Optional owner-authorized SOAP checks inspect the resulting\n          Calendar state. Cancellation and RSVP changes are reported as observations\n          because they cannot be attributed to the submitted message from state alone.\n          The module was tested on\n          Zimbra 10.1.16, 10.1.21, 10.1.22, and 10.1.23. The introduced and fixed releases\n          are unknown.",
+      "file": "https://raw.githubusercontent.com/rapid7/metasploit-framework/refs/heads/master/modules/auxiliary/admin/smtp/zimbra_ical_calendar_forgery.rb"
+    }
+  ],
+  "CVE-2026-93629": [
+    {
+      "source": "metasploit",
+      "name": "Zimbra iCalendar Sender Authorization Failures",
+      "description": "Zimbra processes iCalendar MIME parts while delivering email. Three\n          affected paths fail to bind the message sender to the organizer or\n          attendee named inside the component.\n\n          PHANTOM_INJECT sends a fresh REQUEST under an attacker-selected organizer.\n          With automatic invitation insertion enabled, this creates a Calendar item\n          and optional reminder in the target mailbox. RSVP_FORGE sends a REPLY that\n          changes another attendee's participation status in the organizer's event.\n          CANCEL_MODIFY sends a current or newer CANCEL to move an attendee's event\n          to Trash, or a REQUEST to replace its meeting details.\n\n          All actions use the distinct MAILFROM value as both the RFC sender and SMTP\n          envelope sender. Optional owner-authorized SOAP checks inspect the resulting\n          Calendar state. Cancellation and RSVP changes are reported as observations\n          because they cannot be attributed to the submitted message from state alone.\n          The module was tested on\n          Zimbra 10.1.16, 10.1.21, 10.1.22, and 10.1.23. The introduced and fixed releases\n          are unknown.",
+      "file": "https://raw.githubusercontent.com/rapid7/metasploit-framework/refs/heads/master/modules/auxiliary/admin/smtp/zimbra_ical_calendar_forgery.rb"
+    }
+  ],
+  "CVE-2026-123903": [
+    {
+      "source": "metasploit",
+      "name": "VMware vCenter Server LDAP SASL Authentication Bypass (CVE-2026-123903)",
+      "description": "This module exploits a failed LDAP SASL SRP bind that leaves the claimed\n          identity's access information on a vmdir connection. A read-only proof\n          compares protected directory reads before and after an invalid SRP proof.\n          The ADD_ADMIN action creates an SSO account and adds it to Administrators.\n          DELETE_CREDS removes that account after verification and skips credential\n          database storage. ADD_ADMIN sends the new password during account creation\n          and verification. Use SSL true and RPORT 636 for LDAPS; the current LDAP\n          client encrypts the connection without verifying the server certificate.\n          VMware fixes the affected vCenter branches in 8.0 U3m, 9.0.2.0300, and 9.1.2.",
+      "file": "https://raw.githubusercontent.com/rapid7/metasploit-framework/refs/heads/master/modules/auxiliary/admin/vmware/vcenter_ldap_sasl_auth_bypass.rb"
+    },
+    {
+      "source": "nuclei",
+      "name": "VMware vCenter - Authentication Bypass",
+      "description": "VMware vCenter contains an authentication bypass vulnerability in the VMware Directory Service, letting attackers bypass authentication, exploit requires no special privileges.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-123903.yaml"
     }
   ],
   "CVE-2026-123890": [
@@ -1946,8 +2004,8 @@
   "CVE-2026-33641": [
     {
       "source": "exploitdb",
-      "name": "glances 4.5.2 - Command Injection",
-      "description": "glances 4.5.2 - Command Injection",
+      "name": "Glances 4.5.2 - Command Injection",
+      "description": "Glances 4.5.2 - Command Injection",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/webapps/52559.py"
     }
   ],
@@ -3701,14 +3759,6 @@
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-123807.yaml"
     }
   ],
-  "CVE-2026-123903": [
-    {
-      "source": "nuclei",
-      "name": "VMware vCenter - Authentication Bypass",
-      "description": "VMware vCenter contains an authentication bypass vulnerability in the VMware Directory Service, letting attackers bypass authentication, exploit requires no special privileges.\n",
-      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-123903.yaml"
-    }
-  ],
   "CVE-2026-12394": [
     {
       "source": "nuclei",
@@ -4187,14 +4237,6 @@
       "name": "ONLYOFFICE Workspace - Command Injection",
       "description": "ONLYOFFICE Workspace <= 12.8 on Mono contains a command injection caused by lack of ViewState integrity validation on the authentication page, letting unauthenticated remote attackers execute arbitrary commands with service account privileges.\n",
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-142119.yaml"
-    }
-  ],
-  "CVE-2026-142383": [
-    {
-      "source": "nuclei",
-      "name": "Fortinet FortiWeb - Unauthenticated Administrator API Access",
-      "description": "Fortinet FortiWeb 7.2.12, 7.4.10 through 7.4.13, 7.6.5 through 7.6.9, and 8.0.2 through 8.0.5 allow an unauthenticated client to bypass the GUI API authentication guard through path confusion and forged request headers.\n",
-      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-142383.yaml"
     }
   ],
   "CVE-2026-142640": [
