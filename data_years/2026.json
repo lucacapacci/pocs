@@ -2693,6 +2693,14 @@
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-0920.yaml"
     }
   ],
+  "CVE-2026-100382": [
+    {
+      "source": "nuclei",
+      "name": "Wikimedia Foundation Mediawiki - ExternalData Extension - OS Command Injection",
+      "description": "Wikimedia MediaWiki's ExternalData Extension before 3.7 contains an OS command injection vulnerability due to improper neutralization of special elements in OS commands. The #get_program_data parser function uses a case-sensitive override check that can be bypassed by supplying Command= (capital C) instead of command=, allowing attacker-controlled values to reach EDConnectorExe which executes them via Shell::command(). The action=parse API endpoint requires only the read permission, granted to anonymous users by default.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-100382.yaml"
+    }
+  ],
   "CVE-2026-100397": [
     {
       "source": "nuclei",
@@ -2899,6 +2907,14 @@
       "name": "IBM Langflow OSS - Remote Code Execution",
       "description": "IBM Langflow OSS 1.0.0 through 1.12.4 contains a remote code execution caused by improper neutralization of code in eval/exec, letting remote authenticated attackers execute arbitrary code.\n",
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-107328.yaml"
+    }
+  ],
+  "CVE-2026-10750": [
+    {
+      "source": "nuclei",
+      "name": "Royal MCP WordPress - Broken Access Control",
+      "description": "Royal MCP WordPress plugin versions before 1.4.26 have broken access control. Missing capability checks after token authentication let authenticated low-privileged users read private content, enumerate users, and modify others' content.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-10750.yaml"
     }
   ],
   "CVE-2026-107654": [
@@ -4253,6 +4269,14 @@
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-147791.yaml"
     }
   ],
+  "CVE-2026-14849": [
+    {
+      "source": "nuclei",
+      "name": "Paid Membership Subscriptions WordPress - Information Disclosure",
+      "description": "Paid Membership Subscriptions WordPress plugin < 3.0.7 contains an information disclosure caused by unprotected export files in predictable upload locations, letting unauthenticated users download sensitive member and payment data, exploit requires presence of export files.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-14849.yaml"
+    }
+  ],
   "CVE-2026-14870": [
     {
       "source": "nuclei",
@@ -4515,6 +4539,14 @@
       "name": "Tutor LMS < 4.0.6 - Unauthenticated Arbitrary PHP Function Invocation",
       "description": "Tutor LMS WordPress plugin < 4.0.6 contains a template injection caused by insufficient prevention of request data overwriting internal variables during template rendering, letting unauthenticated attackers invoke arbitrary zero-argument PHP functions and receive their output.\n",
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-19092.yaml"
+    }
+  ],
+  "CVE-2026-19251": [
+    {
+      "source": "nuclei",
+      "name": "Ultimate Member WordPress - Information Disclosure",
+      "description": "Ultimate Member WordPress plugin before 2.13.0 has an information disclosure flaw. It lacks approval and privacy checks on profile activity comments, so unauthenticated visitors can read unapproved comments.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-19251.yaml"
     }
   ],
   "CVE-2026-19264": [
@@ -7805,6 +7837,14 @@
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-69085.yaml"
     }
   ],
+  "CVE-2026-69157": [
+    {
+      "source": "nuclei",
+      "name": "Atomic Server - Broken Access Control",
+      "description": "Atomic Server 0.29.0 to 0.40.2 contains a broken access control vulnerability caused by an unauthenticated request with attacker-controlled public key in /setup invite, letting attackers create Agents with write access to the entire Drive, exploit requires fresh unclaimed deployment.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-69157.yaml"
+    }
+  ],
   "CVE-2026-69251": [
     {
       "source": "nuclei",
@@ -8715,6 +8755,14 @@
       "name": "Rejetto HTTP File Server 2.4.x - Template Injection",
       "description": "Rejetto HTTP File Server (HFS) 2.4.x inserts the multipart upload filename into the server-side template symbol map as %item-resource% without escaping. A filename containing the literal %item-resource% is substituted a second time by the sequential global replacement in xtpl(), allowing a :} sequence to terminate the quoting region so a following {.exec|...} macro is executed as an operating-system command. An unauthenticated attacker achieves remote code execution with a single request.\n",
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-97359.yaml"
+    }
+  ],
+  "CVE-2026-97875": [
+    {
+      "source": "nuclei",
+      "name": "Rojo < 7.7.0 - DNS Rebinding via Local API",
+      "description": "Rojo before 7.7.0 does not validate Host and Origin headers on its local development server, allowing a malicious webpage to reach the unauthenticated sync API through DNS rebinding and read or modify project files or launch local programs.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-97875.yaml"
     }
   ],
   "CVE-2026-9833": [
