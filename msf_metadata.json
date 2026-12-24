@@ -7887,7 +7887,7 @@
     "autofilter_ports": [],
     "autofilter_services": [],
     "targets": null,
-    "mod_time": "2025-05-28 09:23:36 +0000",
+    "mod_time": "2026-12-22 22:49:45 +0000",
     "path": "/modules/auxiliary/admin/ldap/vmware_vcenter_vmdir_auth_bypass.rb",
     "is_install_path": true,
     "ref_name": "admin/ldap/vmware_vcenter_vmdir_auth_bypass",
@@ -33160,6 +33160,61 @@
     "post_auth": false,
     "default_credential": false,
     "notes": {},
+    "session_types": false,
+    "needs_cleanup": false,
+    "actions": []
+  },
+  "auxiliary_scanner/garak/garak_flowise": {
+    "name": "Garak Flowise Target Discovery",
+    "fullname": "auxiliary/scanner/garak/garak_flowise",
+    "aliases": [],
+    "rank": 300,
+    "disclosure_date": null,
+    "type": "auxiliary",
+    "author": [
+      "Vyankatesh Rohokale"
+    ],
+    "description": "Identifies Flowise using its unauthenticated ping and version\n          endpoints, then lists the saved flows through its API. Reports flow\n          IDs, names, types and prediction endpoints for use with the garak\n          integration module, and saves credential-free garak REST generator\n          configurations. Listing flows requires an API key with permission to\n          view flows; a flow that is protected by its own API key also needs\n          that key when garak runs it. This scanner does not run flows, submit\n          prompts, or verify generation behavior or vulnerabilities.",
+    "references": [
+      "URL-https://docs.flowiseai.com/api-reference/chatflows",
+      "URL-https://docs.flowiseai.com/api-reference/prediction",
+      "URL-https://github.com/NVIDIA/garak/blob/main/garak/generators/rest.py"
+    ],
+    "platform": "",
+    "arch": "",
+    "rport": 3000,
+    "autofilter_ports": [
+      80,
+      8080,
+      443,
+      8000,
+      8888,
+      8880,
+      8008,
+      3000,
+      8443
+    ],
+    "autofilter_services": [
+      "http",
+      "https"
+    ],
+    "targets": null,
+    "mod_time": "2026-12-19 06:23:32 +0000",
+    "path": "/modules/auxiliary/scanner/garak/garak_flowise.rb",
+    "is_install_path": true,
+    "ref_name": "scanner/garak/garak_flowise",
+    "check": false,
+    "post_auth": false,
+    "default_credential": false,
+    "notes": {
+      "Stability": [
+        "crash-safe"
+      ],
+      "SideEffects": [
+        "ioc-in-logs"
+      ],
+      "Reliability": []
+    },
     "session_types": false,
     "needs_cleanup": false,
     "actions": []
@@ -97626,7 +97681,7 @@
       "Or Peles",
       "msutovsky-r7"
     ],
-    "description": "This module exploits CVE-2026-43503 (DirtyClone), a Linux kernel\n          local privilege escalation vulnerability. Refer to the module's\n          references for vulnerability details and affected configurations.",
+    "description": "This module exploits CVE-2026-43503 (DirtyClone), a Linux kernel\n          local privilege escalation vulnerability in the DirtyFrag family of\n          page-cache corruption bugs. When the xt_TEE netfilter target clones\n          an ESP-in-UDP packet, __pskb_copy_fclone() strips the\n          SKBFL_SHARED_FRAG flag from the cloned sk_buff, causing esp_input()\n          to decrypt the payload in-place directly over spliced page-cache\n          pages. A local unprivileged user can overwrite a read-only setuid\n          binary in memory (default: /usr/bin/su) to execute commands as root\n          without modifying the file on disk.\n\n          Linux kernels up to 7.1-rc4 are affected (fixed in 7.1-rc5).\n          Exploitation requires the xt_TEE and esp4 or esp6 kernel modules,\n          unprivileged user namespaces, and currently targets x64 systems.",
     "references": [
       "URL-https://research.jfrog.com/post/dissecting-and-exploiting-linux-lpe-variant-dirtyclone-cve-2026-43503/",
       "CVE-2026-43503"
@@ -97639,7 +97694,7 @@
     "targets": [
       "Auto"
     ],
-    "mod_time": "2026-10-09 06:46:35 +0000",
+    "mod_time": "2026-12-24 03:19:25 +0000",
     "path": "/modules/exploits/linux/local/dirtyclone_cve_2026_43503.rb",
     "is_install_path": true,
     "ref_name": "linux/local/dirtyclone_cve_2026_43503",
@@ -105015,7 +105070,7 @@
       "Linux SPARC64",
       "Linux s390x"
     ],
-    "mod_time": "2026-05-14 11:43:36 +0000",
+    "mod_time": "2026-12-24 06:08:43 +0000",
     "path": "/modules/exploits/linux/samba/is_known_pipename.rb",
     "is_install_path": true,
     "ref_name": "linux/samba/is_known_pipename",
@@ -105075,7 +105130,7 @@
       "Linux Heap Brute Force (OpenWRT MIPS)",
       "DEBUG"
     ],
-    "mod_time": "2026-05-14 11:43:36 +0000",
+    "mod_time": "2026-12-24 06:08:43 +0000",
     "path": "/modules/exploits/linux/samba/lsa_transnames_heap.rb",
     "is_install_path": true,
     "ref_name": "linux/samba/lsa_transnames_heap",
@@ -105136,7 +105191,7 @@
       "2:3.5.6~dfsg-3squeeze6 on Debian Squeeze",
       "3.5.10-0.107.el5 on CentOS 5"
     ],
-    "mod_time": "2026-05-14 11:43:36 +0000",
+    "mod_time": "2026-12-24 06:08:43 +0000",
     "path": "/modules/exploits/linux/samba/setinfopolicy_heap.rb",
     "is_install_path": true,
     "ref_name": "linux/samba/setinfopolicy_heap",
@@ -105557,7 +105612,7 @@
       "Unix In-Memory",
       "Linux Dropper"
     ],
-    "mod_time": "2026-12-08 15:52:41 +0000",
+    "mod_time": "2026-12-23 15:23:12 +0000",
     "path": "/modules/exploits/linux/snmp/awind_snmp_exec.rb",
     "is_install_path": true,
     "ref_name": "linux/snmp/awind_snmp_exec",
