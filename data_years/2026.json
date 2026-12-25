@@ -3503,6 +3503,14 @@
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-118754.yaml"
     }
   ],
+  "CVE-2026-119155": [
+    {
+      "source": "nuclei",
+      "name": "wpForo Forum - SQL Injection",
+      "description": "wpForo Forum plugin for WordPress <= 3.2.2 contains a time-based SQL injection caused by insufficient escaping of 'href[locale]' parameter, letting unauthenticated attackers extract sensitive database information, exploit requires nonce from public JavaScript object.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-119155.yaml"
+    }
+  ],
   "CVE-2026-119199": [
     {
       "source": "nuclei",
@@ -6607,6 +6615,14 @@
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-44551.yaml"
     }
   ],
+  "CVE-2026-44573": [
+    {
+      "source": "nuclei",
+      "name": "Next.js Pages Router i18n - Middleware Authorization Bypass",
+      "description": "Next.js 12.2.0 to < 15.5.16 and 16.2.5 contains a broken access control caused by middleware not running on locale-less data routes, letting attackers access protected page data without authorization, exploit requires Pages Router with i18n and middleware/proxy-based authorization.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-44573.yaml"
+    }
+  ],
   "CVE-2026-44825": [
     {
       "source": "nuclei",
@@ -7775,6 +7791,14 @@
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-64849.yaml"
     }
   ],
+  "CVE-2026-64854": [
+    {
+      "source": "nuclei",
+      "name": "Versity Gateway - LDAP Injection",
+      "description": "Versity Gateway < 1.7.0 contains an LDAP injection caused by unescaped access-key ID interpolation in LdapIAMService.buildSearchFilter(), letting unauthenticated attackers recover LDAP user secrets and authenticate as victims, exploit requires LDAP IAM configuration.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-64854.yaml"
+    }
+  ],
   "CVE-2026-64858": [
     {
       "source": "nuclei",
@@ -8767,12 +8791,28 @@
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-94503.yaml"
     }
   ],
+  "CVE-2026-94599": [
+    {
+      "source": "nuclei",
+      "name": "NukeViet CMS 4.5.00 - 4.6.01 - Reflected Cross-Site Scripting",
+      "description": "NukeViet CMS 4.5.00 through 4.5.12 and 4.6.00 through 4.6.01 contain a reflected cross-site scripting vulnerability in the search function of the news module. The q parameter is URL-decoded again after it has been sanitized, so a multi-encoded double quote survives the filter and breaks out of the value attribute of the search input.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-94599.yaml"
+    }
+  ],
   "CVE-2026-9506": [
     {
       "source": "nuclei",
       "name": "Bagisto <= 2.4.1 - Unauthenticated Arbitrary File Read",
       "description": "Bagisto through 2.4.1 is vulnerable to unauthenticated path traversal in the ImageCache controller. The `original` image-cache route (/cache/original/{filename}) passes the user-supplied filename to getImagePath() without any '..' filtering or realpath containment, allowing a remote unauthenticated attacker to read files outside the intended public image directories (upload/images) - for example the application's composer.json, artisan and other source files.\n",
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-9506.yaml"
+    }
+  ],
+  "CVE-2026-95858": [
+    {
+      "source": "nuclei",
+      "name": "CircleCI MCP Server - Remote Code Execution",
+      "description": "CircleCI MCP Server 0.16.1 to < 0.19.2 contains a remote code execution caused by improper Host and Origin checks allowing unauthenticated network-adjacent callers to invoke /mcp tools with organization Personal API Token, letting attackers execute code in CI environment with access to secrets, exploit requires MCP_BIND_HOST set to non-loopback and REQUIRE_REQUEST_TOKEN=false.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-95858.yaml"
     }
   ],
   "CVE-2026-9586": [
