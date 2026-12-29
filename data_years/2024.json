@@ -344,8 +344,8 @@
     },
     {
       "source": "exploitdb",
-      "name": "LearnPress WordPress LMS Plugin 4.2.7 - SQL Injection (SQLi)",
-      "description": "LearnPress WordPress LMS Plugin 4.2.7 - SQL Injection (SQLi)",
+      "name": "WordPress Plugin LearnPress 4.2.7 - SQL Injection (SQLi)",
+      "description": "WordPress Plugin LearnPress 4.2.7 - SQL Injection (SQLi)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/52171.txt"
     },
     {
@@ -1392,8 +1392,8 @@
     },
     {
       "source": "exploitdb",
-      "name": "WordPress Bricks Builder Theme - Remote Code Execution (RCE)",
-      "description": "WordPress Bricks Builder Theme - Remote Code Execution (RCE)",
+      "name": "WordPress Theme Bricks Builder - Remote Code Execution (RCE)",
+      "description": "WordPress Theme Bricks Builder - Remote Code Execution (RCE)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/webapps/52619.py"
     },
     {
@@ -1454,8 +1454,8 @@
     },
     {
       "source": "exploitdb",
-      "name": "LiteSpeed Cache 6.5.0.1 - Authentication Bypass",
-      "description": "LiteSpeed Cache 6.5.0.1 - Authentication Bypass",
+      "name": "WordPress Plugin LiteSpeed Cache 6.5.0.1 - Authentication Bypass",
+      "description": "WordPress Plugin LiteSpeed Cache 6.5.0.1 - Authentication Bypass",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/52099.txt"
     },
     {
@@ -2387,20 +2387,6 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/webapps/52698.py"
     }
   ],
-  "CVE-2024-11972": [
-    {
-      "source": "exploitdb",
-      "name": "Hunk Companion Plugin 1.9.0 - Unauthenticated Plugin Installation",
-      "description": "Hunk Companion Plugin 1.9.0 - Unauthenticated Plugin Installation",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/webapps/52259.py"
-    },
-    {
-      "source": "nuclei",
-      "name": "Hunk Companion < 1.9.0 - Unauthenticated Plugin Installation",
-      "description": "The plugin does not correctly authorize some REST API endpoints, allowing unauthenticated requests to install and activate arbitrary plugins from the WordPress.org repo, including vulnerable plugins that have been closed.\n",
-      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2024/CVE-2024-11972.yaml"
-    }
-  ],
   "CVE-2024-35133": [
     {
       "source": "exploitdb",
@@ -2539,25 +2525,11 @@
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2024/CVE-2024-4956.yaml"
     }
   ],
-  "CVE-2024-50477": [
-    {
-      "source": "exploitdb",
-      "name": "Stacks Mobile App Builder 5.2.3 - Authentication Bypass via Account Takeover",
-      "description": "Stacks Mobile App Builder 5.2.3 - Authentication Bypass via Account Takeover",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/webapps/52357.txt"
-    },
-    {
-      "source": "nuclei",
-      "name": "WordPress Stacks Mobile App Builder <=5.2.3 - Authentication Bypass",
-      "description": "Stacks Mobile App Builder WordPress plugin \u2264 5.2.3 suffers from an authentication bypass vulnerability via improper handling of query parameters, allowing attackers to impersonate arbitrary users.\n",
-      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2024/CVE-2024-50477.yaml"
-    }
-  ],
   "CVE-2024-58258": [
     {
       "source": "exploitdb",
-      "name": "SugarCRM 14.0.0 - SSRF/Code Injection",
-      "description": "SugarCRM 14.0.0 - SSRF/Code Injection",
+      "name": "SugarCRM 14.0.0 - Server-Side Request Forgery (SSRF) / Code Injection",
+      "description": "SugarCRM 14.0.0 - Server-Side Request Forgery (SSRF) / Code Injection",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/webapps/52365.txt"
     }
   ],
@@ -2575,6 +2547,34 @@
       "name": "Watcharr 1.43.0 - Remote Code Execution (RCE)",
       "description": "Watcharr 1.43.0 - Remote Code Execution (RCE)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/webapps/52130.py"
+    }
+  ],
+  "CVE-2024-11972": [
+    {
+      "source": "exploitdb",
+      "name": "WordPress Plugin Hunk Companion 1.9.0 - Unauthenticated Plugin Installation",
+      "description": "WordPress Plugin Hunk Companion 1.9.0 - Unauthenticated Plugin Installation",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/webapps/52259.py"
+    },
+    {
+      "source": "nuclei",
+      "name": "Hunk Companion < 1.9.0 - Unauthenticated Plugin Installation",
+      "description": "The plugin does not correctly authorize some REST API endpoints, allowing unauthenticated requests to install and activate arbitrary plugins from the WordPress.org repo, including vulnerable plugins that have been closed.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2024/CVE-2024-11972.yaml"
+    }
+  ],
+  "CVE-2024-50477": [
+    {
+      "source": "exploitdb",
+      "name": "WordPress Plugin Stacks Mobile App Builder 5.2.3 - Authentication Bypass via Account Takeover",
+      "description": "WordPress Plugin Stacks Mobile App Builder 5.2.3 - Authentication Bypass via Account Takeover",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/webapps/52357.txt"
+    },
+    {
+      "source": "nuclei",
+      "name": "WordPress Stacks Mobile App Builder <=5.2.3 - Authentication Bypass",
+      "description": "Stacks Mobile App Builder WordPress plugin \u2264 5.2.3 suffers from an authentication bypass vulnerability via improper handling of query parameters, allowing attackers to impersonate arbitrary users.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2024/CVE-2024-50477.yaml"
     }
   ],
   "CVE-2024-24409": [
@@ -2837,14 +2837,6 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/52052.txt"
     }
   ],
-  "CVE-2024-32136": [
-    {
-      "source": "exploitdb",
-      "name": "BWL Advanced FAQ Manager 2.0.3 - Authenticated SQL Injection (SQLi)",
-      "description": "BWL Advanced FAQ Manager 2.0.3 - Authenticated SQL Injection (SQLi)",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/52024.txt"
-    }
-  ],
   "CVE-2024-58344": [
     {
       "source": "exploitdb",
@@ -3051,14 +3043,6 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/51153.txt"
     }
   ],
-  "CVE-2024-1234": [
-    {
-      "source": "exploitdb",
-      "name": "Exclusive Addons for Elementor 2.6.9 - Stored Cross-Site Scripting (XSS)",
-      "description": "Exclusive Addons for Elementor 2.6.9 - Stored Cross-Site Scripting (XSS)",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/52126.txt"
-    }
-  ],
   "CVE-2024-25832": [
     {
       "source": "exploitdb",
@@ -3155,20 +3139,6 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/52263.py"
     }
   ],
-  "CVE-2024-11728": [
-    {
-      "source": "exploitdb",
-      "name": "KiviCare Clinic & Patient Management System (EHR) 3.6.4 - Unauthenticated SQL Injection (SQLi)",
-      "description": "KiviCare Clinic & Patient Management System (EHR) 3.6.4 - Unauthenticated SQL Injection (SQLi)",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/52265.py"
-    },
-    {
-      "source": "nuclei",
-      "name": "KiviCare Clinic & Patient Management System (EHR) <= 3.6.4 - SQL Injection",
-      "description": "The KiviCare Clinic & Patient Management System (EHR) plugin for WordPress is vulnerable to SQL Injection via the 'visit_type[service_id]' parameter of the tax_calculated_data AJAX action in all versions up to, and including, 3.6.4 due to insufficient escaping on the user supplied parameter and lack of sufficient preparation on the existing SQL query. This makes it possible for unauthenticated attackers to append additional SQL queries into already existing queries that can be used to extract sensitive information from the database.\n",
-      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2024/CVE-2024-11728.yaml"
-    }
-  ],
   "CVE-2024-29291": [
     {
       "source": "exploitdb",
@@ -3207,20 +3177,6 @@
       "name": "LimeSurvey Community 5.3.32 - 'Administrator email address' Authenticated Stored Cross-Site Scripting (XSS)",
       "description": "LimeSurvey Community 5.3.32 - 'Administrator email address' Authenticated Stored Cross-Site Scripting (XSS)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/51926.txt"
-    }
-  ],
-  "CVE-2024-28000": [
-    {
-      "source": "exploitdb",
-      "name": "LiteSpeed Cache WordPress Plugin 6.3.0.1 - Privilege Escalation",
-      "description": "LiteSpeed Cache WordPress Plugin 6.3.0.1 - Privilege Escalation",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/52328.py"
-    },
-    {
-      "source": "nuclei",
-      "name": "WordPress LiteSpeed Cache - Unauthenticated Privilege Escalation to Admin",
-      "description": "Incorrect Privilege Assignment vulnerability in LiteSpeed Technologies LiteSpeed Cache litespeed-cache allows Privilege Escalation.This issue affects LiteSpeed Cache: from 1.9 through 6.3.0.1.\n",
-      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2024/CVE-2024-28000.yaml"
     }
   ],
   "CVE-2024-22638": [
@@ -3274,8 +3230,8 @@
   "CVE-2024-58316": [
     {
       "source": "exploitdb",
-      "name": "Online Shopping System Advanced - SQL Injection (SQLi)",
-      "description": "Online Shopping System Advanced - SQL Injection (SQLi)",
+      "name": "Online Shopping System Advanced 1.0 - 'cm' SQL Injection (SQLi)",
+      "description": "Online Shopping System Advanced 1.0 - 'cm' SQL Injection (SQLi)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/51811.txt"
     }
   ],
@@ -3459,19 +3415,11 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/52036.py"
     }
   ],
-  "CVE-2024-0566": [
-    {
-      "source": "exploitdb",
-      "name": "Smart Manager 8.27.0 - Authenticated SQL Injection (SQLi)",
-      "description": "Smart Manager 8.27.0 - Authenticated SQL Injection (SQLi)",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/52247.md"
-    }
-  ],
   "CVE-2024-58304": [
     {
       "source": "exploitdb",
-      "name": "SPA-Cart CMS - Stored Cross-Site Scripting (XSS)",
-      "description": "SPA-Cart CMS - Stored Cross-Site Scripting (XSS)",
+      "name": "SPA-Cart CMS 1.9.0.3 - 'descr' Stored Cross-Site Scripting (XSS)",
+      "description": "SPA-Cart CMS 1.9.0.3 - 'descr' Stored Cross-Site Scripting (XSS)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/51919.txt"
     }
   ],
@@ -3515,14 +3463,6 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/51805.py"
     }
   ],
-  "CVE-2024-0399": [
-    {
-      "source": "exploitdb",
-      "name": "WooCommerce Customers Manager 29.4 - Authenticated SQL Injection (SQLi)",
-      "description": "WooCommerce Customers Manager 29.4 - Authenticated SQL Injection (SQLi)",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/52248.md"
-    }
-  ],
   "CVE-2024-58348": [
     {
       "source": "exploitdb",
@@ -3531,12 +3471,80 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/51998.py"
     }
   ],
+  "CVE-2024-32136": [
+    {
+      "source": "exploitdb",
+      "name": "WordPress Plugin BWL Advanced FAQ Manager 2.0.3 - Authenticated SQL Injection (SQLi)",
+      "description": "WordPress Plugin BWL Advanced FAQ Manager 2.0.3 - Authenticated SQL Injection (SQLi)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/52024.txt"
+    }
+  ],
+  "CVE-2024-1234": [
+    {
+      "source": "exploitdb",
+      "name": "WordPress Plugin Exclusive Addons for Elementor 2.6.9 - Stored Cross-Site Scripting (XSS)",
+      "description": "WordPress Plugin Exclusive Addons for Elementor 2.6.9 - Stored Cross-Site Scripting (XSS)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/52126.txt"
+    }
+  ],
+  "CVE-2024-11728": [
+    {
+      "source": "exploitdb",
+      "name": "WordPress Plugin KiviCare Clinic & Patient Management System (EHR) 3.6.4 - Unauthenticated SQL Injection (SQLi)",
+      "description": "WordPress Plugin KiviCare Clinic & Patient Management System (EHR) 3.6.4 - Unauthenticated SQL Injection (SQLi)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/52265.py"
+    },
+    {
+      "source": "nuclei",
+      "name": "KiviCare Clinic & Patient Management System (EHR) <= 3.6.4 - SQL Injection",
+      "description": "The KiviCare Clinic & Patient Management System (EHR) plugin for WordPress is vulnerable to SQL Injection via the 'visit_type[service_id]' parameter of the tax_calculated_data AJAX action in all versions up to, and including, 3.6.4 due to insufficient escaping on the user supplied parameter and lack of sufficient preparation on the existing SQL query. This makes it possible for unauthenticated attackers to append additional SQL queries into already existing queries that can be used to extract sensitive information from the database.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2024/CVE-2024-11728.yaml"
+    }
+  ],
+  "CVE-2024-28000": [
+    {
+      "source": "exploitdb",
+      "name": "WordPress Plugin LiteSpeed Cache 6.3.0.1 - Privilege Escalation",
+      "description": "WordPress Plugin LiteSpeed Cache 6.3.0.1 - Privilege Escalation",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/52328.py"
+    },
+    {
+      "source": "nuclei",
+      "name": "WordPress LiteSpeed Cache - Unauthenticated Privilege Escalation to Admin",
+      "description": "Incorrect Privilege Assignment vulnerability in LiteSpeed Technologies LiteSpeed Cache litespeed-cache allows Privilege Escalation.This issue affects LiteSpeed Cache: from 1.9 through 6.3.0.1.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2024/CVE-2024-28000.yaml"
+    }
+  ],
   "CVE-2024-6244": [
     {
       "source": "exploitdb",
       "name": "WordPress Plugin PZ Frontend Manager <= 1.0.5 - Cross-Site Request Forgery (CSRF)",
       "description": "WordPress Plugin PZ Frontend Manager <= 1.0.5 - Cross-Site Request Forgery (CSRF)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/52153.txt"
+    }
+  ],
+  "CVE-2024-0566": [
+    {
+      "source": "exploitdb",
+      "name": "WordPress Plugin Smart Manager 8.27.0 - Authenticated SQL Injection (SQLi)",
+      "description": "WordPress Plugin Smart Manager 8.27.0 - Authenticated SQL Injection (SQLi)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/52247.md"
+    }
+  ],
+  "CVE-2024-0399": [
+    {
+      "source": "exploitdb",
+      "name": "WordPress Plugin WooCommerce Customers Manager 29.4 - Authenticated SQL Injection (SQLi)",
+      "description": "WordPress Plugin WooCommerce Customers Manager 29.4 - Authenticated SQL Injection (SQLi)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/52248.md"
+    }
+  ],
+  "CVE-2024-11605": [
+    {
+      "source": "exploitdb",
+      "name": "WordPress Plugin WP Publications 1.2 - Stored Cross-Site Scripting (XSS)",
+      "description": "WordPress Plugin WP Publications 1.2 - Stored Cross-Site Scripting (XSS)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/52368.md"
     }
   ],
   "CVE-2024-58349": [
@@ -3563,14 +3571,6 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/51928.txt"
     }
   ],
-  "CVE-2024-11605": [
-    {
-      "source": "exploitdb",
-      "name": "WP Publications WordPress Plugin 1.2 - Stored Cross-Site Scripting (XSS)",
-      "description": "WP Publications WordPress Plugin 1.2 - Stored Cross-Site Scripting (XSS)",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/52368.md"
-    }
-  ],
   "CVE-2024-48120": [
     {
       "source": "exploitdb",
@@ -3582,24 +3582,24 @@
   "CVE-2024-58309": [
     {
       "source": "exploitdb",
-      "name": "xbtitFM 4.1.18 - Multiple Vulnerabilities",
-      "description": "xbtitFM 4.1.18 - Multiple Vulnerabilities",
+      "name": "xbtitFM 4.1.18 - SQL Injection (SQLi) / Directory Traversal / Arbitrary File Upload / Remote Code Execution (RCE)",
+      "description": "xbtitFM 4.1.18 - SQL Injection (SQLi) / Directory Traversal / Arbitrary File Upload / Remote Code Execution (RCE)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/51909.txt"
     }
   ],
   "CVE-2024-58312": [
     {
       "source": "exploitdb",
-      "name": "xbtitFM 4.1.18 - Multiple Vulnerabilities",
-      "description": "xbtitFM 4.1.18 - Multiple Vulnerabilities",
+      "name": "xbtitFM 4.1.18 - SQL Injection (SQLi) / Directory Traversal / Arbitrary File Upload / Remote Code Execution (RCE)",
+      "description": "xbtitFM 4.1.18 - SQL Injection (SQLi) / Directory Traversal / Arbitrary File Upload / Remote Code Execution (RCE)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/51909.txt"
     }
   ],
   "CVE-2024-58313": [
     {
       "source": "exploitdb",
-      "name": "xbtitFM 4.1.18 - Multiple Vulnerabilities",
-      "description": "xbtitFM 4.1.18 - Multiple Vulnerabilities",
+      "name": "xbtitFM 4.1.18 - SQL Injection (SQLi) / Directory Traversal / Arbitrary File Upload / Remote Code Execution (RCE)",
+      "description": "xbtitFM 4.1.18 - SQL Injection (SQLi) / Directory Traversal / Arbitrary File Upload / Remote Code Execution (RCE)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/51909.txt"
     }
   ],
@@ -3688,8 +3688,8 @@
   "CVE-2024-42845": [
     {
       "source": "exploitdb",
-      "name": "Invesalius3 - Remote Code Execution (RCE)",
-      "description": "Invesalius3 - Remote Code Execution (RCE)",
+      "name": "Invesalius3 3.1.99991 <= 3.1.99998 - Remote Code Execution (RCE)",
+      "description": "Invesalius3 3.1.99991 <= 3.1.99998 - Remote Code Execution (RCE)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/python/webapps/52076.py"
     }
   ],

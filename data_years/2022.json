@@ -1824,8 +1824,8 @@
   "CVE-2022-4982": [
     {
       "source": "exploitdb",
-      "name": "Dbltek GoIP - Local File Inclusion (LFI)",
-      "description": "Dbltek GoIP - Local File Inclusion (LFI)",
+      "name": "Dbltek GoIP GHSFVT-1.1-67-5 - Local File Inclusion (LFI)",
+      "description": "Dbltek GoIP GHSFVT-1.1-67-5 - Local File Inclusion (LFI)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/hardware/webapps/50775.txt"
     }
   ],
@@ -2426,8 +2426,8 @@
   "CVE-2022-24707": [
     {
       "source": "exploitdb",
-      "name": "Anuko Time Tracker - Authenticated SQL Injection (SQLi)",
-      "description": "Anuko Time Tracker - Authenticated SQL Injection (SQLi)",
+      "name": "Anuko Time Tracker 1.20.0.5640 - 'date' Authenticated SQL Injection (SQLi)",
+      "description": "Anuko Time Tracker 1.20.0.5640 - 'date' Authenticated SQL Injection (SQLi)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/50915.py"
     }
   ],
@@ -2575,14 +2575,6 @@
       "name": "BoxBilling <= 4.22.1.5 - 'save_file' Authenticated Arbitrary File Upload / Remote Code Execution (RCE)",
       "description": "BoxBilling <= 4.22.1.5 - 'save_file' Authenticated Arbitrary File Upload / Remote Code Execution (RCE)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/51108.txt"
-    }
-  ],
-  "CVE-2022-2846": [
-    {
-      "source": "exploitdb",
-      "name": "Calendar Event Multi View 1.4.07 - Unauthenticated Arbitrary Event Creation to Cross-Site Scripting (XSS)",
-      "description": "Calendar Event Multi View 1.4.07 - Unauthenticated Arbitrary Event Creation to Cross-Site Scripting (XSS)",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/51241.txt"
     }
   ],
   "CVE-2022-31325": [
@@ -3093,20 +3085,6 @@
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2022/CVE-2022-28117.yaml"
     }
   ],
-  "CVE-2022-3142": [
-    {
-      "source": "exploitdb",
-      "name": "NEX-Forms WordPress plugin < 7.9.7 - Authenticated SQL Injection (SQLi)",
-      "description": "NEX-Forms WordPress plugin < 7.9.7 - Authenticated SQL Injection (SQLi)",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/51042.txt"
-    },
-    {
-      "source": "nuclei",
-      "name": "NEX-Forms Plugin < 7.9.7 - SQL Injection",
-      "description": "The NEX-Forms WordPress plugin before 7.9.7 does not properly sanitise and escape user input before using it in SQL statements, leading to SQL injections. The attack can be executed by anyone who is permitted to view the forms statistics chart, by default administrators, however can be configured otherwise via the plugin settings.\n",
-      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2022/CVE-2022-3142.yaml"
-    }
-  ],
   "CVE-2022-26293": [
     {
       "source": "exploitdb",
@@ -3427,14 +3405,6 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/51023.txt"
     }
   ],
-  "CVE-2022-3141": [
-    {
-      "source": "exploitdb",
-      "name": "Translatepress Multilinugal WordPress plugin < 2.3.3 - Authenticated SQL Injection (SQLi)",
-      "description": "Translatepress Multilinugal WordPress plugin < 2.3.3 - Authenticated SQL Injection (SQLi)",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/51043.txt"
-    }
-  ],
   "CVE-2022-50892": [
     {
       "source": "exploitdb",
@@ -3527,6 +3497,14 @@
       "name": "WordPress Plugin cab-fare-calculator 1.0.3 - 'controller' Local File Inclusion (LFI)",
       "description": "WordPress Plugin cab-fare-calculator 1.0.3 - 'controller' Local File Inclusion (LFI)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/50843.txt"
+    }
+  ],
+  "CVE-2022-2846": [
+    {
+      "source": "exploitdb",
+      "name": "WordPress Plugin Calendar Event Multi View 1.4.07 - Unauthenticated Arbitrary Event Creation to Cross-Site Scripting (XSS)",
+      "description": "WordPress Plugin Calendar Event Multi View 1.4.07 - Unauthenticated Arbitrary Event Creation to Cross-Site Scripting (XSS)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/51241.txt"
     }
   ],
   "CVE-2022-50959": [
@@ -3661,6 +3639,20 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/51008.txt"
     }
   ],
+  "CVE-2022-3142": [
+    {
+      "source": "exploitdb",
+      "name": "WordPress Plugin NEX-Forms < 7.9.7 - Authenticated SQL Injection (SQLi)",
+      "description": "WordPress Plugin NEX-Forms < 7.9.7 - Authenticated SQL Injection (SQLi)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/51042.txt"
+    },
+    {
+      "source": "nuclei",
+      "name": "NEX-Forms Plugin < 7.9.7 - SQL Injection",
+      "description": "The NEX-Forms WordPress plugin before 7.9.7 does not properly sanitise and escape user input before using it in SQL statements, leading to SQL injections. The attack can be executed by anyone who is permitted to view the forms statistics chart, by default administrators, however can be configured otherwise via the plugin settings.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2022/CVE-2022-3142.yaml"
+    }
+  ],
   "CVE-2022-1104": [
     {
       "source": "exploitdb",
@@ -3675,6 +3667,14 @@
       "name": "WordPress Plugin Testimonial Slider and Showcase 2.2.6 - 'post_title' Authenticated Stored Cross-Site Scripting (XSS)",
       "description": "WordPress Plugin Testimonial Slider and Showcase 2.2.6 - 'post_title' Authenticated Stored Cross-Site Scripting (XSS)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/51007.txt"
+    }
+  ],
+  "CVE-2022-3141": [
+    {
+      "source": "exploitdb",
+      "name": "WordPress Plugin TranslatePress < 2.3.3 - Authenticated SQL Injection (SQLi)",
+      "description": "WordPress Plugin TranslatePress < 2.3.3 - Authenticated SQL Injection (SQLi)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/51043.txt"
     }
   ],
   "CVE-2022-50949": [
@@ -3709,6 +3709,20 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/51560.txt"
     }
   ],
+  "CVE-2022-25148": [
+    {
+      "source": "exploitdb",
+      "name": "WordPress Plugin WP Statistics 13.1.5 current_page_id - Unauthenticated Time Based SQL Injection (SQLi)",
+      "description": "WordPress Plugin WP Statistics 13.1.5 current_page_id - Unauthenticated Time Based SQL Injection (SQLi)",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/51711.py"
+    },
+    {
+      "source": "nuclei",
+      "name": "WordPress Plugin WP Statistics <= 13.1.5 - SQL Injection",
+      "description": "The WP Statistics WordPress plugin is vulnerable to SQL Injection due to insufficient escaping and parameterization of the current_page_id parameter found in the ~/includes/class-wp-statistics-hits.php file which allows attackers without authentication to inject arbitrary SQL queries to obtain sensitive information, in versions up to and including 13.1.5.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2022/CVE-2022-25148.yaml"
+    }
+  ],
   "CVE-2022-2473": [
     {
       "source": "exploitdb",
@@ -3726,8 +3740,8 @@
     },
     {
       "source": "exploitdb",
-      "name": "WP-UserOnline 2.88.0 - Authenticated Stored Cross-Site Scripting (XSS)",
-      "description": "WP-UserOnline 2.88.0 - Authenticated Stored Cross-Site Scripting (XSS)",
+      "name": "WordPress Plugin WP-UserOnline 2.88.0 - Authenticated Stored Cross-Site Scripting (XSS)",
+      "description": "WordPress Plugin WP-UserOnline 2.88.0 - Authenticated Stored Cross-Site Scripting (XSS)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/52048.txt"
     }
   ],
@@ -3737,20 +3751,6 @@
       "name": "WordPress Plugin Zephyr Project Manager 3.2.42 - Multiple SQL Injections (SQLi)",
       "description": "WordPress Plugin Zephyr Project Manager 3.2.42 - Multiple SQL Injections (SQLi)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/51024.txt"
-    }
-  ],
-  "CVE-2022-25148": [
-    {
-      "source": "exploitdb",
-      "name": "WP Statistics Plugin 13.1.5 current_page_id - Unauthenticated Time Based SQL Injection (SQLi)",
-      "description": "WP Statistics Plugin 13.1.5 current_page_id - Unauthenticated Time Based SQL Injection (SQLi)",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/51711.py"
-    },
-    {
-      "source": "nuclei",
-      "name": "WordPress Plugin WP Statistics <= 13.1.5 - SQL Injection",
-      "description": "The WP Statistics WordPress plugin is vulnerable to SQL Injection due to insufficient escaping and parameterization of the current_page_id parameter found in the ~/includes/class-wp-statistics-hits.php file which allows attackers without authentication to inject arbitrary SQL queries to obtain sensitive information, in versions up to and including 13.1.5.\n",
-      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2022/CVE-2022-25148.yaml"
     }
   ],
   "CVE-2022-48178": [
