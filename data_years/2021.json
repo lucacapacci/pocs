@@ -1066,8 +1066,8 @@
     },
     {
       "source": "exploitdb",
-      "name": "Linux Kernel 2.6.19 < 5.9 - 'Netfilter Local Privilege Escalation (LPE)",
-      "description": "Linux Kernel 2.6.19 < 5.9 - 'Netfilter Local Privilege Escalation (LPE)",
+      "name": "Linux Kernel 2.6.19 < 5.9 - Netfilter Local Privilege Escalation (LPE)",
+      "description": "Linux Kernel 2.6.19 < 5.9 - Netfilter Local Privilege Escalation (LPE)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/linux/local/50135.c"
     }
   ],
@@ -1338,8 +1338,8 @@
     },
     {
       "source": "exploitdb",
-      "name": "WordPress Plugin Backup Guard 1.5.8 - Authenticated Remote Code Execution (RCE)",
-      "description": "WordPress Plugin Backup Guard 1.5.8 - Authenticated Remote Code Execution (RCE)",
+      "name": "WordPress Plugin Backup Guard < 1.6.0 - Authenticated Remote Code Execution (RCE)",
+      "description": "WordPress Plugin Backup Guard < 1.6.0 - Authenticated Remote Code Execution (RCE)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/50093.py"
     },
     {
@@ -1358,8 +1358,8 @@
     },
     {
       "source": "exploitdb",
-      "name": "WordPress Plugin Modern Events Calendar 5.16.2 - Authenticated Remote Code Execution (RCE)",
-      "description": "WordPress Plugin Modern Events Calendar 5.16.2 - Authenticated Remote Code Execution (RCE)",
+      "name": "WordPress Plugin Modern Events Calendar < 5.16.5 - Authenticated Remote Code Execution (RCE)",
+      "description": "WordPress Plugin Modern Events Calendar < 5.16.5 - Authenticated Remote Code Execution (RCE)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/50082.py"
     },
     {
@@ -2332,8 +2332,8 @@
   "CVE-2021-47802": [
     {
       "source": "exploitdb",
-      "name": "Tenda D151 & D301 - Unauthenticated Configuration Download",
-      "description": "Tenda D151 & D301 - Unauthenticated Configuration Download",
+      "name": "Tenda D151/D301 - Unauthenticated Configuration Download",
+      "description": "Tenda D151/D301 - Unauthenticated Configuration Download",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/hardware/remote/49782.py"
     }
   ],
@@ -2480,8 +2480,8 @@
   "CVE-2021-31152": [
     {
       "source": "exploitdb",
-      "name": "Multilaser Router RE018 AC1200 V02.03.01.45_pt - Cross-Site Request Forgery (CSRF) (Enable Remote Access)",
-      "description": "Multilaser Router RE018 AC1200 V02.03.01.45_pt - Cross-Site Request Forgery (CSRF) (Enable Remote Access)",
+      "name": "Multilaser Router RE018 AC1200 V02.03.01.45_pt - Enable Remote Access Cross-Site Request Forgery (CSRF)",
+      "description": "Multilaser Router RE018 AC1200 V02.03.01.45_pt - Enable Remote Access Cross-Site Request Forgery (CSRF)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/hardware/webapps/49775.html"
     }
   ],
@@ -2523,20 +2523,6 @@
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2021/CVE-2021-20031.yaml"
     }
   ],
-  "CVE-2021-46424": [
-    {
-      "source": "exploitdb",
-      "name": "Telesquare TLR-2005KSH - Arbitrary File Delete",
-      "description": "Telesquare TLR-2005KSH - Arbitrary File Delete",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/hardware/webapps/50935.txt"
-    },
-    {
-      "source": "nuclei",
-      "name": "Telesquare TLR-2005KSH 1.0.0 - Arbitrary File Delete",
-      "description": "Telesquare TLR-2005KSH 1.0.0 is affected by an arbitrary file deletion vulnerability that allows a remote attacker to delete any file, even system internal files, via a DELETE request.",
-      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2021/CVE-2021-46424.yaml"
-    }
-  ],
   "CVE-2021-45428": [
     {
       "source": "exploitdb",
@@ -2551,11 +2537,25 @@
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2021/CVE-2021-45428.yaml"
     }
   ],
+  "CVE-2021-46424": [
+    {
+      "source": "exploitdb",
+      "name": "Telesquare TLR-2005KSH 1.0.0 - Arbitrary File Deletion",
+      "description": "Telesquare TLR-2005KSH 1.0.0 - Arbitrary File Deletion",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/hardware/webapps/50935.txt"
+    },
+    {
+      "source": "nuclei",
+      "name": "Telesquare TLR-2005KSH 1.0.0 - Arbitrary File Delete",
+      "description": "Telesquare TLR-2005KSH 1.0.0 is affected by an arbitrary file deletion vulnerability that allows a remote attacker to delete any file, even system internal files, via a DELETE request.",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2021/CVE-2021-46424.yaml"
+    }
+  ],
   "CVE-2021-3186": [
     {
       "source": "exploitdb",
-      "name": "Tenda AC5 AC1200 Wireless - 'WiFi Name & Password' Stored Cross-Site Scripting (XSS)",
-      "description": "Tenda AC5 AC1200 Wireless - 'WiFi Name & Password' Stored Cross-Site Scripting (XSS)",
+      "name": "Tenda AC5 AC1200 Wireless 15.03.06.47_multi - 'WiFi Name & Password' Stored Cross-Site Scripting (XSS)",
+      "description": "Tenda AC5 AC1200 Wireless 15.03.06.47_multi - 'WiFi Name & Password' Stored Cross-Site Scripting (XSS)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/hardware/webapps/49478.txt"
     }
   ],
@@ -2898,8 +2898,8 @@
   "CVE-2021-26078": [
     {
       "source": "exploitdb",
-      "name": "Atlassian Jira Server Data Center 8.16.0 - Reflected Cross-Site Scripting (XSS)",
-      "description": "Atlassian Jira Server Data Center 8.16.0 - Reflected Cross-Site Scripting (XSS)",
+      "name": "Atlassian Jira Server/Data Center 8.16.0 - Reflected Cross-Site Scripting (XSS)",
+      "description": "Atlassian Jira Server/Data Center 8.16.0 - Reflected Cross-Site Scripting (XSS)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/macos/webapps/50068.txt"
     }
   ],
@@ -4929,6 +4929,14 @@
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/50493.py"
     }
   ],
+  "CVE-2021-47946": [
+    {
+      "source": "exploitdb",
+      "name": "OpenCart 3.0.3.6 - Cross-Site Request Forgery (CSRF) / Account Takeover",
+      "description": "OpenCart 3.0.3.6 - Cross-Site Request Forgery (CSRF) / Account Takeover",
+      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/49407.txt"
+    }
+  ],
   "CVE-2021-47953": [
     {
       "source": "exploitdb",
@@ -4943,14 +4951,6 @@
       "name": "OpenCart 3.0.3.8 - Session Injection",
       "description": "OpenCart 3.0.3.8 - Session Injection",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/50555.txt"
-    }
-  ],
-  "CVE-2021-47946": [
-    {
-      "source": "exploitdb",
-      "name": "OpenCart 3.0.36 - ATO via Cross-Site Request Forgery (CSRF)",
-      "description": "OpenCart 3.0.36 - ATO via Cross-Site Request Forgery (CSRF)",
-      "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/49407.txt"
     }
   ],
   "CVE-2021-47936": [
@@ -5162,8 +5162,8 @@
   "CVE-2021-33470": [
     {
       "source": "exploitdb",
-      "name": "PHPGurukul COVID19 Testing Management System 1.0 - SQL Injection (SQLi) (Authentication Bypass)",
-      "description": "PHPGurukul COVID19 Testing Management System 1.0 - SQL Injection (SQLi) (Authentication Bypass)",
+      "name": "PHPGurukul COVID19 Testing Management System 1.0 - SQL Injection (SQLi) / Authentication Bypass",
+      "description": "PHPGurukul COVID19 Testing Management System 1.0 - SQL Injection (SQLi) / Authentication Bypass",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/49886.txt"
     }
   ],
@@ -5266,8 +5266,8 @@
   "CVE-2021-47968": [
     {
       "source": "exploitdb",
-      "name": "Podcast Generator 3.1 - 'Long Description' Stored Cross-Site Scripting (XSS)",
-      "description": "Podcast Generator 3.1 - 'Long Description' Stored Cross-Site Scripting (XSS)",
+      "name": "Podcast Generator < 3.1.1 - 'Long Description' Stored Cross-Site Scripting (XSS)",
+      "description": "Podcast Generator < 3.1.1 - 'Long Description' Stored Cross-Site Scripting (XSS)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/49866.txt"
     }
   ],
@@ -5994,16 +5994,16 @@
   "CVE-2021-24308": [
     {
       "source": "exploitdb",
-      "name": "WordPress Plugin LifterLMS 4.21.0 - Stored Cross-Site Scripting (XSS)",
-      "description": "WordPress Plugin LifterLMS 4.21.0 - Stored Cross-Site Scripting (XSS)",
+      "name": "WordPress Plugin LifterLMS < 4.21.1 - 'State' Stored Cross-Site Scripting (XSS)",
+      "description": "WordPress Plugin LifterLMS < 4.21.1 - 'State' Stored Cross-Site Scripting (XSS)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/49912.txt"
     }
   ],
   "CVE-2021-24146": [
     {
       "source": "exploitdb",
-      "name": "WordPress Plugin Modern Events Calendar 5.16.2 - Unauthenticated Event export",
-      "description": "WordPress Plugin Modern Events Calendar 5.16.2 - Unauthenticated Event export",
+      "name": "WordPress Plugin Modern Events Calendar < 5.16.5 - Unauthenticated Event Export",
+      "description": "WordPress Plugin Modern Events Calendar < 5.16.5 - Unauthenticated Event Export",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/php/webapps/50084.py"
     },
     {
@@ -6474,8 +6474,8 @@
   "CVE-2021-24040": [
     {
       "source": "exploitdb",
-      "name": "Facebook ParlAI 1.0.0 - Deserialization of Untrusted Data in parlai",
-      "description": "Facebook ParlAI 1.0.0 - Deserialization of Untrusted Data in parlai",
+      "name": "Facebook ParlAI < 1.1.0 - Deserialization of Untrusted Data",
+      "description": "Facebook ParlAI < 1.1.0 - Deserialization of Untrusted Data",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/python/local/50289.txt"
     }
   ],
@@ -6514,8 +6514,8 @@
   "CVE-2021-21337": [
     {
       "source": "exploitdb",
-      "name": "Products.PluggableAuthService 2.6.0 - Open Redirect",
-      "description": "Products.PluggableAuthService 2.6.0 - Open Redirect",
+      "name": "Products.PluggableAuthService < 2.6.1 - 'came_from' Open Redirect",
+      "description": "Products.PluggableAuthService < 2.6.1 - 'came_from' Open Redirect",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/python/webapps/49930.txt"
     }
   ],
