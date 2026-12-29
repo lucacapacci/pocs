@@ -1132,8 +1132,8 @@
     },
     {
       "source": "exploitdb",
-      "name": "Joomla! Component JCE 2.9.15 - Remote Code Execution (RCE)",
-      "description": "Joomla! Component JCE 2.9.15 - Remote Code Execution (RCE)",
+      "name": "Joomla! Component JCE 2.9.15 - Unauthenticated Remote Code Execution (RCE)",
+      "description": "Joomla! Component JCE 2.9.15 - Unauthenticated Remote Code Execution (RCE)",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/multiple/webapps/52645.py"
     },
     {
@@ -1624,8 +1624,8 @@
   "CVE-2026-36356": [
     {
       "source": "exploitdb",
-      "name": "MeiG Smart FORGE_SLT711 - OS Command Injection",
-      "description": "MeiG Smart FORGE_SLT711 - OS Command Injection",
+      "name": "MeiG Smart FORGE_SLT711 - Unauthenticated OS Command Injection",
+      "description": "MeiG Smart FORGE_SLT711 - Unauthenticated OS Command Injection",
       "file": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/exploits/linux/hardware/52581.py"
     }
   ],
@@ -2807,6 +2807,14 @@
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-102657.yaml"
     }
   ],
+  "CVE-2026-102738": [
+    {
+      "source": "nuclei",
+      "name": "NPMplus - Path Traversal",
+      "description": "NPMplus 2025-12-29-b1 to < 2026-07-23-r1 contains a path traversal caused by inconsistent trailing slashes in nginx alias for local avatar cache, letting unauthenticated remote attackers read sensitive files outside the cache.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-102738.yaml"
+    }
+  ],
   "CVE-2026-102782": [
     {
       "source": "nuclei",
@@ -3005,6 +3013,14 @@
       "name": "Contao - Path Traversal via ImagesController",
       "description": "Contao 5.0.0 through 5.3.49 and 5.4.0 through 5.7.11 allows unauthenticated path traversal through the /assets/images/{path} route because ImagesController does not verify that a normalized path remains within the image directory. A crafted URL can retrieve project files with an allowed image extension from outside the public document root.\n",
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-107844.yaml"
+    }
+  ],
+  "CVE-2026-108107": [
+    {
+      "source": "nuclei",
+      "name": "PHPNuxBill - SQL Injection",
+      "description": "PHPNuxBill through 2025.3.20 contains an unauthenticated SQL injection caused by interpolation of request parameters in radius.php FreeRADIUS REST endpoint, letting attackers extract customer records and credentials via time-based blind SQL injection, exploit requires no authentication.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-108107.yaml"
     }
   ],
   "CVE-2026-108123": [
@@ -3543,6 +3559,14 @@
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-119495.yaml"
     }
   ],
+  "CVE-2026-11964": [
+    {
+      "source": "nuclei",
+      "name": "User Registration & Membership WordPress plugin - Authentication Bypass",
+      "description": "User Registration & Membership WordPress plugin < 5.2.2 contains a broken authentication caused by lack of verification of payment-provider webhook authenticity, letting unauthenticated attackers activate paid memberships without payment, exploit requires no special privileges.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-11964.yaml"
+    }
+  ],
   "CVE-2026-119757": [
     {
       "source": "nuclei",
@@ -3893,6 +3917,14 @@
       "name": "JeecgBoot - Server Side Request Forgery",
       "description": "JeecgBoot 3.9.6 and earlier has a server-side request forgery in the RestTemplate.exchange call on the flow-run endpoint. Remote attackers can make arbitrary requests, and exploitation requires network access.\n",
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-126997.yaml"
+    }
+  ],
+  "CVE-2026-127006": [
+    {
+      "source": "nuclei",
+      "name": "Nexi XPay - Cross-Site Scripting",
+      "description": "Nexi XPay versions before 8.5.0 reflect the id parameter without JavaScript string encoding in the public Google Pay REST response, allowing reflected cross-site scripting when a victim opens a crafted URL.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-127006.yaml"
     }
   ],
   "CVE-2026-12741": [
@@ -4375,6 +4407,14 @@
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-15015.yaml"
     }
   ],
+  "CVE-2026-150156": [
+    {
+      "source": "nuclei",
+      "name": "OpenCloud >= 5.0.0 - Proxy Authentication Bypass to CalDAV/CardDAV",
+      "description": "The OpenCloud proxy classifies a request as a public-share archive request using the raw URL path (the /archiver prefix plus any public-token), while the router selects the backend route using the normalized path. A request to /archiver/..%2fcaldav/<user>/?public-token=<any> therefore skips the proxy's 401 authentication challenge but is routed to the CalDAV/CardDAV backend. On deployments with a proxy route that sets remote_user_header (for example the documented Radicale integration), the client-supplied X-Remote-User header is forwarded unchanged, so an unauthenticated attacker can read, create, modify and delete any user's calendars and contacts by naming the victim in that header.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-150156.yaml"
+    }
+  ],
   "CVE-2026-15090": [
     {
       "source": "nuclei",
@@ -4405,6 +4445,14 @@
       "name": "WP Responsive Images <= 1.0 - Arbitrary File Read",
       "description": "WP Responsive Images plugin for WordPress <= 1.0 contains a path traversal caused by improper sanitization of the 'src' parameter, letting unauthenticated attackers read arbitrary files on the server.\n",
       "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-1557.yaml"
+    }
+  ],
+  "CVE-2026-156125": [
+    {
+      "source": "nuclei",
+      "name": "Grokability Snipe-IT - Authentication Bypass",
+      "description": "Grokability Snipe-IT < 8.8.1 contains an authentication bypass caused by spoofing HTTP headers in LoginController::loginViaRemoteUser, letting unauthenticated attackers log in as any user, exploit requires specific HTTP header configuration.\n",
+      "file": "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/refs/heads/main/http/cves/2026/CVE-2026-156125.yaml"
     }
   ],
   "CVE-2026-156569": [
